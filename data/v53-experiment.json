@@ -1,0 +1,62 @@
+{
+  "version": "5.3",
+  "runtime": "JavaScript",
+  "evaluation": "1001–1254 reused exploratory window",
+  "hist": {
+    "direction": [
+      510,
+      534,
+      196,
+      30,
+      0,
+      0,
+      0
+    ],
+    "graph": [
+      526,
+      533,
+      175,
+      30,
+      6,
+      0,
+      0
+    ],
+    "reflection": [
+      501,
+      534,
+      202,
+      32,
+      1,
+      0,
+      0
+    ],
+    "fusion": [
+      505,
+      530,
+      201,
+      33,
+      1,
+      0,
+      0
+    ]
+  },
+  "mean": {
+    "direction": 0.8,
+    "graph": 0.7850393700787401,
+    "reflection": 0.8173228346456692,
+    "fusion": 0.8149606299212598
+  },
+  "random": {
+    "replicates": 1000,
+    "mean": 0.7996070866141709,
+    "p025": 0.7732283464566929,
+    "p975": 0.8244094488188977,
+    "fiveOrMore": 29
+  },
+  "pAdjusted": {
+    "direction": 1,
+    "graph": 1,
+    "reflection": 0.3596403596403596,
+    "fusion": 0.5154845154845155
+  }
+}
