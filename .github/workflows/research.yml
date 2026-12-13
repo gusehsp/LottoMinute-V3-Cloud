@@ -1,0 +1,57 @@
+name: LottoMinute 1-minute cloud research
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+      timezone: Asia/Seoul
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lottominute-cloud-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    # Public standard runners are free. If the repository is made private,
+    # skip the job entirely instead of risking billable minutes.
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Check out the program
+        uses: actions/checkout@v4
+
+      - name: Restore the latest checkpoint
+        shell: bash
+        run: |
+          if git fetch origin refs/heads/runtime-state:refs/remotes/origin/runtime-state; then
+            git show refs/remotes/origin/runtime-state:state.json > state.json
+          fi
+
+      - name: Sync official draw results
+        run: python3 app/sync_draws.py --draws data/draws.csv --state state.json
+
+      - name: Research once per minute and checkpoint each result
+        shell: bash
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
+            cycles=1
+          else
+            cycles=50
+          fi
+          for ((i=0; i<cycles; i++)); do
+            if python3 -c 'import json,sys; s=json.load(open("state.json",encoding="utf-8")); sys.exit(0 if s.get("target_hit") else 1)'; then
+              echo "2등 이상 적중이 확인되어 연구를 종료합니다."
+              break
+            fi
+            cycle_start=$(date +%s)
+            python3 app/research.py --draws data/draws.csv --state state.json
+            bash scripts/persist-state.sh state.json
+            elapsed=$(( $(date +%s) - cycle_start ))
+            remaining=$((60 - elapsed))
+            if (( remaining > 0 && i + 1 < cycles )); then sleep "$remaining"; fi
+          done
+

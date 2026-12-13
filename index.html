@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101720">
+  <meta name="description" content="LottoMinute V3.0 무료 클라우드 연구 모니터">
+  <title>LottoMinute V3.0 · Cloud Evolution</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1016;--panel:#121b25;--panel2:#182431;--line:#273748;--ink:#f2f7fb;--muted:#a1b2c1;--mint:#65e6be;--blue:#70b8ff;--gold:#ffd56a;--red:#ff8c82;--radius:18px}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#214e5a 0,transparent 42%),var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Malgun Gothic",sans-serif}a{color:var(--mint)}header,main,footer{width:min(1120px,calc(100% - 32px));margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:24px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.03em}.mark{display:grid;place-items:center;width:40px;height:40px;border:1px solid #3c7b82;border-radius:12px;color:var(--mint);font-size:21px;background:#133139}.version{color:var(--muted);font-size:13px}.hero{padding:36px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,#14232c,#12202d 60%,#1b2c37);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.eyebrow{color:var(--mint);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.hero h1{font-size:clamp(28px,4vw,46px);line-height:1.1;letter-spacing:-.055em;margin:10px 0}.hero p{max-width:670px;color:var(--muted);margin:0}.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:var(--muted);font-size:13px;white-space:nowrap}.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px currentColor}.pill.running .dot{background:var(--mint)}.pill.stopped .dot{background:var(--red)}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin:18px 0}.card{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,var(--panel),#101821);padding:22px;min-width:0}.c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}.label{font-size:13px;color:var(--muted)}.value{font-size:28px;font-weight:780;letter-spacing:-.04em;margin-top:7px}.value.small{font-size:20px}.sub{font-size:12px;color:var(--muted);margin-top:7px}.section-title{font-size:17px;margin:0 0 16px;letter-spacing:-.025em}.balls{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.ball{width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:#1b4650;border:1px solid #31747a;color:#d8fff3;font-weight:760}.ball.bonus{background:#493b1c;border-color:#806928;color:var(--gold)}.tickets{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.ticket{padding:13px 10px;border-radius:13px;background:var(--panel2);border:1px solid var(--line)}.ticket-title{font-size:11px;color:var(--muted)}.ticket .balls{gap:5px}.ticket .ball{width:29px;height:29px;font-size:12px}.ticket p{font-size:11px;color:var(--muted);margin:8px 0 0}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px;text-align:right}th,td{padding:11px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font-weight:650}th:first-child,td:first-child{text-align:left}.note{padding:14px 16px;border-radius:12px;border-left:3px solid var(--gold);background:#342b1b;color:#e6d8ad;font-size:13px}.muted{color:var(--muted)}footer{padding:8px 0 28px;color:var(--muted);font-size:12px}.loading{color:var(--muted)}.meter{height:8px;border-radius:9px;background:#22313d;overflow:hidden;margin-top:12px}.meter i{display:block;height:100%;background:linear-gradient(90deg,#4bbd9d,#8cf5cc);width:0;transition:width .4s}.meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12px}.meta span{padding:5px 0}.empty{padding:22px 0;color:var(--muted)}@media(max-width:850px){.c3,.c4{grid-column:span 6}.c5,.c7,.c8{grid-column:span 12}.tickets{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){header,main,footer{width:calc(100% - 22px)}header{padding:16px 0}.hero{padding:23px;grid-template-columns:1fr}.hero .pill{justify-self:start}.c3,.c4,.c5,.c6,.c7,.c8{grid-column:span 12}.tickets{grid-template-columns:1fr}.card{padding:18px}.value{font-size:25px}}
+  </style>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">L</span><span>LottoMinute</span></div><div class="version">V3.0 · CLOUD EVOLUTION</div></header>
+<main>
+  <section class="hero">
+    <div><div class="eyebrow">무료 클라우드 연구</div><h1>매일 1분 단위로<br>연구를 이어갑니다.</h1><p>V2.0 알고리즘을 계승해 과거 회차를 다시 검증하고, 새 회차를 기다리며 결과를 자동 저장합니다.</p></div>
+    <div class="pill" id="status"><i class="dot"></i><span>상태 불러오는 중</span></div>
+  </section>
+  <div class="grid">
+    <section class="card c3"><div class="label">연구 반복 횟수</div><div class="value" id="iteration">—</div><div class="sub" id="cycle">사이클 —</div></section>
+    <section class="card c3"><div class="label">검증 완료 회차</div><div class="value" id="rounds">—</div><div class="sub">V2 백테스트 시작: 202회</div></section>
+    <section class="card c3"><div class="label">다음 목표 회차</div><div class="value" id="target">—</div><div class="sub" id="updated">마지막 저장 —</div></section>
+    <section class="card c3"><div class="label">2등 이상 미래 적중</div><div class="value" id="future-hit">—</div><div class="sub" id="future-detail">공식 추첨 결과 확인 대기</div></section>
+
+    <section class="card c5"><h2 class="section-title">가장 최근 공식 추첨</h2><div id="latest" class="loading">결과를 불러오는 중…</div></section>
+    <section class="card c7"><h2 class="section-title">다음 회차 연구 조합 · 5게임</h2><div id="games" class="tickets"><div class="empty">결과를 불러오는 중…</div></div></section>
+
+    <section class="card c6"><h2 class="section-title">V2 계승 알고리즘 · 전체 워크포워드 검증</h2><div class="table-wrap"><table><thead><tr><th>등수</th><th>게임 적중</th><th>당첨 회차</th><th>최근 200회 게임</th></tr></thead><tbody id="rank-table"><tr><td colspan="4" class="empty">결과를 불러오는 중…</td></tr></tbody></table></div><div class="sub" id="config"></div></section>
+    <section class="card c6"><h2 class="section-title">무작위 조합의 이론 확률</h2><div class="label">5게임에서 2등 이상 하나</div><div class="value small" id="odds">약 —</div><div class="sub">과거 자료나 반복 계산은 다음 추첨 확률을 바꾸지 않습니다.</div><div class="meter"><i id="meter"></i></div><div class="meta"><span>회당 5게임 · 구매 없음</span><span>번호 추천/구매 기능 없음</span></div></section>
+
+    <section class="card c12"><h2 class="section-title">최근 미래 회차 결과</h2><div id="future-results" class="table-wrap"><div class="empty">첫 미래 추첨 결과를 기다리는 중입니다.</div></div></section>
+    <section class="card c12"><div class="note">복권 추첨은 무작위입니다. 이 연구는 당첨을 보장하거나 확률을 높인다고 주장하지 않습니다. 2등 이상 적중까지 계속 검증하도록 설정되어 있지만, 적중이 영원히 발생하지 않을 수도 있습니다. 실제 구매나 결제는 프로그램에 포함되어 있지 않습니다.</div></section>
+  </div>
+</main>
+<footer>원자료: <a href="https://www.dhlottery.co.kr/lt645/result" rel="noreferrer">동행복권 로또 6/45 추첨결과</a> · 자동 저장 브랜치의 최신 체크포인트를 읽습니다.</footer>
+<script>
+const STATE_URL = 'https://raw.githubusercontent.com/gusehsp/LottoMinute-V3-Cloud/runtime-state/state.json';
+const fmt = n => new Intl.NumberFormat('ko-KR').format(n ?? 0);
+const rankName = r => ({1:'1등',2:'2등',3:'3등',4:'4등',5:'5등'})[r] || '미당첨';
+function localTime(s){if(!s)return '—';const d=new Date(s);return isNaN(d)?s:new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',dateStyle:'medium',timeStyle:'short'}).format(d)+' KST'}
+function balls(nums, bonus){return `<div class="balls">${(nums||[]).map(n=>`<span class="ball">${n}</span>`).join('')}${bonus?`<span class="ball bonus">${bonus}</span>`:''}</div>`}
+function setText(id,value){document.getElementById(id).textContent=value}
+function show(state){
+ const stopped=!!state.target_hit;const pill=document.getElementById('status');pill.className='pill '+(stopped?'stopped':'running');pill.innerHTML=`<i class="dot"></i><span>${stopped?(state.stop_reason||'2등 이상 적중'):'연구 진행 중'}</span>`;
+ setText('iteration',fmt(state.iteration));setText('cycle',`설정 탐색 사이클 ${fmt(state.search_cycle||0)} · 분마다 결과 저장`);setText('rounds',fmt(state.backtest?.rounds_evaluated));setText('target',state.target_round?`${fmt(state.target_round)}회`:'—');setText('updated',`마지막 저장 ${localTime(state.updated_at)}`);
+ const hits=(state.future_results||[]).filter(x=>x.best_rank===1||x.best_rank===2);setText('future-hit',hits.length?`${hits.length}회`:'없음');setText('future-detail',hits.length?hits.map(x=>`${x.round}회 ${rankName(x.best_rank)}`).join(' · '):'현재까지 2등 이상 없음');
+ const draw=state.latest_draw;document.getElementById('latest').innerHTML=draw?`<div class="value small">${fmt(draw.round)}회 · ${draw.date?.length===8?draw.date.slice(0,4)+'-'+draw.date.slice(4,6)+'-'+draw.date.slice(6):draw.date||''}</div>${balls(draw.main,draw.bonus)}<div class="sub">금색 공은 보너스 번호</div>`:'<div class="empty">아직 저장된 추첨 결과가 없습니다.</div>';
+ const games=state.next_games||[];document.getElementById('games').innerHTML=games.length?games.map((game,i)=>`<div class="ticket"><div class="ticket-title">게임 ${String.fromCharCode(65+i)}</div>${balls(game)}<p>연구 기록용 · 구매 아님</p></div>`).join(''):'<div class="empty">아직 생성된 연구 조합이 없습니다.</div>';
+ const br=state.backtest||{};document.getElementById('rank-table').innerHTML=[1,2,3,4,5].map(r=>`<tr><td>${r}등</td><td>${fmt(br.ticket_ranks?.[String(r)])}</td><td>${fmt(br.winning_rounds?.[String(r)])}</td><td>${fmt(br.holdout_ticket_ranks?.[String(r)])}</td></tr>`).join('');
+ setText('config',`선택 설정: 이동 ${state.selected_config?.movement_prior??'—'} · 쌍 ${state.selected_config?.pair_prior??'—'} · 최근 계산 ${localTime(state.updated_at)}`);
+ const den=8145060,p2=6/den,per=1-Math.pow(1-p2,5);setText('odds',`약 1 / ${fmt(Math.round(1/per))}`);document.getElementById('meter').style.width='100%';
+ const results=state.future_results||[];document.getElementById('future-results').innerHTML=results.length?`<table><thead><tr><th>회차</th><th>결과</th><th>게임별 최고 등수</th><th>보너스 포함 여부 반영</th></tr></thead><tbody>${results.map(x=>`<tr><td>${fmt(x.round)}회</td><td>${rankName(x.best_rank)}</td><td>${(x.rank_by_ticket||[]).map((r,i)=>`게임 ${String.fromCharCode(65+i)} ${rankName(r)}`).join(' · ')}</td><td>반영</td></tr>`).join('')}</tbody></table>`:'<div class="empty">첫 미래 추첨 결과를 기다리는 중입니다.</div>';
+}
+async function load(){try{const r=await fetch(STATE_URL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('아직 첫 클라우드 체크포인트가 없습니다.');show(await r.json())}catch(e){const p=document.getElementById('status');p.className='pill';p.innerHTML='<i class="dot"></i><span>첫 체크포인트 대기</span>';setText('updated',e.message);setText('odds','약 1 / 271,000');}}
+load();setInterval(load,60000);
+</script>
+</body>
+</html>
+
