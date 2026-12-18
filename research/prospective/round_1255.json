@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "round": 1255,
+  "history_through_round": 1254,
+  "draw_date_kst": "2026-12-19",
+  "registered_at_utc": "2026-12-18T11:27:33+00:00",
+  "freeze_deadline_utc": "2026-12-19T00:00:00Z",
+  "source_history_git_blob_sha": "24f4fe77880b5bd2d7d8462c9d2757a1ede15bb1",
+  "source_branch_head": "296afd18f7bc7c6c6ac85915b28456083276395e",
+  "research_provenance": "Previously fixed virtual sets in ChatGPT research conversation; exact producing model version not independently verified.",
+  "latest_historical_log_version": "V10023411 (exploration; not proof of prospective model performance)",
+  "research": [
+    [
+      2,
+      3,
+      20,
+      25,
+      26,
+      28
+    ],
+    [
+      11,
+      12,
+      16,
+      24,
+      30,
+      36
+    ],
+    [
+      8,
+      23,
+      34,
+      37,
+      41,
+      42
+    ],
+    [
+      1,
+      7,
+      13,
+      14,
+      17,
+      18
+    ],
+    [
+      9,
+      10,
+      15,
+      21,
+      35,
+      44
+    ]
+  ],
+  "control_method": "One seeded uniform shuffle of 45 numbers, first 30 split into five disjoint tickets, matching research portfolio overlap structure.",
+  "control_seed": 125520261218,
+  "control": [
+    [
+      4,
+      14,
+      25,
+      32,
+      33,
+      41
+    ],
+    [
+      1,
+      6,
+      7,
+      16,
+      35,
+      42
+    ],
+    [
+      3,
+      11,
+      13,
+      18,
+      24,
+      26
+    ],
+    [
+      12,
+      20,
+      21,
+      30,
+      36,
+      39
+    ],
+    [
+      8,
+      9,
+      22,
+      27,
+      31,
+      43
+    ]
+  ],
+  "status": "preregistered; actual results pending",
+  "virtual_only": true,
+  "spend_krw": 0,
+  "analysis_plan": "Report both groups and all registered metrics; no replacement, retroactive optimization or repeated testing as independent evidence.",
+  "registration_sha256": "18bee638024c7f5a00cf2d0cac3a9867489597fe5255a890224052a6e2a1d13c",
+  "settlement_not_before_utc": "2026-12-19T12:30:00Z"
+}
