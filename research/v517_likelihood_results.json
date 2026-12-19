@@ -1,0 +1,122 @@
+{
+  "version": "V5.17",
+  "classification": "reused historical exploration, not independent prospective validation",
+  "source_sha256": "c7c75396208702c4bc5239db0396e94a99b05bd3374186db89d6278e1169a714",
+  "data_cutoff": 1254,
+  "preserved_prospective_round": 1255,
+  "self_test_groups": 5,
+  "method": "Exact normalized weighted six-subset likelihood, sequential mixture of seven fixed candidate models, Brier score, development-only selection.",
+  "caution": "Historical data and many prior model searches reused. Likelihood ratios here descriptive, not confirmatory. No evidence by itself of rank-two advantage.",
+  "results": {
+    "development": {
+      "rounds": [
+        201,
+        900
+      ],
+      "n": 700,
+      "uniform_brier": 0.11555555555555516,
+      "models": {
+        "hot25": {
+          "log_likelihood_ratio": -16.506450686042324,
+          "likelihood_ratio": 6.781715258326717e-08,
+          "mean_brier": 0.11568260263747972
+        },
+        "cold25": {
+          "log_likelihood_ratio": -36.27202691391878,
+          "likelihood_ratio": 1.7670907919381638e-16,
+          "mean_brier": 0.11582509419121395
+        },
+        "hot100": {
+          "log_likelihood_ratio": -32.098631806956284,
+          "likelihood_ratio": 1.1474699726218214e-14,
+          "mean_brier": 0.11579701480641706
+        },
+        "cold100": {
+          "log_likelihood_ratio": -57.18636353094104,
+          "likelihood_ratio": 1.4597479647137358e-25,
+          "mean_brier": 0.11598748173149295
+        },
+        "hot250": {
+          "log_likelihood_ratio": -29.702501140737148,
+          "likelihood_ratio": 1.2599916175276782e-13,
+          "mean_brier": 0.11577555021211233
+        },
+        "cold250": {
+          "log_likelihood_ratio": -39.566893427688925,
+          "likelihood_ratio": 6.55113453569263e-18,
+          "mean_brier": 0.11585490503916221
+        },
+        "repeat_transition": {
+          "log_likelihood_ratio": 0.5235331073745719,
+          "likelihood_ratio": 1.687980944614518,
+          "mean_brier": 0.11555166215144416
+        }
+      },
+      "uniform_mixture": {
+        "log_likelihood_ratio": -1.4223770015041688,
+        "likelihood_ratio": 0.24114014463311545,
+        "maximum_likelihood_ratio": 1.72552106878741,
+        "mean_brier": 0.11556745824024037
+      },
+      "development_selected": null,
+      "selected_evaluation_metrics": null
+    },
+    "reused_evaluation": {
+      "rounds": [
+        901,
+        1254
+      ],
+      "n": 354,
+      "uniform_brier": 0.11555555555555504,
+      "models": {
+        "hot25": {
+          "log_likelihood_ratio": -17.425943325875686,
+          "likelihood_ratio": 2.7040142227960867e-08,
+          "mean_brier": 0.11582293883579439
+        },
+        "cold25": {
+          "log_likelihood_ratio": -6.3497287518725205,
+          "likelihood_ratio": 0.001747221002415758,
+          "mean_brier": 0.11565712252110963
+        },
+        "hot100": {
+          "log_likelihood_ratio": -27.384513290774905,
+          "likelihood_ratio": 1.2795491958474795e-12,
+          "mean_brier": 0.11595810555706032
+        },
+        "cold100": {
+          "log_likelihood_ratio": -11.184295505534571,
+          "likelihood_ratio": 1.3890637505394581e-05,
+          "mean_brier": 0.11572687340343664
+        },
+        "hot250": {
+          "log_likelihood_ratio": -22.161601432982202,
+          "likelihood_ratio": 2.3732243053849327e-10,
+          "mean_brier": 0.1158854028478988
+        },
+        "cold250": {
+          "log_likelihood_ratio": -10.30366562449247,
+          "likelihood_ratio": 3.351003457304164e-05,
+          "mean_brier": 0.11572245760104075
+        },
+        "repeat_transition": {
+          "log_likelihood_ratio": -0.9025549916798603,
+          "likelihood_ratio": 0.40553220355301656,
+          "mean_brier": 0.11556916539379403
+        }
+      },
+      "uniform_mixture": {
+        "log_likelihood_ratio": -2.8440494874780335,
+        "likelihood_ratio": 0.058189550358036427,
+        "maximum_likelihood_ratio": 12.42381246231357,
+        "mean_brier": 0.1155980798912852
+      },
+      "development_selected": "repeat_transition",
+      "selected_evaluation_metrics": {
+        "log_likelihood_ratio": -0.9025549916798603,
+        "mean_brier": 0.11556916539379403
+      }
+    }
+  },
+  "recommendation": "uniform baseline remains default; test future frozen model only as experiment"
+}
