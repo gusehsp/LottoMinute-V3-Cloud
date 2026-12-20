@@ -1,0 +1,169 @@
+{
+  "version": 10023419,
+  "github_version": "V5.18",
+  "classification": "reused historical exploration, not independent prospective validation",
+  "rounds": [
+    901,
+    1254
+  ],
+  "seeds": [
+    13169,
+    23169,
+    33169
+  ],
+  "n_per_arm": 5310,
+  "hypothesis": "exact uniform plus geometry/transition/bonus weighted triple and quad supersets",
+  "mass": [
+    0.9,
+    0.05,
+    0.05
+  ],
+  "motif_window": 50,
+  "transition_window": 100,
+  "movement_paths": 625,
+  "valid_number_path_pairs": 18305,
+  "metrics": [
+    "first",
+    "second",
+    "at_least_five",
+    "at_least_four",
+    "four_plus_bonus"
+  ],
+  "counts": [
+    [
+      0,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0
+    ]
+  ],
+  "counts_by_seed": [
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ]
+  ],
+  "mean_matches": [
+    0.8052730696798494,
+    0.8035781544256121
+  ],
+  "mean_matches_by_seed": [
+    [
+      0.8225988700564971,
+      0.8163841807909604,
+      0.7768361581920904
+    ],
+    [
+      0.823728813559322,
+      0.8056497175141243,
+      0.7813559322033898
+    ]
+  ],
+  "mean_difference": 0.0016949152542372872,
+  "mean_log_gain": -0.02515698512040889,
+  "uniform_expected_matches": 0.8,
+  "unique_five_and_second_plus": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "unique_events": [
+    [
+      [],
+      []
+    ],
+    [
+      [],
+      []
+    ]
+  ],
+  "descriptive_sign_p": 0.5329602114226832,
+  "correction_provisional": 4206,
+  "descriptive_adjusted_p": 1.0,
+  "descriptive_moving_block_ci": [
+    -0.004896421845574387,
+    0.00847457627118644
+  ],
+  "bootstrap_reps": 10000,
+  "block_size": 8,
+  "leakage_counterfactual_rounds": 354,
+  "leakage_counterfactual_tickets_both_arms": 10620,
+  "hashes": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "verify_V10023419.py": "19814468c6a8cd622049118e9fef0b71af267ac85977f2a4f1c281e10224f1ef"
+  },
+  "parent_sha": "9a094f49d2b47295f2efd460ccfc409d37fbc8662d3a32605e1bea1a050a7234",
+  "prospective": "No prospective registration or settlement modified",
+  "conclusion": "Uniform baseline retained; reused history cannot establish an advantage.",
+  "archive_version_audit": {
+    "existing_unique_version_records": 3418,
+    "version_range": [
+      10020001,
+      10023418
+    ],
+    "missing_versions": 0,
+    "overlap_between_tables": 0,
+    "legacy_model_records": 2986,
+    "verification_records": 432,
+    "cumulative_hypothesis_count_verified": false,
+    "note": "Version records are not equivalent to independent hypothesis tests; prior 4205 count remains provisional."
+  },
+  "github_source_commit": "0e13144acd89d56fc30c9b92f6213f484c610c98",
+  "github_source_readback_blob_sha": "c2acd1372b475c605ff3609e54db81fe859a7ca0",
+  "github_source_readback_exact": true
+}
