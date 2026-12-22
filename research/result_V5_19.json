@@ -1,0 +1,150 @@
+{
+  "version": 10023436,
+  "classification": "reused historical exploration",
+  "arms": [
+    "joint_path_motif",
+    "uniform"
+  ],
+  "seeds": [
+    23436,
+    33436,
+    43436
+  ],
+  "mass": [
+    0.9,
+    0.05,
+    0.025,
+    0.025
+  ],
+  "rounds": [
+    901,
+    1254
+  ],
+  "n_per_arm": 5310,
+  "counts": [
+    [
+      0,
+      0,
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      11,
+      0
+    ]
+  ],
+  "counts_by_seed": [
+    [
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ]
+    ]
+  ],
+  "mean_matches": [
+    0.7853107344632768,
+    0.7815442561205274
+  ],
+  "mean_by_seed": [
+    [
+      0.7926553672316384,
+      0.7870056497175141,
+      0.7762711864406779
+    ],
+    [
+      0.7909604519774012,
+      0.7706214689265537,
+      0.7830508474576271
+    ]
+  ],
+  "mean_difference": 0.0037664783427495295,
+  "unique": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "unique_events": [
+    [
+      [],
+      []
+    ],
+    [
+      [],
+      []
+    ]
+  ],
+  "log_gain": -0.010121019705901709,
+  "ci": [
+    -0.0015065913370998119,
+    0.009227871939736346
+  ],
+  "p": 0.08881491837555182,
+  "provisional_adjusted_p": 1,
+  "provisional_test_count": 4253,
+  "leakage_rounds": 354,
+  "leakage_tickets": 10620,
+  "normalization_test": "passed exhaustive small universe",
+  "source_sha": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+  "code_sha": "80f10b447b937d33c285ec5347a61e7e4099b81241b7e7f5c353542471ed7d31",
+  "dependency_sha": "19814468c6a8cd622049118e9fef0b71af267ac85977f2a4f1c281e10224f1ef",
+  "archive_audit_summary": {
+    "parent_sha256": "d2892292375b51496f2d7c884e0628a5660b756604644fdd55ae88cb6d691388",
+    "existing_versions": 3419,
+    "imported_prior_reports": 16,
+    "new_execution": 1,
+    "total_versions": 3436,
+    "missing_versions": 0,
+    "hypothesis_count_verified": false
+  },
+  "github_source_commit": "c518c8ad3333ca5810ffc1579adb28f9753fac78",
+  "github_source_readback_exact": true
+}
