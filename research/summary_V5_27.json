@@ -1,0 +1,394 @@
+{
+  "version": "V5.27",
+  "scope": "fixed historical feature path and weights; synthetic independent uniform main draws for training and test; reselect all 2978 models and meta rule chronologically for each history; not full synthetic-feature retraining or prospective evidence",
+  "input_sha256": {
+    "original_v1_run.py": "e4e58e41d403d62f54a62d7d29213d9cb36e9d1537c39e684800d03e094b0c4a",
+    "legacy_results.csv": "5f99b30f5077e7a09cb5508652ce34e41756a3b36748118a04015794f972d70e",
+    "history.csv": "07db981c3cc999af747fc29fb6baf7eff594eabbedb609a77c2069ad0b6857aa",
+    "result_V5_26.json": "8da4b3f2a4d018f821e085611554f5e0ff135ad3d8a62864665093a6f349a582"
+  },
+  "null_histories": 128,
+  "null_seeds": [
+    527001,
+    527002,
+    527003,
+    527004,
+    527005,
+    527006,
+    527007,
+    527008,
+    527009,
+    527010,
+    527011,
+    527012,
+    527013,
+    527014,
+    527015,
+    527016,
+    527017,
+    527018,
+    527019,
+    527020,
+    527021,
+    527022,
+    527023,
+    527024,
+    527025,
+    527026,
+    527027,
+    527028,
+    527029,
+    527030,
+    527031,
+    527032,
+    527033,
+    527034,
+    527035,
+    527036,
+    527037,
+    527038,
+    527039,
+    527040,
+    527041,
+    527042,
+    527043,
+    527044,
+    527045,
+    527046,
+    527047,
+    527048,
+    527049,
+    527050,
+    527051,
+    527052,
+    527053,
+    527054,
+    527055,
+    527056,
+    527057,
+    527058,
+    527059,
+    527060,
+    527061,
+    527062,
+    527063,
+    527064,
+    527065,
+    527066,
+    527067,
+    527068,
+    527069,
+    527070,
+    527071,
+    527072,
+    527073,
+    527074,
+    527075,
+    527076,
+    527077,
+    527078,
+    527079,
+    527080,
+    527081,
+    527082,
+    527083,
+    527084,
+    527085,
+    527086,
+    527087,
+    527088,
+    527089,
+    527090,
+    527091,
+    527092,
+    527093,
+    527094,
+    527095,
+    527096,
+    527097,
+    527098,
+    527099,
+    527100,
+    527101,
+    527102,
+    527103,
+    527104,
+    527105,
+    527106,
+    527107,
+    527108,
+    527109,
+    527110,
+    527111,
+    527112,
+    527113,
+    527114,
+    527115,
+    527116,
+    527117,
+    527118,
+    527119,
+    527120,
+    527121,
+    527122,
+    527123,
+    527124,
+    527125,
+    527126,
+    527127,
+    527128
+  ],
+  "training_rounds": [
+    701,
+    1253
+  ],
+  "test_rounds": [
+    1001,
+    1253
+  ],
+  "models": 2978,
+  "actual_primary_reproduction": {
+    "arms": 8,
+    "meta_blocks": 13,
+    "pass": true
+  },
+  "per_arm_test_tickets_per_history": 20240,
+  "test_model_arm_tickets_all_null_histories": 20725760,
+  "strategies": {
+    "uniform": {
+      "observed_mean": 0.7919466403162055,
+      "null_mean": 0.7995904613389329,
+      "null_sd": 0.0031734937930690947,
+      "null_quantiles": [
+        0.7936314229249013,
+        0.7997776679841893,
+        0.8053767292490123
+      ],
+      "exact_fair_mean": 0.8,
+      "absolute_tail": {
+        "exceedances": 128,
+        "plus_one_tail": 1.0
+      }
+    },
+    "W60_K1": {
+      "observed_mean": 0.8186264822134391,
+      "null_mean": 0.7991249536808301,
+      "null_sd": 0.012178986762803429,
+      "null_quantiles": [
+        0.7753026185770753,
+        0.8002717391304345,
+        0.8205360671936761
+      ],
+      "exact_fair_mean": 0.8,
+      "absolute_tail": {
+        "exceedances": 6,
+        "plus_one_tail": 0.05426356589147287
+      },
+      "observed_paired_delta": 0.026679841897233603,
+      "null_paired_quantiles": [
+        -0.024635622529644224,
+        0.001259881422924547,
+        0.020395256916996504
+      ],
+      "paired_tail": {
+        "exceedances": 2,
+        "plus_one_tail": 0.023255813953488372
+      },
+      "max7_paired_tail": {
+        "exceedances": 7,
+        "plus_one_tail": 0.06201550387596899
+      }
+    },
+    "W60_K40": {
+      "observed_mean": 0.808448616600791,
+      "null_mean": 0.8002686511857708,
+      "null_sd": 0.006774330333543779,
+      "null_quantiles": [
+        0.7883572134387358,
+        0.8007164031620551,
+        0.8136487154150193
+      ],
+      "exact_fair_mean": 0.8,
+      "absolute_tail": {
+        "exceedances": 14,
+        "plus_one_tail": 0.11627906976744186
+      },
+      "observed_paired_delta": 0.016501976284585496,
+      "null_paired_quantiles": [
+        -0.015427371541501363,
+        0.0013586956521736693,
+        0.013528903162055916
+      ],
+      "paired_tail": {
+        "exceedances": 2,
+        "plus_one_tail": 0.023255813953488372
+      },
+      "max7_paired_tail": {
+        "exceedances": 27,
+        "plus_one_tail": 0.21705426356589147
+      }
+    },
+    "W120_K1": {
+      "observed_mean": 0.812203557312253,
+      "null_mean": 0.8001088500494072,
+      "null_sd": 0.0136294147611921,
+      "null_quantiles": [
+        0.7725691699604734,
+        0.7995800395256918,
+        0.8248888339920948
+      ],
+      "exact_fair_mean": 0.8,
+      "absolute_tail": {
+        "exceedances": 27,
+        "plus_one_tail": 0.21705426356589147
+      },
+      "observed_paired_delta": 0.02025691699604748,
+      "null_paired_quantiles": [
+        -0.02851408102766712,
+        -0.0003211462450595781,
+        0.026854001976285145
+      ],
+      "paired_tail": {
+        "exceedances": 9,
+        "plus_one_tail": 0.07751937984496124
+      },
+      "max7_paired_tail": {
+        "exceedances": 16,
+        "plus_one_tail": 0.13178294573643412
+      }
+    },
+    "W120_K40": {
+      "observed_mean": 0.7991106719367586,
+      "null_mean": 0.7996993113883399,
+      "null_sd": 0.0075376230356341304,
+      "null_quantiles": [
+        0.7865254446640318,
+        0.7986907114624506,
+        0.8147208498023715
+      ],
+      "exact_fair_mean": 0.8,
+      "absolute_tail": {
+        "exceedances": 61,
+        "plus_one_tail": 0.4806201550387597
+      },
+      "observed_paired_delta": 0.007164031620553013,
+      "null_paired_quantiles": [
+        -0.01500370553359684,
+        0.0001482213438736002,
+        0.01662425889328101
+      ],
+      "paired_tail": {
+        "exceedances": 28,
+        "plus_one_tail": 0.2248062015503876
+      },
+      "max7_paired_tail": {
+        "exceedances": 82,
+        "plus_one_tail": 0.6434108527131783
+      }
+    },
+    "W240_K1": {
+      "observed_mean": 0.8157608695652171,
+      "null_mean": 0.7987980175395257,
+      "null_sd": 0.011892804822589333,
+      "null_quantiles": [
+        0.7749073616600792,
+        0.7994071146245059,
+        0.8192749505928851
+      ],
+      "exact_fair_mean": 0.8,
+      "absolute_tail": {
+        "exceedances": 7,
+        "plus_one_tail": 0.06201550387596899
+      },
+      "observed_paired_delta": 0.023814229249011554,
+      "null_paired_quantiles": [
+        -0.026312994071146283,
+        -0.00014822134387348918,
+        0.02211833003952573
+      ],
+      "paired_tail": {
+        "exceedances": 3,
+        "plus_one_tail": 0.031007751937984496
+      },
+      "max7_paired_tail": {
+        "exceedances": 11,
+        "plus_one_tail": 0.09302325581395349
+      }
+    },
+    "W240_K40": {
+      "observed_mean": 0.7956027667984189,
+      "null_mean": 0.799900799777668,
+      "null_sd": 0.006420271439689484,
+      "null_quantiles": [
+        0.7883510375494072,
+        0.7994812252964432,
+        0.8150506422924902
+      ],
+      "exact_fair_mean": 0.8,
+      "absolute_tail": {
+        "exceedances": 97,
+        "plus_one_tail": 0.7596899224806202
+      },
+      "observed_paired_delta": 0.003656126482213362,
+      "null_paired_quantiles": [
+        -0.010933794466402658,
+        -9.881422924923333e-05,
+        0.014357707509881837
+      ],
+      "paired_tail": {
+        "exceedances": 40,
+        "plus_one_tail": 0.3178294573643411
+      },
+      "max7_paired_tail": {
+        "exceedances": 98,
+        "plus_one_tail": 0.7674418604651163
+      }
+    },
+    "nested_adaptive": {
+      "observed_mean": 0.8089426877470359,
+      "null_mean": 0.7998625864624507,
+      "null_sd": 0.01055975233564101,
+      "null_quantiles": [
+        0.7802544466403166,
+        0.8011363636363639,
+        0.8170256916996047
+      ],
+      "exact_fair_mean": 0.8,
+      "absolute_tail": {
+        "exceedances": 22,
+        "plus_one_tail": 0.17829457364341086
+      },
+      "observed_paired_delta": 0.016996047430830385,
+      "null_paired_quantiles": [
+        -0.0218737648221343,
+        0.0013586956521736693,
+        0.017674160079051704
+      ],
+      "paired_tail": {
+        "exceedances": 6,
+        "plus_one_tail": 0.05426356589147287
+      },
+      "max7_paired_tail": {
+        "exceedances": 26,
+        "plus_one_tail": 0.20930232558139536
+      }
+    }
+  },
+  "best_observed": "W60_K1",
+  "max7_paired_delta": {
+    "observed": 0.026679841897233603,
+    "null_mean": 0.01052796133893288,
+    "null_quantiles": [
+      -0.0060140810276676695,
+      0.009634387351778073,
+      0.030720108695652306
+    ],
+    "exceedances": 7,
+    "plus_one_tail": 0.06201550387596899
+  },
+  "note": "The observed feature path uses real earlier draws and is held fixed in each synthetic history; conditional simulation cannot supply an unconditional corrected significance test of the actual observed pipeline. Empirical tail limited by 128 trials. Shared portfolios, strategies and rounds within each history not independent. Primary mean only; no rare event inference.",
+  "elapsed_seconds": 30.96,
+  "numpy_version": "2.3.5",
+  "full_result_sha256": "5eb729f55bbf7c3e42a1da006fa79634cd6de1324f8eb85ba252b945643252d2",
+  "npz_sha256": "5ecaf54b86db50f1a7b270cfe560d0363f87ac9b4a9ed4db4bb828ea2ac50319"
+}
