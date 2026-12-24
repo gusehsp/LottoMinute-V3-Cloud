@@ -1,0 +1,334 @@
+{
+  "version": "V5.29",
+  "scope": "exact mathematical fair-draw portfolio coverage; abstract labels only, no predictions or purchases",
+  "source_v528_sha256": "9b4849f3933890ffcfc5d3a6f9766aee52a563d5de6b91e437e6d980b1713be9",
+  "main_combinations_enumerated": 8145060,
+  "seven_set_space": 45379620,
+  "families": {
+    "common_0": {
+      "common_label_count": 0,
+      "max_pair_overlap": 0,
+      "pair_overlap_counts": {
+        "0": 10,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "distinct_covering_seven_sets": 195,
+      "duplicate_seven_set_exposures": 0,
+      "prob_second_plus": 4.297083139964592e-06,
+      "prob_first": 6.138690199949418e-07,
+      "prob_at_least_one_3plus": 0.11867929763562209,
+      "prob_at_least_one_4plus": 0.006967413376942589,
+      "prob_at_least_one_5plus": 0.0001442592196988113,
+      "expected_max_matches": 1.8346531517263225,
+      "expected_ticket_matches": 0.8,
+      "main_max_counts": [
+        5005,
+        2361330,
+        4812075,
+        909900,
+        55575,
+        1170,
+        5
+      ],
+      "ticket_counts": [
+        16313115,
+        17272710,
+        6168825,
+        913900,
+        55575,
+        1170,
+        5
+      ]
+    },
+    "common_1": {
+      "common_label_count": 1,
+      "max_pair_overlap": 1,
+      "pair_overlap_counts": {
+        "0": 0,
+        "1": 10,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "distinct_covering_seven_sets": 195,
+      "duplicate_seven_set_exposures": 0,
+      "prob_second_plus": 4.297083139964592e-06,
+      "prob_first": 6.138690199949418e-07,
+      "prob_at_least_one_3plus": 0.11462776210365547,
+      "prob_at_least_one_4plus": 0.006967413376942589,
+      "prob_at_least_one_5plus": 0.0001442592196988113,
+      "expected_max_matches": 1.737385359960516,
+      "expected_ticket_matches": 0.8,
+      "main_max_counts": [
+        27132,
+        3076328,
+        4107950,
+        876900,
+        55575,
+        1170,
+        5
+      ],
+      "ticket_counts": [
+        16313115,
+        17272710,
+        6168825,
+        913900,
+        55575,
+        1170,
+        5
+      ]
+    },
+    "common_2": {
+      "common_label_count": 2,
+      "max_pair_overlap": 2,
+      "pair_overlap_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 10,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "distinct_covering_seven_sets": 195,
+      "duplicate_seven_set_exposures": 0,
+      "prob_second_plus": 4.297083139964592e-06,
+      "prob_first": 6.138690199949418e-07,
+      "prob_at_least_one_3plus": 0.10473710445349696,
+      "prob_at_least_one_4plus": 0.006923214807502953,
+      "prob_at_least_one_5plus": 0.0001442592196988113,
+      "expected_max_matches": 1.6403778486591873,
+      "expected_ticket_matches": 0.8,
+      "main_max_counts": [
+        100947,
+        3637910,
+        3553113,
+        796700,
+        55215,
+        1170,
+        5
+      ],
+      "ticket_counts": [
+        16313115,
+        17272710,
+        6168825,
+        913900,
+        55575,
+        1170,
+        5
+      ]
+    },
+    "common_3": {
+      "common_label_count": 3,
+      "max_pair_overlap": 3,
+      "pair_overlap_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 10,
+        "4": 0,
+        "5": 0
+      },
+      "distinct_covering_seven_sets": 195,
+      "duplicate_seven_set_exposures": 0,
+      "prob_second_plus": 4.297083139964592e-06,
+      "prob_first": 6.138690199949418e-07,
+      "prob_at_least_one_3plus": 0.09242105030533845,
+      "prob_at_least_one_4plus": 0.006547526967266048,
+      "prob_at_least_one_5plus": 0.0001442592196988113,
+      "expected_max_matches": 1.5388811132146356,
+      "expected_ticket_matches": 0.8,
+      "main_max_counts": [
+        296010,
+        3971106,
+        3125169,
+        699445,
+        52155,
+        1170,
+        5
+      ],
+      "ticket_counts": [
+        16313115,
+        17272710,
+        6168825,
+        913900,
+        55575,
+        1170,
+        5
+      ]
+    },
+    "common_4": {
+      "common_label_count": 4,
+      "max_pair_overlap": 4,
+      "pair_overlap_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 10,
+        "5": 0
+      },
+      "distinct_covering_seven_sets": 195,
+      "duplicate_seven_set_exposures": 0,
+      "prob_second_plus": 4.297083139964592e-06,
+      "prob_first": 6.138690199949418e-07,
+      "prob_at_least_one_3plus": 0.07901599251570891,
+      "prob_at_least_one_4plus": 0.005850171760551795,
+      "prob_at_least_one_5plus": 0.00013934826753885177,
+      "expected_max_matches": 1.4088038639371594,
+      "expected_ticket_matches": 0.8,
+      "main_max_counts": [
+        736281,
+        4035146,
+        2730043,
+        595940,
+        46515,
+        1130,
+        5
+      ],
+      "ticket_counts": [
+        16313115,
+        17272710,
+        6168825,
+        913900,
+        55575,
+        1170,
+        5
+      ]
+    },
+    "common_5": {
+      "common_label_count": 5,
+      "max_pair_overlap": 5,
+      "pair_overlap_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 10
+      },
+      "distinct_covering_seven_sets": 185,
+      "duplicate_seven_set_exposures": 10,
+      "prob_second_plus": 4.07671990201769e-06,
+      "prob_first": 6.138690199949418e-07,
+      "prob_at_least_one_3plus": 0.06053239632366121,
+      "prob_at_least_one_4plus": 0.004578235151122275,
+      "prob_at_least_one_5plus": 0.00011847672085902375,
+      "expected_max_matches": 1.1954141528730298,
+      "expected_ticket_matches": 0.8,
+      "main_max_counts": [
+        1623160,
+        3838380,
+        2190480,
+        455750,
+        36325,
+        960,
+        5
+      ],
+      "ticket_counts": [
+        16313115,
+        17272710,
+        6168825,
+        913900,
+        55575,
+        1170,
+        5
+      ]
+    },
+    "cycle_4": {
+      "common_label_count": null,
+      "max_pair_overlap": 4,
+      "pair_overlap_counts": {
+        "0": 3,
+        "1": 0,
+        "2": 3,
+        "3": 0,
+        "4": 4,
+        "5": 0
+      },
+      "distinct_covering_seven_sets": 195,
+      "duplicate_seven_set_exposures": 0,
+      "prob_second_plus": 4.297083139964592e-06,
+      "prob_first": 6.138690199949418e-07,
+      "prob_at_least_one_3plus": 0.08826024608781273,
+      "prob_at_least_one_4plus": 0.006259867944496418,
+      "prob_at_least_one_5plus": 0.0001422948388348275,
+      "expected_max_matches": 1.4628842513130658,
+      "expected_ticket_matches": 0.8,
+      "main_max_counts": [
+        736281,
+        3673314,
+        3016580,
+        667898,
+        49828,
+        1154,
+        5
+      ],
+      "ticket_counts": [
+        16313115,
+        17272710,
+        6168825,
+        913900,
+        55575,
+        1170,
+        5
+      ]
+    },
+    "mixed": {
+      "common_label_count": null,
+      "max_pair_overlap": 5,
+      "pair_overlap_counts": {
+        "0": 7,
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "distinct_covering_seven_sets": 194,
+      "duplicate_seven_set_exposures": 1,
+      "prob_second_plus": 4.275046816169901e-06,
+      "prob_first": 6.138690199949418e-07,
+      "prob_at_least_one_3plus": 0.10112264366376675,
+      "prob_at_least_one_4plus": 0.006391727009991332,
+      "prob_at_least_one_5plus": 0.00013873439851885683,
+      "expected_max_matches": 1.6669060755844647,
+      "expected_ticket_matches": 0.8,
+      "main_max_counts": [
+        134596,
+        3320724,
+        3866090,
+        771589,
+        50931,
+        1125,
+        5
+      ],
+      "ticket_counts": [
+        16313115,
+        17272710,
+        6168825,
+        913900,
+        55575,
+        1170,
+        5
+      ]
+    }
+  },
+  "max_second_plus_probability_5_distinct": 4.297083139964592e-06,
+  "max_second_plus_equivalent": 4.297083139964592e-06,
+  "single_ticket_second_plus_probability": 8.594166279929184e-07,
+  "single_ticket_expected_main_matches": 0.8,
+  "small_universe_check": {
+    "draws": 280,
+    "hits": 56,
+    "covering_4_sets": 14,
+    "pass": true
+  },
+  "proof": "Each distinct six-set covers 39 possible uniform seven-sets; unions cannot exceed 195. Two distinct tickets share a covered seven-set iff their overlap is 5; any pair max overlap <=4 attains the bound. Each unique 6-set has identical first and second probability. No number pattern has higher marginal chance under fair independent draws.",
+  "elapsed_seconds": 6.45,
+  "numpy_version": "2.3.5"
+}
