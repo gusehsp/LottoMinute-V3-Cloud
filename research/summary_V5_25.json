@@ -1,0 +1,318 @@
+{
+  "version": "V5.25",
+  "scope": "reused historical rounds; different RNG streams not new draws; exploratory, no prospective inference",
+  "input_sha256": {
+    "original_v1_run.py": "e4e58e41d403d62f54a62d7d29213d9cb36e9d1537c39e684800d03e094b0c4a",
+    "history.csv": "07db981c3cc999af747fc29fb6baf7eff594eabbedb609a77c2069ad0b6857aa",
+    "legacy_results.csv": "5f99b30f5077e7a09cb5508652ce34e41756a3b36748118a04015794f972d70e",
+    "result_V5_24.json": "c5cd456dcf61b6d9d8dd45a705d5722195b91db3bcb3c484bd30d601b6487789"
+  },
+  "seeds": [
+    52501,
+    52502,
+    52503,
+    52504,
+    52505,
+    52506,
+    52507,
+    52508,
+    52509,
+    52510,
+    52511,
+    52512
+  ],
+  "validation_rounds": [
+    701,
+    1000
+  ],
+  "test_rounds": [
+    1001,
+    1253
+  ],
+  "models": 2978,
+  "control_note": "Each seed/round shares a uniform same-stream reference across all weights; not N independent controls. Exact expected rare-event count uses ticket marginals, not iid p-values.",
+  "selection_note": "Original validation rank and new-seed validation rank determined only by archived validation values or rounds 701-1000; six previous winners chosen using test outcomes, so diagnostic only.",
+  "bootstrap_note": "Paired means across seed/model portfolios per historical round; circular moving block 20, 4000 replicates. Not simultaneous confidence bounds; exploratory, selection and historical reuse not corrected.",
+  "groups": {
+    "all_models": {
+      "metrics": {
+        "portfolio_max": {
+          "mean_delta": 0.011520750324514151,
+          "ci95": [
+            -0.003500207051978013,
+            0.02586583424471596
+          ],
+          "positive_seeds": 8
+        },
+        "ticket_mean": {
+          "mean_delta": -0.0032083655193055494,
+          "ci95": [
+            -0.0077551686124321655,
+            0.001072197708528839
+          ],
+          "positive_seeds": 3
+        },
+        "four_plus": {
+          "mean_delta": 0.0005802875014046797,
+          "ci95": [
+            -0.001692785410976056,
+            0.0027939338968863497
+          ],
+          "positive_seeds": 6
+        },
+        "five_plus": {
+          "mean_delta": 0.0001473254458917437,
+          "ci95": [
+            0.00013831116372944852,
+            0.00015617382102037688
+          ],
+          "positive_seeds": 12
+        },
+        "second_plus": {
+          "mean_delta": 4.092373496992879e-06,
+          "ci95": [
+            2.9863266059137206e-06,
+            5.364327421733914e-06
+          ],
+          "positive_seeds": 12
+        }
+      },
+      "observed_second_plus": 74,
+      "expected_second_plus_uniform_marginal": 77.70164492342597,
+      "test_tickets": 90412080
+    },
+    "validation_top_1": {
+      "metrics": {
+        "portfolio_max": {
+          "mean_delta": 0.015645586297760215,
+          "ci95": [
+            -0.03821228590250328,
+            0.06719367588932805
+          ],
+          "positive_seeds": 7
+        },
+        "ticket_mean": {
+          "mean_delta": 0.0016798418972332,
+          "ci95": [
+            -0.028952569169960484,
+            0.03188735177865615
+          ],
+          "positive_seeds": 7
+        },
+        "four_plus": {
+          "mean_delta": 0.0026350461133069817,
+          "ci95": [
+            -0.0006587615283267452,
+            0.005434782608695654
+          ],
+          "positive_seeds": 8
+        },
+        "five_plus": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "second_plus": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "observed_second_plus": 0,
+      "expected_second_plus_uniform_marginal": 0.026091888825865002,
+      "test_tickets": 30360
+    },
+    "validation_top_40": {
+      "metrics": {
+        "portfolio_max": {
+          "mean_delta": 0.015760869565217397,
+          "ci95": [
+            -0.0022109683794466393,
+            0.03291162302371544
+          ],
+          "positive_seeds": 10
+        },
+        "ticket_mean": {
+          "mean_delta": -0.0001935111989457974,
+          "ci95": [
+            -0.007350317028985326,
+            0.007002943840579897
+          ],
+          "positive_seeds": 7
+        },
+        "four_plus": {
+          "mean_delta": 0.0006217061923583674,
+          "ci95": [
+            -0.0015770133399209494,
+            0.002841012022397892
+          ],
+          "positive_seeds": 6
+        },
+        "five_plus": {
+          "mean_delta": 0.00013586956521739128,
+          "ci95": [
+            9.881422924901184e-05,
+            0.00018115942028985516
+          ],
+          "positive_seeds": 12
+        },
+        "second_plus": {
+          "mean_delta": 4.11725955204216e-06,
+          "ci95": [
+            0.0,
+            1.2351778656126482e-05
+          ],
+          "positive_seeds": 1
+        }
+      },
+      "observed_second_plus": 1,
+      "expected_second_plus_uniform_marginal": 1.0436755530346,
+      "test_tickets": 1214400
+    },
+    "past_winners_6": {
+      "metrics": {
+        "portfolio_max": {
+          "mean_delta": 0.018802151954325844,
+          "ci95": [
+            -0.006258920729029447,
+            0.042467473649538845
+          ],
+          "positive_seeds": 9
+        },
+        "ticket_mean": {
+          "mean_delta": 0.00023056653491434158,
+          "ci95": [
+            -0.00975639547650419,
+            0.009727849143609989
+          ],
+          "positive_seeds": 5
+        },
+        "four_plus": {
+          "mean_delta": 0.0007685551163812013,
+          "ci95": [
+            -0.0017292490118577112,
+            0.0032114624505928794
+          ],
+          "positive_seeds": 8
+        },
+        "five_plus": {
+          "mean_delta": 0.0002744839701361441,
+          "ci95": [
+            0.00016469038208168644,
+            0.0004117259552042162
+          ],
+          "positive_seeds": 8
+        },
+        "second_plus": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "observed_second_plus": 0,
+      "expected_second_plus_uniform_marginal": 0.15655133295519003,
+      "test_tickets": 182160
+    },
+    "new_validation_top_40": {
+      "metrics": {
+        "portfolio_max": {
+          "mean_delta": 0.01449275362318841,
+          "ci95": [
+            -0.0033889163372858985,
+            0.03180778573781291
+          ],
+          "positive_seeds": 8
+        },
+        "ticket_mean": {
+          "mean_delta": -0.0014995059288535832,
+          "ci95": [
+            -0.008251914525691526,
+            0.005205265974967225
+          ],
+          "positive_seeds": 6
+        },
+        "four_plus": {
+          "mean_delta": 0.000588768115942029,
+          "ci95": [
+            -0.001651226943346508,
+            0.002734272068511201
+          ],
+          "positive_seeds": 6
+        },
+        "five_plus": {
+          "mean_delta": 0.00015645586297760217,
+          "ci95": [
+            0.0001152832674571805,
+            0.00019762845849802388
+          ],
+          "positive_seeds": 12
+        },
+        "second_plus": {
+          "mean_delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "observed_second_plus": 0,
+      "expected_second_plus_uniform_marginal": 1.0436755530346,
+      "test_tickets": 1214400
+    }
+  },
+  "rank_counts": {
+    "1": 8,
+    "2": 66
+  },
+  "unique_round_ticket_tier": 72,
+  "elapsed_seconds": 30.8,
+  "equal_exposure": {
+    "version": "V5.25",
+    "method": "independent uniform portfolios of five disjoint tickets; exact ordered-position sampling",
+    "input_result_sha256": "72da38d113479dbde3645555afc994b90c91a48e293686cf581a2dbe125e13f4",
+    "model": {
+      "four_plus": 126635,
+      "five_plus": 2664,
+      "ticket_mean": 0.799393742517585,
+      "portfolio_max": 1.833490447294211,
+      "first": 8,
+      "second": 66,
+      "second_plus": 74,
+      "tickets": 90412080
+    },
+    "uniform": {
+      "portfolios": 18082416,
+      "tickets": 90412080,
+      "matches": 72324669,
+      "portfolio_max_sum": 33173170,
+      "four_plus": 125626,
+      "five_plus": 2621,
+      "first": 11,
+      "second": 61,
+      "second_plus": 72,
+      "ticket_mean": 0.7999447529577906,
+      "portfolio_max": 1.8345540772870175
+    },
+    "exact_uniform_expectations": {
+      "four_plus": 125987.6671258407,
+      "five_plus": 2608.5552224293006,
+      "first": 11.100234989060855,
+      "second": 66.60140993436512,
+      "second_plus": 77.70164492342597
+    },
+    "scope": "Descriptive equal-exposure comparison; model portfolios share RNG/history unlike independently simulated uniform portfolios; no iid p-value for model pool.",
+    "elapsed_seconds": 23.59
+  },
+  "full_result_sha256": "72da38d113479dbde3645555afc994b90c91a48e293686cf581a2dbe125e13f4",
+  "events_sha256": "a390aba44712873a5f6fb7de4543a1433070f65aaae00341ea7d3ff0bdaec289"
+}
