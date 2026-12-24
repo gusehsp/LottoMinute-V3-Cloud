@@ -1,0 +1,818 @@
+{
+  "version": "V5.26",
+  "scope": "reused historical rounds; chronological selection only, not independent future tests",
+  "input_sha256": {
+    "original_v1_run.py": "e4e58e41d403d62f54a62d7d29213d9cb36e9d1537c39e684800d03e094b0c4a",
+    "history.csv": "07db981c3cc999af747fc29fb6baf7eff594eabbedb609a77c2069ad0b6857aa",
+    "legacy_results.csv": "5f99b30f5077e7a09cb5508652ce34e41756a3b36748118a04015794f972d70e",
+    "summary_V5_25.json": "96e9d297eec83300b91d2feecc2445629f76164c426e0220fa24c015d7a5605b"
+  },
+  "training_seeds": [
+    52601,
+    52602,
+    52603,
+    52604
+  ],
+  "evaluation_seeds": [
+    52611,
+    52612,
+    52613,
+    52614,
+    52615,
+    52616,
+    52617,
+    52618
+  ],
+  "archived_models": 2978,
+  "protocol": {
+    "training_range": [
+      701,
+      1253
+    ],
+    "prequential_rule_history_start": 941,
+    "evaluation_range": [
+      1001,
+      1253
+    ],
+    "windows": [
+      60,
+      120,
+      240
+    ],
+    "top_k": [
+      1,
+      40
+    ],
+    "meta_update_rounds": 20,
+    "meta_score_prior_rounds": 60,
+    "criterion": "average main-number matches per ticket from earlier training-seed outcomes; top K=40 picks one model uniformly for same five-ticket budget",
+    "rank_tie": "lower version; meta tie fixed rule order"
+  },
+  "meta_choices": [
+    {
+      "start_round": 1001,
+      "end_round": 1020,
+      "rule": "W60_K1",
+      "meta_training_rounds": [
+        941,
+        1000
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8187500000000002,
+        "W60_K40": 0.8144270833333332,
+        "W120_K1": 0.7925000000000002,
+        "W120_K40": 0.8072083333333333,
+        "W240_K1": 0.7541666666666668,
+        "W240_K40": 0.7890104166666667
+      }
+    },
+    {
+      "start_round": 1021,
+      "end_round": 1040,
+      "rule": "W60_K1",
+      "meta_training_rounds": [
+        961,
+        1020
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8300000000000001,
+        "W60_K40": 0.8102812499999997,
+        "W120_K1": 0.7583333333333332,
+        "W120_K40": 0.8099583333333332,
+        "W240_K1": 0.7716666666666667,
+        "W240_K40": 0.7976770833333333
+      }
+    },
+    {
+      "start_round": 1041,
+      "end_round": 1060,
+      "rule": "W120_K40",
+      "meta_training_rounds": [
+        981,
+        1040
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8074999999999999,
+        "W60_K40": 0.8013437499999998,
+        "W120_K1": 0.7775000000000002,
+        "W120_K40": 0.8180624999999999,
+        "W240_K1": 0.7720833333333333,
+        "W240_K40": 0.8120312499999999
+      }
+    },
+    {
+      "start_round": 1061,
+      "end_round": 1080,
+      "rule": "W120_K40",
+      "meta_training_rounds": [
+        1001,
+        1060
+      ],
+      "prior_scores": {
+        "W60_K1": 0.7824999999999999,
+        "W60_K40": 0.7921354166666668,
+        "W120_K1": 0.7895833333333332,
+        "W120_K40": 0.8053750000000001,
+        "W240_K1": 0.7875,
+        "W240_K40": 0.7994479166666668
+      }
+    },
+    {
+      "start_round": 1081,
+      "end_round": 1100,
+      "rule": "W120_K1",
+      "meta_training_rounds": [
+        1021,
+        1080
+      ],
+      "prior_scores": {
+        "W60_K1": 0.7587499999999997,
+        "W60_K40": 0.7968020833333332,
+        "W120_K1": 0.8104166666666666,
+        "W120_K40": 0.7881875,
+        "W240_K1": 0.7833333333333333,
+        "W240_K40": 0.7925833333333334
+      }
+    },
+    {
+      "start_round": 1101,
+      "end_round": 1120,
+      "rule": "W240_K1",
+      "meta_training_rounds": [
+        1041,
+        1100
+      ],
+      "prior_scores": {
+        "W60_K1": 0.7924999999999999,
+        "W60_K40": 0.7998125,
+        "W120_K1": 0.7970833333333334,
+        "W120_K40": 0.7841145833333332,
+        "W240_K1": 0.8345833333333332,
+        "W240_K40": 0.7908229166666665
+      }
+    },
+    {
+      "start_round": 1121,
+      "end_round": 1140,
+      "rule": "W240_K1",
+      "meta_training_rounds": [
+        1061,
+        1120
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8312499999999999,
+        "W60_K40": 0.8150416666666664,
+        "W120_K1": 0.8075000000000002,
+        "W120_K40": 0.7937187499999998,
+        "W240_K1": 0.8470833333333332,
+        "W240_K40": 0.7943958333333333
+      }
+    },
+    {
+      "start_round": 1141,
+      "end_round": 1160,
+      "rule": "W60_K1",
+      "meta_training_rounds": [
+        1081,
+        1140
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8275,
+        "W60_K40": 0.8068124999999999,
+        "W120_K1": 0.7924999999999999,
+        "W120_K40": 0.8089999999999998,
+        "W240_K1": 0.8233333333333335,
+        "W240_K40": 0.7872395833333335
+      }
+    },
+    {
+      "start_round": 1161,
+      "end_round": 1180,
+      "rule": "W60_K1",
+      "meta_training_rounds": [
+        1101,
+        1160
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8175000000000001,
+        "W60_K40": 0.80403125,
+        "W120_K1": 0.777083333333333,
+        "W120_K40": 0.7952395833333331,
+        "W240_K1": 0.8020833333333333,
+        "W240_K40": 0.7772604166666663
+      }
+    },
+    {
+      "start_round": 1181,
+      "end_round": 1200,
+      "rule": "W60_K1",
+      "meta_training_rounds": [
+        1121,
+        1180
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8095833333333331,
+        "W60_K40": 0.7875729166666664,
+        "W120_K1": 0.7608333333333335,
+        "W120_K40": 0.7882083333333331,
+        "W240_K1": 0.8041666666666666,
+        "W240_K40": 0.7865625000000002
+      }
+    },
+    {
+      "start_round": 1201,
+      "end_round": 1220,
+      "rule": "W60_K1",
+      "meta_training_rounds": [
+        1141,
+        1200
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8316666666666668,
+        "W60_K40": 0.80784375,
+        "W120_K1": 0.8116666666666668,
+        "W120_K40": 0.7822187499999999,
+        "W240_K1": 0.8079166666666667,
+        "W240_K40": 0.7997395833333333
+      }
+    },
+    {
+      "start_round": 1221,
+      "end_round": 1240,
+      "rule": "W60_K1",
+      "meta_training_rounds": [
+        1161,
+        1220
+      ],
+      "prior_scores": {
+        "W60_K1": 0.852916666666667,
+        "W60_K40": 0.8167604166666667,
+        "W120_K1": 0.836666666666667,
+        "W120_K40": 0.7885624999999997,
+        "W240_K1": 0.7912500000000002,
+        "W240_K40": 0.8016354166666665
+      }
+    },
+    {
+      "start_round": 1241,
+      "end_round": 1253,
+      "rule": "W120_K1",
+      "meta_training_rounds": [
+        1181,
+        1240
+      ],
+      "prior_scores": {
+        "W60_K1": 0.8475,
+        "W60_K40": 0.8428020833333331,
+        "W120_K1": 0.8937500000000003,
+        "W120_K40": 0.8187916666666664,
+        "W240_K1": 0.8158333333333335,
+        "W240_K40": 0.8115729166666666
+      }
+    }
+  ],
+  "causality_tests": {
+    "cut_rounds": [
+      1001,
+      1021,
+      1061,
+      1121,
+      1181,
+      1241,
+      1253
+    ],
+    "all_pass": true
+  },
+  "metrics": {
+    "uniform": {
+      "test_tickets": 20240,
+      "ticket_mean": 0.7919466403162063,
+      "portfolio_max": 1.8102766798418972,
+      "four_plus": 23,
+      "five_plus": 0,
+      "second_plus": 0,
+      "paired_delta": {
+        "ticket_mean": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "portfolio_max": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "four_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "five_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "second_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "primary_ticket_mean_adjusted": {
+        "paired_vs_sampled_uniform": [
+          0.0,
+          0.0
+        ],
+        "vs_exact_fair_mean_delta": -0.008053359683794486,
+        "vs_exact_fair_mean_ci95": [
+          -0.014871541501976305,
+          -0.0004940711462450838
+        ],
+        "vs_exact_fair_mean_bonferroni_ci": [
+          -0.017356366459627345,
+          0.0028234401468096785
+        ]
+      }
+    },
+    "W60_K1": {
+      "test_tickets": 20240,
+      "ticket_mean": 0.8186264822134364,
+      "portfolio_max": 1.8591897233201582,
+      "four_plus": 34,
+      "five_plus": 0,
+      "second_plus": 0,
+      "paired_delta": {
+        "ticket_mean": {
+          "mean": 0.026679841897233197,
+          "ci95": [
+            0.0038537549407114654,
+            0.04930830039525688
+          ],
+          "positive_seeds": 8
+        },
+        "portfolio_max": {
+          "mean": 0.04891304347826087,
+          "ci95": [
+            0.011610671936758894,
+            0.08646245059288538
+          ],
+          "positive_seeds": 8
+        },
+        "four_plus": {
+          "mean": 0.002717391304347826,
+          "ci95": [
+            -0.0004940711462450593,
+            0.006422924901185771
+          ],
+          "positive_seeds": 6
+        },
+        "five_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "second_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "primary_ticket_mean_adjusted": {
+        "paired_vs_sampled_uniform": [
+          -0.004792490118577082,
+          0.0573207227555052
+        ],
+        "vs_exact_fair_mean_delta": 0.018626482213438683,
+        "vs_exact_fair_mean_ci95": [
+          -0.0024258893280632975,
+          0.039970355731225246
+        ],
+        "vs_exact_fair_mean_bonferroni_ci": [
+          -0.010397197910784922,
+          0.04764292772444938
+        ]
+      }
+    },
+    "W60_K40": {
+      "test_tickets": 20240,
+      "ticket_mean": 0.8084486166007895,
+      "portfolio_max": 1.8394268774703557,
+      "four_plus": 29,
+      "five_plus": 2,
+      "second_plus": 0,
+      "paired_delta": {
+        "ticket_mean": {
+          "mean": 0.01650197628458498,
+          "ci95": [
+            0.0026185770750988212,
+            0.031127717391304325
+          ],
+          "positive_seeds": 8
+        },
+        "portfolio_max": {
+          "mean": 0.0291501976284585,
+          "ci95": [
+            -0.004693675889328063,
+            0.061017786561264824
+          ],
+          "positive_seeds": 7
+        },
+        "four_plus": {
+          "mean": 0.0014822134387351778,
+          "ci95": [
+            -0.0014822134387351778,
+            0.004446640316205534
+          ],
+          "positive_seeds": 5
+        },
+        "five_plus": {
+          "mean": 0.0004940711462450593,
+          "ci95": [
+            0.0,
+            0.0012351778656126482
+          ],
+          "positive_seeds": 2
+        },
+        "second_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "primary_ticket_mean_adjusted": {
+        "paired_vs_sampled_uniform": [
+          -0.0020486307171089777,
+          0.036308229813664515
+        ],
+        "vs_exact_fair_mean_delta": 0.008448616600790482,
+        "vs_exact_fair_mean_ci95": [
+          -0.006275938735177902,
+          0.0251988636363636
+        ],
+        "vs_exact_fair_mean_bonferroni_ci": [
+          -0.010975614059853225,
+          0.03106384105025399
+        ]
+      }
+    },
+    "W120_K1": {
+      "test_tickets": 20240,
+      "ticket_mean": 0.81220355731225,
+      "portfolio_max": 1.8552371541501975,
+      "four_plus": 25,
+      "five_plus": 0,
+      "second_plus": 0,
+      "paired_delta": {
+        "ticket_mean": {
+          "mean": 0.020256916996047425,
+          "ci95": [
+            -0.0054347826086956555,
+            0.0466427865612648
+          ],
+          "positive_seeds": 8
+        },
+        "portfolio_max": {
+          "mean": 0.04496047430830039,
+          "ci95": [
+            -0.005434782608695652,
+            0.09362648221343874
+          ],
+          "positive_seeds": 8
+        },
+        "four_plus": {
+          "mean": 0.0004940711462450593,
+          "ci95": [
+            -0.002223320158102767,
+            0.003458498023715415
+          ],
+          "positive_seeds": 4
+        },
+        "five_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "second_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "primary_ticket_mean_adjusted": {
+        "paired_vs_sampled_uniform": [
+          -0.01494988706945229,
+          0.055972261434217845
+        ],
+        "vs_exact_fair_mean_delta": 0.01220355731225292,
+        "vs_exact_fair_mean_ci95": [
+          -0.015268033596838,
+          0.04145380434782603
+        ],
+        "vs_exact_fair_mean_bonferroni_ci": [
+          -0.02599661208356865,
+          0.0524149491812534
+        ]
+      }
+    },
+    "W120_K40": {
+      "test_tickets": 20240,
+      "ticket_mean": 0.7991106719367588,
+      "portfolio_max": 1.8374505928853755,
+      "four_plus": 27,
+      "five_plus": 2,
+      "second_plus": 0,
+      "paired_delta": {
+        "ticket_mean": {
+          "mean": 0.007164031620553363,
+          "ci95": [
+            -0.0069688735177865615,
+            0.02005928853754941
+          ],
+          "positive_seeds": 7
+        },
+        "portfolio_max": {
+          "mean": 0.02717391304347826,
+          "ci95": [
+            -0.0012351778656126482,
+            0.05262475296442679
+          ],
+          "positive_seeds": 7
+        },
+        "four_plus": {
+          "mean": 0.0009881422924901185,
+          "ci95": [
+            -0.0017292490118577075,
+            0.0037055335968379445
+          ],
+          "positive_seeds": 3
+        },
+        "five_plus": {
+          "mean": 0.0004940711462450593,
+          "ci95": [
+            0.0,
+            0.0012351778656126482
+          ],
+          "positive_seeds": 2
+        },
+        "second_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "primary_ticket_mean_adjusted": {
+        "paired_vs_sampled_uniform": [
+          -0.012754270186335395,
+          0.02503617306606428
+        ],
+        "vs_exact_fair_mean_delta": -0.0008893280632411343,
+        "vs_exact_fair_mean_ci95": [
+          -0.01650321146245063,
+          0.013934041501976236
+        ],
+        "vs_exact_fair_mean_bonferroni_ci": [
+          -0.022205498306041814,
+          0.019318181818181797
+        ]
+      }
+    },
+    "W240_K1": {
+      "test_tickets": 20240,
+      "ticket_mean": 0.8157608695652141,
+      "portfolio_max": 1.8801877470355732,
+      "four_plus": 32,
+      "five_plus": 0,
+      "second_plus": 0,
+      "paired_delta": {
+        "ticket_mean": {
+          "mean": 0.023814229249011852,
+          "ci95": [
+            -0.0021269762845849832,
+            0.04926012845849799
+          ],
+          "positive_seeds": 8
+        },
+        "portfolio_max": {
+          "mean": 0.06991106719367589,
+          "ci95": [
+            0.02790884387351779,
+            0.11264822134387352
+          ],
+          "positive_seeds": 8
+        },
+        "four_plus": {
+          "mean": 0.002223320158102767,
+          "ci95": [
+            -0.0012351778656126482,
+            0.005434782608695652
+          ],
+          "positive_seeds": 4
+        },
+        "five_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "second_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "primary_ticket_mean_adjusted": {
+        "paired_vs_sampled_uniform": [
+          -0.012557876905702989,
+          0.05981278232636912
+        ],
+        "vs_exact_fair_mean_delta": 0.015760869565217335,
+        "vs_exact_fair_mean_ci95": [
+          -0.012649456521739181,
+          0.04397356719367581
+        ],
+        "vs_exact_fair_mean_bonferroni_ci": [
+          -0.023052653867871312,
+          0.05310664878599646
+        ]
+      }
+    },
+    "W240_K40": {
+      "test_tickets": 20240,
+      "ticket_mean": 0.7956027667984185,
+      "portfolio_max": 1.829298418972332,
+      "four_plus": 25,
+      "five_plus": 2,
+      "second_plus": 0,
+      "paired_delta": {
+        "ticket_mean": {
+          "mean": 0.0036561264822134397,
+          "ci95": [
+            -0.009883893280632407,
+            0.017539525691699597
+          ],
+          "positive_seeds": 6
+        },
+        "portfolio_max": {
+          "mean": 0.019021739130434784,
+          "ci95": [
+            -0.004199604743083004,
+            0.043978507905138256
+          ],
+          "positive_seeds": 6
+        },
+        "four_plus": {
+          "mean": 0.0004940711462450593,
+          "ci95": [
+            -0.0024703557312252965,
+            0.003458498023715415
+          ],
+          "positive_seeds": 1
+        },
+        "five_plus": {
+          "mean": 0.0004940711462450593,
+          "ci95": [
+            0.0,
+            0.0012351778656126482
+          ],
+          "positive_seeds": 2
+        },
+        "second_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "primary_ticket_mean_adjusted": {
+        "paired_vs_sampled_uniform": [
+          -0.014102731507622816,
+          0.021605378317334802
+        ],
+        "vs_exact_fair_mean_delta": -0.004397233201581055,
+        "vs_exact_fair_mean_ci95": [
+          -0.01912302371541505,
+          0.009782608695652149
+        ],
+        "vs_exact_fair_mean_bonferroni_ci": [
+          -0.024661384810841368,
+          0.014970355731225264
+        ]
+      }
+    },
+    "nested_adaptive": {
+      "test_tickets": 20240,
+      "ticket_mean": 0.8089426877470336,
+      "portfolio_max": 1.8537549407114624,
+      "four_plus": 33,
+      "five_plus": 0,
+      "second_plus": 0,
+      "paired_delta": {
+        "ticket_mean": {
+          "mean": 0.01699604743083003,
+          "ci95": [
+            -0.004298418972332013,
+            0.03932806324110671
+          ],
+          "positive_seeds": 8
+        },
+        "portfolio_max": {
+          "mean": 0.043478260869565216,
+          "ci95": [
+            0.004693675889328063,
+            0.08127470355731226
+          ],
+          "positive_seeds": 7
+        },
+        "four_plus": {
+          "mean": 0.0024703557312252965,
+          "ci95": [
+            -0.0009881422924901185,
+            0.006422924901185771
+          ],
+          "positive_seeds": 6
+        },
+        "five_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        },
+        "second_plus": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_seeds": 0
+        }
+      },
+      "primary_ticket_mean_adjusted": {
+        "paired_vs_sampled_uniform": [
+          -0.01151909232072276,
+          0.047254905420666266
+        ],
+        "vs_exact_fair_mean_delta": 0.008942687747035528,
+        "vs_exact_fair_mean_ci95": [
+          -0.011857707509881462,
+          0.031078310276679785
+        ],
+        "vs_exact_fair_mean_bonferroni_ci": [
+          -0.019200134105025447,
+          0.03883522727272711
+        ]
+      }
+    }
+  },
+  "hindsight_best_rule": "W60_K1",
+  "hindsight_note": "selected on evaluation outcomes; inadmissible for prospective performance",
+  "bootstrap": "5000 circular block-20 samples clustered by historical round after averaging seeds; exploratory pointwise intervals; Bonferroni percentile intervals for seven candidate primary ticket means, separately for paired reference and exact .8 reference; no claim of independent validation; zero rare-event interval not a probability bound",
+  "exact_uniform_expectation_per_arm": {
+    "main_matches_per_ticket": 0.8,
+    "second_plus": 0.017394592550576668
+  },
+  "event_log": [],
+  "elapsed_seconds": 13.47,
+  "numpy_version": "2.3.5"
+}
