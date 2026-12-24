@@ -1,0 +1,147 @@
+{
+  "version": "V5.32",
+  "scope": "entirely artificial draw histories; blind archived V5.31 sequential evidence gate versus known-generator oracle, not evidence of real draw bias",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "movement625.py": "6487940c888faf064667368bd3d27896bb78f6b0c54fe649aad66cc2d9dcc3a6",
+    "exact_motif_components_V5_30.py": "ad42af099901817a01c18e0a69619e24300b13679998ce97a039ab748ba3ca5e",
+    "result_V5_30.json": "1b318c5a982d904d5f1564fd3b6d3f350a6c4750dd90f4815d2dcaab5a6bec9a",
+    "online_shrinkage_V5_31.py": "7c211595ed5a9a6cc9a22c46760f6172e602371f26d33b6d188cf09d471ab4f9",
+    "result_V5_31.json": "e08d1f533d39d1825d9c3489a347dda7805803fbc065dbd82ad23c72692eeab6"
+  },
+  "trials_per_scenario": 20,
+  "scenarios": 5,
+  "full_synthetic_histories": 100,
+  "synthetic_draws": 125400,
+  "change_round": 701,
+  "post_change_rounds": 554,
+  "threshold_e": 20.0,
+  "summary": {
+    "fair": {
+      "artificial_bias_type": "uniform",
+      "artificial_anchor_probability": 0.0,
+      "histories": 20,
+      "blind_detected": 0,
+      "blind_detection_rate": 0.0,
+      "blind_detection_wilson95": [
+        0,
+        0.16112515805281938
+      ],
+      "blind_median_delay_conditional_detected": null,
+      "oracle_detected": 0,
+      "oracle_detection_rate": 0.0,
+      "oracle_detection_wilson95": [
+        0,
+        0.16112515805281938
+      ],
+      "oracle_median_delay_conditional_detected": null,
+      "blind_median_max_e": 1.0842190916846075,
+      "oracle_median_max_e": 1.0,
+      "mean_blind_eval_log_gain": -4.434407806025941e-05,
+      "mean_gated_eval_log_gain": 0.0,
+      "total_gate_active_eval_rounds": 0
+    },
+    "triple_2pct": {
+      "artificial_bias_type": "triple",
+      "artificial_anchor_probability": 0.02,
+      "histories": 20,
+      "blind_detected": 0,
+      "blind_detection_rate": 0.0,
+      "blind_detection_wilson95": [
+        0,
+        0.16112515805281938
+      ],
+      "blind_median_delay_conditional_detected": null,
+      "oracle_detected": 20,
+      "oracle_detection_rate": 1.0,
+      "oracle_detection_wilson95": [
+        0.8388748419471806,
+        1
+      ],
+      "oracle_median_delay_conditional_detected": 80.0,
+      "blind_median_max_e": 1.1026685992055025,
+      "oracle_median_max_e": 5176310278.269274,
+      "mean_blind_eval_log_gain": 0.00013447917951796452,
+      "mean_gated_eval_log_gain": 0.0,
+      "total_gate_active_eval_rounds": 0
+    },
+    "triple_10pct": {
+      "artificial_bias_type": "triple",
+      "artificial_anchor_probability": 0.1,
+      "histories": 20,
+      "blind_detected": 20,
+      "blind_detection_rate": 1.0,
+      "blind_detection_wilson95": [
+        0.8388748419471806,
+        1
+      ],
+      "blind_median_delay_conditional_detected": 264.5,
+      "oracle_detected": 20,
+      "oracle_detection_rate": 1.0,
+      "oracle_detection_wilson95": [
+        0.8388748419471806,
+        1
+      ],
+      "oracle_median_delay_conditional_detected": 7.5,
+      "blind_median_max_e": 109341512.34396714,
+      "oracle_median_max_e": 1.3352843309912104e+79,
+      "mean_blind_eval_log_gain": 0.039069516975577374,
+      "mean_gated_eval_log_gain": 0.033803507650286245,
+      "total_gate_active_eval_rounds": 5595
+    },
+    "triple_30pct": {
+      "artificial_bias_type": "triple",
+      "artificial_anchor_probability": 0.3,
+      "histories": 20,
+      "blind_detected": 20,
+      "blind_detection_rate": 1.0,
+      "blind_detection_wilson95": [
+        0.8388748419471806,
+        1
+      ],
+      "blind_median_delay_conditional_detected": 34.5,
+      "oracle_detected": 20,
+      "oracle_detection_rate": 1.0,
+      "oracle_detection_wilson95": [
+        0.8388748419471806,
+        1
+      ],
+      "oracle_median_delay_conditional_detected": 3.0,
+      "blind_median_max_e": 4.029726280572662e+97,
+      "oracle_median_max_e": 1.0142320547350045e+304,
+      "mean_blind_eval_log_gain": 0.42315648791595495,
+      "mean_gated_eval_log_gain": 0.42315648791595495,
+      "total_gate_active_eval_rounds": 7080
+    },
+    "movement_30pct": {
+      "artificial_bias_type": "path",
+      "artificial_anchor_probability": 0.3,
+      "histories": 20,
+      "blind_detected": 0,
+      "blind_detection_rate": 0.0,
+      "blind_detection_wilson95": [
+        0,
+        0.16112515805281938
+      ],
+      "blind_median_delay_conditional_detected": null,
+      "oracle_detected": 0,
+      "oracle_detection_rate": 0.0,
+      "oracle_detection_wilson95": [
+        0,
+        0.16112515805281938
+      ],
+      "oracle_median_delay_conditional_detected": null,
+      "blind_median_max_e": 1.042613765662972,
+      "oracle_median_max_e": 3.2220461178274187,
+      "mean_blind_eval_log_gain": 8.140600644865606e-05,
+      "mean_gated_eval_log_gain": 0.0,
+      "total_gate_active_eval_rounds": 0
+    }
+  },
+  "normalization_check_pass": true,
+  "oracle_note": "Oracle knows artificial generator and strength (and fixed motif identity); not available for real draws and not a feasible predictive benchmark. Conditional delay is among detections only, censored histories are not assigned a delay. Wilson intervals descriptive for 20 independent histories per scenario.",
+  "elapsed_seconds": 53.91,
+  "numpy_version": "2.3.5",
+  "full_result_sha256": "21ac92972e04137ba080e66ff01bb450a64b10fa80b21c6c96bbabcf382e6031",
+  "npz_sha256": "af35bb875571f0b6f4a0c31b6e464251a93219d9288cd63f4c23ad9e8cb7d1cd"
+}
