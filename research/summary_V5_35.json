@@ -1,0 +1,237 @@
+{
+  "version": "V5.35",
+  "scope": "artificial diffuse path sensitivity and information bounds; real historical scores descriptive only; no actual draw bias or prediction claim",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "movement625.py": "6487940c888faf064667368bd3d27896bb78f6b0c54fe649aad66cc2d9dcc3a6",
+    "quad_path_family_V5_34.py": "108756f09c83676756686e619e0ae0aa66fff5b06003a67f55054f648f8e9c35",
+    "result_V5_34.json": "ef30940e486b467cebd18bcdcb17c50ea1318ab81296fc14311aac0ef632d04a"
+  },
+  "cardinal_paths": 625,
+  "diagonal_paths": 6561,
+  "learned_prior_pseudocounts": 101,
+  "strength_grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "change_round": 701,
+  "post_change_horizon": 6000,
+  "horizons": [
+    554,
+    2500,
+    6000
+  ],
+  "synthetic_histories": 96,
+  "total_synthetic_draws": 643200,
+  "summary": {
+    "0.0": {
+      "histories": 24,
+      "detectors": {
+        "diffuse_strength_grid": {
+          "detections_at_horizons": {
+            "554": 0,
+            "2500": 0,
+            "6000": 0
+          },
+          "wilson95_at_6000": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ],
+          "median_detected_delay": null
+        },
+        "edge_kernel_mixture": {
+          "detections_at_horizons": {
+            "554": 0,
+            "2500": 0,
+            "6000": 0
+          },
+          "wilson95_at_6000": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ],
+          "median_detected_delay": null
+        },
+        "known_generator_oracle": {
+          "detections_at_horizons": {
+            "554": 0,
+            "2500": 0,
+            "6000": 0
+          },
+          "wilson95_at_6000": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ],
+          "median_detected_delay": null
+        }
+      },
+      "oracle_observed_mean_log_gain": 0.0,
+      "mean_exact_conditional_kl_upper_bound": 0.0,
+      "mean_exact_conditional_chi_square": 0.0,
+      "illustrative_log20_divided_by_oracle_mean": null
+    },
+    "0.3": {
+      "histories": 24,
+      "detectors": {
+        "diffuse_strength_grid": {
+          "detections_at_horizons": {
+            "554": 4,
+            "2500": 13,
+            "6000": 23
+          },
+          "wilson95_at_6000": [
+            0.7975819352134406,
+            0.9926065438344942
+          ],
+          "median_detected_delay": 2233.0
+        },
+        "edge_kernel_mixture": {
+          "detections_at_horizons": {
+            "554": 4,
+            "2500": 12,
+            "6000": 20
+          },
+          "wilson95_at_6000": [
+            0.6414692935030095,
+            0.9332132367136705
+          ],
+          "median_detected_delay": 2221.0
+        },
+        "known_generator_oracle": {
+          "detections_at_horizons": {
+            "554": 2,
+            "2500": 14,
+            "6000": 23
+          },
+          "wilson95_at_6000": [
+            0.7975819352134406,
+            0.9926065438344942
+          ],
+          "median_detected_delay": 1920.0
+        }
+      },
+      "oracle_observed_mean_log_gain": 0.0012179571633565785,
+      "mean_exact_conditional_kl_upper_bound": 0.0020188055004565033,
+      "mean_exact_conditional_chi_square": 0.002021395533530848,
+      "illustrative_log20_divided_by_oracle_mean": 2459.6368112799855
+    },
+    "0.6": {
+      "histories": 24,
+      "detectors": {
+        "diffuse_strength_grid": {
+          "detections_at_horizons": {
+            "554": 9,
+            "2500": 24,
+            "6000": 24
+          },
+          "wilson95_at_6000": [
+            0.8620237953250198,
+            1
+          ],
+          "median_detected_delay": 779.0
+        },
+        "edge_kernel_mixture": {
+          "detections_at_horizons": {
+            "554": 6,
+            "2500": 24,
+            "6000": 24
+          },
+          "wilson95_at_6000": [
+            0.8620237953250198,
+            1
+          ],
+          "median_detected_delay": 835.5
+        },
+        "known_generator_oracle": {
+          "detections_at_horizons": {
+            "554": 11,
+            "2500": 24,
+            "6000": 24
+          },
+          "wilson95_at_6000": [
+            0.8620237953250198,
+            1
+          ],
+          "median_detected_delay": 567.0
+        }
+      },
+      "oracle_observed_mean_log_gain": 0.004331363352167618,
+      "mean_exact_conditional_kl_upper_bound": 0.008105020135266991,
+      "mean_exact_conditional_chi_square": 0.008146776574446808,
+      "illustrative_log20_divided_by_oracle_mean": 691.6372582906916
+    },
+    "0.9": {
+      "histories": 24,
+      "detectors": {
+        "diffuse_strength_grid": {
+          "detections_at_horizons": {
+            "554": 17,
+            "2500": 24,
+            "6000": 24
+          },
+          "wilson95_at_6000": [
+            0.8620237953250198,
+            1
+          ],
+          "median_detected_delay": 396.0
+        },
+        "edge_kernel_mixture": {
+          "detections_at_horizons": {
+            "554": 15,
+            "2500": 24,
+            "6000": 24
+          },
+          "wilson95_at_6000": [
+            0.8620237953250198,
+            1
+          ],
+          "median_detected_delay": 438.0
+        },
+        "known_generator_oracle": {
+          "detections_at_horizons": {
+            "554": 20,
+            "2500": 24,
+            "6000": 24
+          },
+          "wilson95_at_6000": [
+            0.8620237953250198,
+            1
+          ],
+          "median_detected_delay": 258.5
+        }
+      },
+      "oracle_observed_mean_log_gain": 0.008663013946324757,
+      "mean_exact_conditional_kl_upper_bound": 0.01825440798853527,
+      "mean_exact_conditional_chi_square": 0.018466894397505273,
+      "illustrative_log20_divided_by_oracle_mean": 345.80716273981255
+    }
+  },
+  "historical_reused_descriptive": {
+    "diffuse_strength_grid": {
+      "max_e": 1.1554250644091706,
+      "final_e": 0.6004062384442591,
+      "crossing": null
+    },
+    "edge_kernel_mixture": {
+      "max_e": 1.08915201969961,
+      "final_e": 0.657114861032375,
+      "crossing": null
+    }
+  },
+  "historical_mean_unit_anchor_chi_square": 0.02267703660588557,
+  "exact_information_identity": "For conditional diffuse anchor p and strength rho, chi-square = rho^2*N*(N-K)/(K*(N-1))*sum(p_i-1/N)^2, and KL <= log(1+chi-square). Oracle log gain measured by simulation, log(20)/mean is only illustrative, not expected detection time.",
+  "causality_targets": [
+    901,
+    1001,
+    1101,
+    1254
+  ],
+  "limits": "Known oracle has privileged generator strength. Synthetic 24 per scenario; horizons longer than observed real record. Detector families are separately exploratory, no real bias conclusion. Normalized pre-fixed mixtures obey e-process anytime bound under independent fair draws.",
+  "elapsed_seconds": 10.62,
+  "full_result_sha256": "3bb83a76b8f25228865fd253577f9929e65e5cc0d61a5a585be3cb6909576409",
+  "evidence_npz_sha256": "69fdf42103935e1a650b9bcd044b69278c0f333cb8b8c48a552faabb75b4cd3c"
+}
