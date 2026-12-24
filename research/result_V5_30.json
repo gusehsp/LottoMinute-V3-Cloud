@@ -1,0 +1,269 @@
+{
+  "version": "V5.30",
+  "scope": "historical reuse and 16 fully synthetic histories; exact normalized anchor mixtures and prior-only scores; no independent prospective evidence",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "movement625.py": "6487940c888faf064667368bd3d27896bb78f6b0c54fe649aad66cc2d9dcc3a6",
+    "verify_V10023419.py": "19814468c6a8cd622049118e9fef0b71af267ac85977f2a4f1c281e10224f1ef",
+    "verify_V10023438.py": "4a70fa0df518bda6e370d4126108ad83f11684ec6193784ffea42364397fb8e2",
+    "result_V5_29.json": "01d55cba98e3f2105dd3a31a6dbfc7a1ce3474205d36b5364cae8440c7f45c3e"
+  },
+  "valid_paths": 18305,
+  "path_sequences": 625,
+  "score_training": [
+    701,
+    900
+  ],
+  "test_rounds": [
+    901,
+    1254
+  ],
+  "anchor_mass": 0.05,
+  "strategies": [
+    "uniform",
+    "path625_fixed",
+    "path625_learned",
+    "triple",
+    "quad",
+    "shape_pair",
+    "fixed_mixture",
+    "online_mixture"
+  ],
+  "synthetic_histories": 16,
+  "synthetic_seeds": [
+    530001,
+    530002,
+    530003,
+    530004,
+    530005,
+    530006,
+    530007,
+    530008,
+    530009,
+    530010,
+    530011,
+    530012,
+    530013,
+    530014,
+    530015,
+    530016
+  ],
+  "synthetic_draws": 20064,
+  "causality_targets": [
+    701,
+    901,
+    1001,
+    1101,
+    1254
+  ],
+  "normalization_test": "exact small universe total and first-order marginals; all 45 marginals sum 6 every round",
+  "summary": {
+    "uniform": {
+      "mean_log_gain": 0.0,
+      "brier": 0.11555555555555504,
+      "brier_delta": 0.0,
+      "exact_expected_matches_on_outcomes": 0.8000000000000053,
+      "log_ci95": [
+        0.0,
+        0.0
+      ],
+      "log_bonferroni_ci": [
+        0.0,
+        0.0
+      ],
+      "synthetic_mean_log_gain": 0.0,
+      "synthetic_mean_brier": 0.11555555555555504,
+      "synthetic_log_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "path625_fixed": {
+      "mean_log_gain": -0.00015417820665139043,
+      "brier": 0.11555636752844861,
+      "brier_delta": 8.11972893114043e-07,
+      "exact_expected_matches_on_outcomes": 0.7999851569423045,
+      "log_ci95": [
+        -0.0008472735849918654,
+        0.0005363408494652571
+      ],
+      "log_bonferroni_ci": [
+        -0.0011059407891685304,
+        0.0007867272689021076
+      ],
+      "synthetic_mean_log_gain": -4.3905010637964956e-05,
+      "synthetic_mean_brier": 0.11555578627333934,
+      "synthetic_log_range": [
+        -0.0005034491281321161,
+        0.00045900075755252504
+      ]
+    },
+    "path625_learned": {
+      "mean_log_gain": -0.0002394353130664227,
+      "brier": 0.11555681332856771,
+      "brier_delta": 1.2577730121351915e-06,
+      "exact_expected_matches_on_outcomes": 0.7999751729502633,
+      "log_ci95": [
+        -0.0009468485136237719,
+        0.0004669269366337891
+      ],
+      "log_bonferroni_ci": [
+        -0.0012109081978834842,
+        0.0007281922600903566
+      ],
+      "synthetic_mean_log_gain": -9.936299504094141e-06,
+      "synthetic_mean_brier": 0.11555560834204527,
+      "synthetic_log_range": [
+        -0.0004546002344619369,
+        0.0004042140169551052
+      ]
+    },
+    "triple": {
+      "mean_log_gain": -0.004879217026847647,
+      "brier": 0.11556414441638346,
+      "brier_delta": 8.588860827972084e-06,
+      "exact_expected_matches_on_outcomes": 0.7998317455997693,
+      "log_ci95": [
+        -0.008355715707439345,
+        -0.0011657017223432621
+      ],
+      "log_bonferroni_ci": [
+        -0.009463110425056633,
+        0.00028628867874087686
+      ],
+      "synthetic_mean_log_gain": -0.0006566114588678306,
+      "synthetic_mean_brier": 0.11555689611150768,
+      "synthetic_log_range": [
+        -0.004697392914869082,
+        0.00505946575263345
+      ]
+    },
+    "quad": {
+      "mean_log_gain": -0.017034017219821014,
+      "brier": 0.11556780468224394,
+      "brier_delta": 1.2249126688426735e-05,
+      "exact_expected_matches_on_outcomes": 0.7997710065661724,
+      "log_ci95": [
+        -0.02901255677999978,
+        -0.00496249541184551
+      ],
+      "log_bonferroni_ci": [
+        -0.0334260657165663,
+        0.0010102360638987848
+      ],
+      "synthetic_mean_log_gain": -0.011026869214134394,
+      "synthetic_mean_brier": 0.11555798634373757,
+      "synthetic_log_range": [
+        -0.0212945980303839,
+        0.00641982781603909
+      ]
+    },
+    "shape_pair": {
+      "mean_log_gain": -0.003602940606362036,
+      "brier": 0.11555964135234367,
+      "brier_delta": 4.0857967880369464e-06,
+      "exact_expected_matches_on_outcomes": 0.7999380830377086,
+      "log_ci95": [
+        -0.006551506642578093,
+        -0.0007830031963933488
+      ],
+      "log_bonferroni_ci": [
+        -0.007451880802941669,
+        0.0002838173890919565
+      ],
+      "synthetic_mean_log_gain": -0.0008111222129077443,
+      "synthetic_mean_brier": 0.11555623717383881,
+      "synthetic_log_range": [
+        -0.002845035846550426,
+        0.0007839484849141701
+      ]
+    },
+    "fixed_mixture": {
+      "mean_log_gain": -0.0036358099940904027,
+      "brier": 0.11556033009251397,
+      "brier_delta": 4.774536958432635e-06,
+      "exact_expected_matches_on_outcomes": 0.7999002330192434,
+      "log_ci95": [
+        -0.0067946245601927064,
+        -0.0002577979905865589
+      ],
+      "log_bonferroni_ci": [
+        -0.007914276537030012,
+        0.001072350522687841
+      ],
+      "synthetic_mean_log_gain": -0.0004724050051112489,
+      "synthetic_mean_brier": 0.11555582858168033,
+      "synthetic_log_range": [
+        -0.0033942991512567774,
+        0.0051251822245122446
+      ]
+    },
+    "online_mixture": {
+      "mean_log_gain": -0.0016747797217633443,
+      "brier": 0.1155585664010498,
+      "brier_delta": 3.010845494188365e-06,
+      "exact_expected_matches_on_outcomes": 0.7999348849021675,
+      "log_ci95": [
+        -0.0026288344305365886,
+        -0.0007615877784701286
+      ],
+      "log_bonferroni_ci": [
+        -0.00295916964221206,
+        -0.00042663865731332965
+      ],
+      "synthetic_mean_log_gain": -0.0005213259482582241,
+      "synthetic_mean_brier": 0.11555633479156521,
+      "synthetic_log_range": [
+        -0.004407730915664567,
+        0.0028246390485519007
+      ]
+    }
+  },
+  "online_weights_at_end": {
+    "uniform": 0.2665363335892318,
+    "path625_fixed": 0.261720452140394,
+    "path625_learned": 0.25492119342675434,
+    "triple": 0.08966028452429649,
+    "quad": 7.071047107440911e-05,
+    "shape_pair": 0.12709102584824888
+  },
+  "historical_samples": {
+    "seeds": [
+      53011,
+      53012,
+      53013
+    ],
+    "tickets_per_arm": 5310,
+    "arms": [
+      "online_mixture",
+      "uniform"
+    ],
+    "counts_metrics": [
+      "four_plus",
+      "five_plus",
+      "first",
+      "second"
+    ],
+    "counts": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0
+      ]
+    ],
+    "mean_matches": [
+      0.7966101694915254,
+      0.7979284369114877
+    ]
+  },
+  "limits": "historical data reused; pointwise and seven-way bootstrap intervals exploratory; 16 synthetic repeats insufficient for precise significance; no future draw generated",
+  "elapsed_seconds": 8.22,
+  "numpy_version": "2.3.5"
+}
