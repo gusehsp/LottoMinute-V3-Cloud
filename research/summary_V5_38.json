@@ -1,0 +1,440 @@
+{
+  "version": "V5.38",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "result_V5_37.json": "7118ff0e7ac10fb31642c8a0e95c182ec9d8a0d6193b78a9b13d166082250dce",
+    "change_point_evidence_V5_37.py": "1ae419512dfb6276b60772e10b47cb5cff6cad5df4ae86ddcc5647ad41784cb5"
+  },
+  "fresh_synthetic_histories": 100,
+  "synthetic_draws": 170000,
+  "scored_draws": 100000,
+  "brier_sample_grid_zero_based": [
+    0,
+    100,
+    250,
+    399,
+    425,
+    475,
+    525,
+    650,
+    800,
+    999
+  ],
+  "brier_scored_draws": 1000,
+  "seed_base": 538500,
+  "seed_scheme": "538500 + 100 * scenario + replicate 0..19",
+  "score_definitions": "positive gain is better vs uniform: log probability ratio per full 6-set; marginal mean squared error gain across 45 binary inclusion events, ten pre-fixed rounds per history. Gate uses previous combined E>=20, not current outcome. Bootstrap resamples whole independent histories; intervals descriptive/unadjusted.",
+  "historical_reused_descriptive": {
+    "fixed": {
+      "log_gain_per_draw": -0.0012353464258084408,
+      "brier_gain_sampled": -1.5459422890658412e-06
+    },
+    "restart": {
+      "log_gain_per_draw": -0.00041718069727566734,
+      "brier_gain_sampled": -8.522046003913866e-06
+    },
+    "finite": {
+      "log_gain_per_draw": -0.00034051831826081586,
+      "brier_gain_sampled": -7.333451138414564e-06
+    },
+    "combined": {
+      "log_gain_per_draw": -0.0006214993142189916,
+      "brier_gain_sampled": -6.550622604174573e-06
+    },
+    "gate_combined": {
+      "log_gain_per_draw": 0.0,
+      "brier_gain_sampled": 0.0
+    }
+  },
+  "historical_gate_active_draws": 0,
+  "validation": "exact predictive ratios at every sampled round matched evidence increments, probability marginals sum to 6, three future-mutation checks; score all 1000 monitored rounds",
+  "elapsed_seconds": 55.4,
+  "limitations": "Known artificial triple family matches detector, 20 histories per regime; Brier grid sparse, historical data reused; selected models not adjusted for prior studies; no independent real advantage or prize probability established.",
+  "summary": {
+    "fair": {
+      "all": {
+        "fixed": {
+          "log": -0.0007572975854934273,
+          "brier": -1.9689863545749308e-06
+        },
+        "restart": {
+          "log": -0.0005838084457330516,
+          "brier": 1.733262062688992e-06
+        },
+        "finite": {
+          "log": -0.0004085364831654311,
+          "brier": 1.1228869865109043e-06
+        },
+        "combined": {
+          "log": -0.000564796803297529,
+          "brier": 1.8672458554497242e-07
+        },
+        "gate_combined": {
+          "log": 0.0,
+          "brier": 0.0
+        },
+        "gate_active_draws": 0,
+        "gate_active_histories": 0,
+        "brier_sample_rounds_per_history": 10
+      },
+      "combined_detections": {
+        "ever": 0,
+        "pre_onset": null,
+        "during": null
+      }
+    },
+    "early_persistent_2pct": {
+      "all": {
+        "fixed": {
+          "log": 0.025859585926215112,
+          "brier": 1.7048760046145114e-05
+        },
+        "restart": {
+          "log": 0.023814843452229388,
+          "brier": 1.9411363385664415e-05
+        },
+        "finite": {
+          "log": 0.022207546578081255,
+          "brier": 1.281732894196391e-05
+        },
+        "combined": {
+          "log": 0.025100094343881007,
+          "brier": 1.4691658190051502e-05
+        },
+        "gate_combined": {
+          "log": 0.020545369052478,
+          "brier": 2.0027056274666554e-05
+        },
+        "gate_active_draws": 10367,
+        "gate_active_histories": 20,
+        "brier_sample_rounds_per_history": 10
+      },
+      "active": {
+        "fixed": {
+          "log": 0.025859585926215112,
+          "brier": 1.7048760046145114e-05
+        },
+        "restart": {
+          "log": 0.023814843452229388,
+          "brier": 1.9411363385664415e-05
+        },
+        "finite": {
+          "log": 0.022207546578081255,
+          "brier": 1.281732894196391e-05
+        },
+        "combined": {
+          "log": 0.025100094343881007,
+          "brier": 1.4691658190051502e-05
+        },
+        "gate_combined": {
+          "log": 0.020545369052478,
+          "brier": 2.0027056274666554e-05
+        },
+        "gate_active_draws": 10367,
+        "gate_active_histories": 20,
+        "brier_sample_rounds_per_history": 10
+      },
+      "combined_detections": {
+        "ever": 20,
+        "pre_onset": 0,
+        "during": 20
+      }
+    },
+    "late_persistent_5pct": {
+      "all": {
+        "fixed": {
+          "log": 0.03836220435450298,
+          "brier": 1.513456810177512e-05
+        },
+        "restart": {
+          "log": 0.050900792483875947,
+          "brier": 6.240610995233514e-05
+        },
+        "finite": {
+          "log": 0.04946367986485194,
+          "brier": 6.274900005256122e-05
+        },
+        "combined": {
+          "log": 0.05003674794325312,
+          "brier": 6.221937082933476e-05
+        },
+        "gate_combined": {
+          "log": 0.04495966079940837,
+          "brier": 4.9612588535874405e-05
+        },
+        "gate_active_draws": 7186,
+        "gate_active_histories": 20,
+        "brier_sample_rounds_per_history": 10
+      },
+      "before": {
+        "fixed": {
+          "log": -0.00121661279678929,
+          "brier": 4.207761032655351e-06
+        },
+        "restart": {
+          "log": -0.00042626132760724514,
+          "brier": -1.884976647365093e-06
+        },
+        "finite": {
+          "log": -0.0003438277747197144,
+          "brier": -1.7811034955786631e-06
+        },
+        "combined": {
+          "log": -0.0006215873370965982,
+          "brier": 1.6732953516743225e-07
+        },
+        "gate_combined": {
+          "log": 0.0,
+          "brier": 0.0
+        },
+        "gate_active_draws": 0,
+        "gate_active_histories": 0,
+        "brier_sample_rounds_per_history": 6
+      },
+      "active": {
+        "fixed": {
+          "log": 0.07794102150579525,
+          "brier": 3.1524778705454765e-05
+        },
+        "restart": {
+          "log": 0.10222784629535915,
+          "brier": 0.0001588427398518855
+        },
+        "finite": {
+          "log": 0.09927118750442361,
+          "brier": 0.00015954415537477104
+        },
+        "combined": {
+          "log": 0.10069508322360284,
+          "brier": 0.00015529743277058577
+        },
+        "gate_combined": {
+          "log": 0.08991932159881677,
+          "brier": 0.000124031471339686
+        },
+        "gate_active_draws": 7186,
+        "gate_active_histories": 20,
+        "brier_sample_rounds_per_history": 4
+      },
+      "combined_detections": {
+        "ever": 20,
+        "pre_onset": 0,
+        "during": 20
+      }
+    },
+    "transient_5pct": {
+      "all": {
+        "fixed": {
+          "log": -0.0004897995340976901,
+          "brier": 6.358036462456237e-06
+        },
+        "restart": {
+          "log": 6.324573579163546e-05,
+          "brier": 4.37648637828525e-05
+        },
+        "finite": {
+          "log": 0.003720737189223747,
+          "brier": 3.641314279959673e-05
+        },
+        "combined": {
+          "log": 0.0030976190678391755,
+          "brier": 3.103327615663419e-05
+        },
+        "gate_combined": {
+          "log": 0.0010561161565981537,
+          "brier": 2.9333896993033736e-05
+        },
+        "gate_active_draws": 3385,
+        "gate_active_histories": 9,
+        "brier_sample_rounds_per_history": 10
+      },
+      "before": {
+        "fixed": {
+          "log": -0.0012441115832676174,
+          "brier": -1.1147586540351252e-05
+        },
+        "restart": {
+          "log": -0.00035249237332200996,
+          "brier": -1.7086238042810648e-06
+        },
+        "finite": {
+          "log": -0.0003098633813721619,
+          "brier": -1.2301731166184175e-06
+        },
+        "combined": {
+          "log": -0.0005758915046004118,
+          "brier": -5.18950640853947e-06
+        },
+        "gate_combined": {
+          "log": 0.0,
+          "brier": 0.0
+        },
+        "gate_active_draws": 0,
+        "gate_active_histories": 0,
+        "brier_sample_rounds_per_history": 4
+      },
+      "active": {
+        "fixed": {
+          "log": 0.01522731801636909,
+          "brier": 1.0049870651301917e-05
+        },
+        "restart": {
+          "log": 0.05165515870610734,
+          "brier": 0.00017758834803241025
+        },
+        "finite": {
+          "log": 0.04995353703895627,
+          "brier": 0.00017926542684480046
+        },
+        "combined": {
+          "log": 0.04923324180481974,
+          "brier": 0.00017446272546819825
+        },
+        "gate_combined": {
+          "log": 0.020413737268989644,
+          "brier": 0.00020840174225332658
+        },
+        "gate_active_draws": 207,
+        "gate_active_histories": 9,
+        "brier_sample_rounds_per_history": 2
+      },
+      "after": {
+        "fixed": {
+          "log": -0.003029773404855104,
+          "brier": 2.2017742370840886e-05
+        },
+        "restart": {
+          "log": -0.009922546370980587,
+          "brier": 2.2326609245207177e-05
+        },
+        "finite": {
+          "log": -0.002301342324246028,
+          "brier": 2.630316693210018e-06
+        },
+        "combined": {
+          "log": -0.003190697021605269,
+          "brier": -4.458665933974176e-06
+        },
+        "gate_combined": {
+          "log": -0.001970515140601621,
+          "brier": -3.086612864407895e-05
+        },
+        "gate_active_draws": 3178,
+        "gate_active_histories": 9,
+        "brier_sample_rounds_per_history": 4
+      },
+      "combined_detections": {
+        "ever": 9,
+        "pre_onset": 0,
+        "during": 9
+      }
+    },
+    "transient_10pct": {
+      "all": {
+        "fixed": {
+          "log": 0.003838090679989311,
+          "brier": 1.976998396957377e-05
+        },
+        "restart": {
+          "log": 0.005869707493839771,
+          "brier": 0.00022756189455168984
+        },
+        "finite": {
+          "log": 0.01843772939172006,
+          "brier": 0.00026225178527406183
+        },
+        "combined": {
+          "log": 0.017407806500455477,
+          "brier": 0.000262874265376213
+        },
+        "gate_combined": {
+          "log": 0.012614710021754169,
+          "brier": 0.00026067593082609966
+        },
+        "gate_active_draws": 9847,
+        "gate_active_histories": 18,
+        "brier_sample_rounds_per_history": 10
+      },
+      "before": {
+        "fixed": {
+          "log": -0.001468631582543155,
+          "brier": 7.6260420014507415e-06
+        },
+        "restart": {
+          "log": -0.00036845785553667323,
+          "brier": -9.246957671280032e-07
+        },
+        "finite": {
+          "log": -0.0003004825569944466,
+          "brier": -1.158459232718234e-06
+        },
+        "combined": {
+          "log": -0.0006560432952588504,
+          "brier": 2.0398854889577127e-06
+        },
+        "gate_combined": {
+          "log": 0.0,
+          "brier": 0.0
+        },
+        "gate_active_draws": 0,
+        "gate_active_histories": 0,
+        "brier_sample_rounds_per_history": 4
+      },
+      "active": {
+        "fixed": {
+          "log": 0.08760657751907192,
+          "brier": 9.84283062023604e-05
+        },
+        "restart": {
+          "log": 0.20051848403668723,
+          "brier": 0.0014710417394949535
+        },
+        "finite": {
+          "log": 0.19837562336486844,
+          "brier": 0.0013575401672041131
+        },
+        "combined": {
+          "log": 0.1969613224834013,
+          "brier": 0.0013996712454772617
+        },
+        "gate_combined": {
+          "log": 0.14547683800283934,
+          "brier": 0.0013826776114530606
+        },
+        "gate_active_draws": 847,
+        "gate_active_histories": 18,
+        "brier_sample_rounds_per_history": 2
+      },
+      "after": {
+        "fixed": {
+          "log": -0.008670228877801238,
+          "brier": -7.4152351786965085e-06
+        },
+        "restart": {
+          "log": -0.028069515535228573,
+          "brier": -0.00016569143760112418
+        },
+        "finite": {
+          "log": -0.002559279843938011,
+          "brier": -2.1982161184183785e-05
+        },
+        "combined": {
+          "log": -0.004051816859562227,
+          "brier": -4.4689844787056124e-05
+        },
+        "gate_combined": {
+          "log": -0.0038659475570595285,
+          "brier": -3.964897866128112e-05
+        },
+        "gate_active_draws": 9000,
+        "gate_active_histories": 18,
+        "brier_sample_rounds_per_history": 4
+      },
+      "combined_detections": {
+        "ever": 18,
+        "pre_onset": 0,
+        "during": 18
+      }
+    }
+  }
+}
