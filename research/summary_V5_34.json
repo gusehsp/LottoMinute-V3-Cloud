@@ -1,0 +1,347 @@
+{
+  "version": "V5.34",
+  "scope": "controlled independent synthetic histories, exhaustive triple/quad experts and 625 path experts; no real bias claim or prediction",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "movement625.py": "6487940c888faf064667368bd3d27896bb78f6b0c54fe649aad66cc2d9dcc3a6",
+    "result_V5_33.json": "24cceec3293d472813abd4310fd24be9048f2e1586df4da4d5dfe7a779569467",
+    "evidence_paths_V5_33.npz": "138b130262a0101d92777d64377256b441b1ffa3a53f9c90cbfd16bb90cf9b06"
+  },
+  "triple_experts": 14190,
+  "quad_experts": 148995,
+  "path_experts": 625,
+  "valid_number_path_pairs": 18305,
+  "strength_grid": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.3
+  ],
+  "threshold": 20,
+  "familywise_threshold": 60,
+  "combined_rule": "equal prior mixture of 3 normalized evidence families; threshold 20; individual families threshold 60 for simultaneous examination",
+  "synthetic_histories": 192,
+  "synthetic_draws": 240768,
+  "change_round": 701,
+  "post_change_rounds": 554,
+  "summary": {
+    "fair": {
+      "artificial_anchor_kind": "uniform",
+      "artificial_anchor_probability": 0.0,
+      "histories": 32,
+      "detectors": {
+        "triple": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "quad": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "path": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "combined": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null
+        }
+      },
+      "any_family_e60": 0
+    },
+    "triple_2pct": {
+      "artificial_anchor_kind": "triple",
+      "artificial_anchor_probability": 0.02,
+      "histories": 32,
+      "detectors": {
+        "triple": {
+          "detected": 24,
+          "rate": 0.75,
+          "wilson95": [
+            0.5789344100575552,
+            0.8674759908149096
+          ],
+          "median_delay_detected_only": 293.5,
+          "detected_at_familywise_e60": 24
+        },
+        "quad": {
+          "detected": 3,
+          "rate": 0.09375,
+          "wilson95": [
+            0.032401551298366194,
+            0.24218154728387864
+          ],
+          "median_delay_detected_only": 239.0,
+          "detected_at_familywise_e60": 1
+        },
+        "path": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "combined": {
+          "detected": 24,
+          "rate": 0.75,
+          "wilson95": [
+            0.5789344100575552,
+            0.8674759908149096
+          ],
+          "median_delay_detected_only": 319.5
+        }
+      },
+      "any_family_e60": 24
+    },
+    "quad_2pct": {
+      "artificial_anchor_kind": "quad",
+      "artificial_anchor_probability": 0.02,
+      "histories": 32,
+      "detectors": {
+        "triple": {
+          "detected": 30,
+          "rate": 0.9375,
+          "wilson95": [
+            0.7985287685584542,
+            0.982689432968359
+          ],
+          "median_delay_detected_only": 246.0,
+          "detected_at_familywise_e60": 30
+        },
+        "quad": {
+          "detected": 31,
+          "rate": 0.96875,
+          "wilson95": [
+            0.8425573617998744,
+            0.9944621398359969
+          ],
+          "median_delay_detected_only": 146.0,
+          "detected_at_familywise_e60": 31
+        },
+        "path": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "combined": {
+          "detected": 31,
+          "rate": 0.96875,
+          "wilson95": [
+            0.8425573617998744,
+            0.9944621398359969
+          ],
+          "median_delay_detected_only": 146.0
+        }
+      },
+      "any_family_e60": 31
+    },
+    "quad_10pct": {
+      "artificial_anchor_kind": "quad",
+      "artificial_anchor_probability": 0.1,
+      "histories": 32,
+      "detectors": {
+        "triple": {
+          "detected": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1
+          ],
+          "median_delay_detected_only": 35.0,
+          "detected_at_familywise_e60": 32
+        },
+        "quad": {
+          "detected": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1
+          ],
+          "median_delay_detected_only": 30.5,
+          "detected_at_familywise_e60": 32
+        },
+        "path": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "combined": {
+          "detected": 32,
+          "rate": 1.0,
+          "wilson95": [
+            0.8928208017449293,
+            1
+          ],
+          "median_delay_detected_only": 30.5
+        }
+      },
+      "any_family_e60": 32
+    },
+    "diffuse_path_30pct": {
+      "artificial_anchor_kind": "diffuse_path",
+      "artificial_anchor_probability": 0.3,
+      "histories": 32,
+      "detectors": {
+        "triple": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "quad": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "path": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "combined": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null
+        }
+      },
+      "any_family_e60": 0
+    },
+    "fixed_path_30pct": {
+      "artificial_anchor_kind": "fixed_path",
+      "artificial_anchor_probability": 0.3,
+      "histories": 32,
+      "detectors": {
+        "triple": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "quad": {
+          "detected": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0,
+            0.1071791982550706
+          ],
+          "median_delay_detected_only": null,
+          "detected_at_familywise_e60": 0
+        },
+        "path": {
+          "detected": 22,
+          "rate": 0.6875,
+          "wilson95": [
+            0.5143332169904459,
+            0.8204745836639026
+          ],
+          "median_delay_detected_only": 306.0,
+          "detected_at_familywise_e60": 22
+        },
+        "combined": {
+          "detected": 22,
+          "rate": 0.6875,
+          "wilson95": [
+            0.5143332169904459,
+            0.8204745836639026
+          ],
+          "median_delay_detected_only": 323.0
+        }
+      },
+      "any_family_e60": 22
+    }
+  },
+  "historical_reused_descriptive": {
+    "triple": {
+      "max_e": 1.0,
+      "final_e": 0.5044018940222755,
+      "crossing": null
+    },
+    "quad": {
+      "max_e": 1.0,
+      "final_e": 0.4058292842113592,
+      "crossing": null
+    },
+    "path": {
+      "max_e": 1.0347025415697189,
+      "final_e": 0.9257508676242494,
+      "crossing": null
+    },
+    "combined": {
+      "max_e": 1.00112984,
+      "final_e": 0.6119940152859613,
+      "crossing": null
+    }
+  },
+  "normalization_tests": "all combinadic ranks unique; tiny likelihood normalization; full-array versus histogram for actual 3/4; 625 conditional anchor normalization; exact V5.33 real triplet path internally reproduced",
+  "causality_targets": [
+    901,
+    1001,
+    1101,
+    1254
+  ],
+  "limitations": "synthetic conditions constructed to match families; 32 repetitions per scenario limit precision; historical reuse cannot establish real prediction or confirm absence of bias; only the pre-fixed combined rule or e60 familywise rule has 5% anytime null bound under fair independent draws",
+  "elapsed_seconds": 40.93,
+  "full_result_sha256": "ef30940e486b467cebd18bcdcb17c50ea1318ab81296fc14311aac0ef632d04a",
+  "npz_sha256": "dc03a8885600632b5e339f3d3cc64afb6dd1518d5fb77b9db5ac1cb8d28c4dde"
+}
