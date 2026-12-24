@@ -70,7 +70,7 @@ def report539(recs,intervals):
    v=gains[:,j,mask].mean(1)
    out[ph]['models'][n]={'log_gain':bounds(v),'paired_vs_global':bounds(v-gains[:,1,mask].mean(1)),'brier_gain':bounds(brier[:,j,sample].mean(1)) if sample.any() else None,'mean_mixture_weight':float(weights_[:,j,mask].mean()),'histories_active':int((weights_[:,j,mask]>0).any(1).sum())}
  crossings=[crossing(v) for v in evid]
- out['combined_e_crossings']={'ever':sum(v is not None for v in crossings),'during':sum(v is not None and active[v-1] for v in crossings),'before_first':sum(v is not None and v<=intervals[0][0] for v in crossings) if intervals else None}
+ out['combined_e_crossings']={'ever':sum(v is not None for v in crossings),'during':int(sum(v is not None and active[v-1] for v in crossings)),'before_first':sum(v is not None and v<=intervals[0][0] for v in crossings) if intervals else None}
  return out
 with (P/'history_1254.csv').open(encoding='utf-8-sig') as f:
  a=np.array(sorted([[int(r[0].replace(',',''))]+[int(x) for x in r[1:8]] for r in list(csv.reader(f))[1:] if r]))
