@@ -1,0 +1,79 @@
+{
+  "version": "V5.20",
+  "classification": "reused historical exploration; separate audit based on accessible V10023438, not replacement for reported V10023443",
+  "seeds": [
+    52020261224,
+    52020261225,
+    52020261226
+  ],
+  "rounds": [
+    901,
+    1254
+  ],
+  "n_per_arm": 5310,
+  "counts": [
+    [
+      0,
+      0,
+      0,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      0
+    ]
+  ],
+  "mean_matches": [
+    0.8088512241054614,
+    0.8088512241054614
+  ],
+  "mean_by_seed": [
+    [
+      0.8231638418079096,
+      0.784180790960452,
+      0.8192090395480226
+    ],
+    [
+      0.8220338983050848,
+      0.784180790960452,
+      0.8203389830508474
+    ]
+  ],
+  "mean_difference": -3.920279041755496e-20,
+  "unique_five_and_second_plus": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "ci": [
+    -0.002071563088512241,
+    0.0020715630885122416
+  ],
+  "p": 0.6285853206354659,
+  "provisional_adjusted_p": 1,
+  "provisional_test_count": 4261,
+  "mean_log_gain": -0.0017246730492932179,
+  "mean_mass": [
+    0.9790875890762167,
+    0.011040234973366253,
+    0.007013406255376515,
+    0.0028587696950399953
+  ],
+  "leakage_rounds": 354,
+  "leakage_tickets": 10620,
+  "source_sha": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+  "code_sha": "f83ad99f38238f3a628e30ab5b4892e513487b1874e66dcda27194470b8c2414",
+  "dependency_shas": {
+    "verify_V10023419.py": "19814468c6a8cd622049118e9fef0b71af267ac85977f2a4f1c281e10224f1ef",
+    "verify_V10023436.py": "80f10b447b937d33c285ec5347a61e7e4099b81241b7e7f5c353542471ed7d31"
+  }
+}
