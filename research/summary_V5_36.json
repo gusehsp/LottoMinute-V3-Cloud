@@ -1,0 +1,327 @@
+{
+  "version": "V5.36",
+  "scope": "descriptive omnibus fair-draw history audit; historical records repeatedly explored, so no independent evidence or real draw bias conclusion",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "result_V5_35.json": "3bb83a76b8f25228865fd253577f9929e65e5cc0d61a5a585be3cb6909576409"
+  },
+  "history_rounds": [
+    1,
+    1254
+  ],
+  "prespecified_statistics": [
+    "main_frequency_dispersion",
+    "bonus_frequency_dispersion",
+    "pair_collision",
+    "pair_max",
+    "triple_collision",
+    "triple_max",
+    "quad_collision",
+    "quad_max",
+    "main_lag1_transition_dispersion",
+    "bonus_lag1_transition_dispersion",
+    "same_draw_bonus_main_dispersion",
+    "consecutive_overlap_distribution",
+    "geometry_distance_distribution",
+    "main_frequency_change_scan",
+    "bonus_frequency_change_scan"
+  ],
+  "null_histories": 1024,
+  "null_draws": 1284096,
+  "null_seeds": [
+    536000,
+    537023
+  ],
+  "calibration": "inclusive rank-based joint min-p across all 15 stats incl observed and null; preserves common-draw dependencies under fair-draw exchangeability. Does not correct prior research-wide selection.",
+  "global_p": 0.4653658536585366,
+  "min_raw_p": 0.06146341463414634,
+  "most_extreme": "bonus_frequency_change_scan",
+  "summary": {
+    "main_frequency_dispersion": {
+      "observed": 28.990430622009576,
+      "null_mean": 39.36312471964713,
+      "null_quantiles": [
+        24.37858851674641,
+        38.99641148325358,
+        57.33283492822967
+      ],
+      "raw_monte_carlo_p": 0.8897560975609756,
+      "familywise_adjusted_p": 1.0
+    },
+    "bonus_frequency_dispersion": {
+      "observed": 37.86602870813397,
+      "null_mean": 44.315896942284695,
+      "null_quantiles": [
+        27.900717703349287,
+        43.715311004784695,
+        65.24999999999999
+      ],
+      "raw_monte_carlo_p": 0.7531707317073171,
+      "familywise_adjusted_p": 1.0
+    },
+    "pair_collision": {
+      "observed": 178240.0,
+      "null_mean": 178584.818359375,
+      "null_quantiles": [
+        177569.025,
+        178575.0,
+        179687.775
+      ],
+      "raw_monte_carlo_p": 0.7317073170731707,
+      "familywise_adjusted_p": 1.0
+    },
+    "pair_max": {
+      "observed": 34.0,
+      "null_mean": 34.44921875,
+      "null_quantiles": [
+        32.0,
+        34.0,
+        39.0
+      ],
+      "raw_monte_carlo_p": 0.6682926829268293,
+      "familywise_adjusted_p": 1.0
+    },
+    "triple_collision": {
+      "observed": 21846.0,
+      "null_mean": 22156.2490234375,
+      "null_quantiles": [
+        21788.45,
+        22155.5,
+        22514.125
+      ],
+      "raw_monte_carlo_p": 0.9473170731707317,
+      "familywise_adjusted_p": 1.0
+    },
+    "triple_max": {
+      "observed": 8.0,
+      "null_mean": 8.9580078125,
+      "null_quantiles": [
+        8.0,
+        9.0,
+        11.0
+      ],
+      "raw_monte_carlo_p": 1.0,
+      "familywise_adjusted_p": 1.0
+    },
+    "quad_collision": {
+      "observed": 1118.0,
+      "null_mean": 1188.7412109375,
+      "null_quantiles": [
+        1111.575,
+        1188.0,
+        1272.0
+      ],
+      "raw_monte_carlo_p": 0.9648780487804878,
+      "familywise_adjusted_p": 1.0
+    },
+    "quad_max": {
+      "observed": 4.0,
+      "null_mean": 3.7939453125,
+      "null_quantiles": [
+        3.0,
+        4.0,
+        5.0
+      ],
+      "raw_monte_carlo_p": 0.7560975609756098,
+      "familywise_adjusted_p": 1.0
+    },
+    "main_lag1_transition_dispersion": {
+      "observed": 1844.8132482043097,
+      "null_mean": 1994.5362080226205,
+      "null_quantiles": [
+        1787.8539505187548,
+        1986.1340782122904,
+        2229.946179169992
+      ],
+      "raw_monte_carlo_p": 0.9102439024390244,
+      "familywise_adjusted_p": 1.0
+    },
+    "bonus_lag1_transition_dispersion": {
+      "observed": 2023.0415003990424,
+      "null_mean": 2022.6485177760874,
+      "null_quantiles": [
+        1867.826516360734,
+        2020.8866719872303,
+        2174.108439744613
+      ],
+      "raw_monte_carlo_p": 0.4868292682926829,
+      "familywise_adjusted_p": 0.9970731707317073
+    },
+    "same_draw_bonus_main_dispersion": {
+      "observed": 1909.6842105263158,
+      "null_mean": 1975.3935032894738,
+      "null_quantiles": [
+        1842.092105263158,
+        1973.6315789473683,
+        2142.75
+      ],
+      "raw_monte_carlo_p": 0.7970731707317074,
+      "familywise_adjusted_p": 1.0
+    },
+    "consecutive_overlap_distribution": {
+      "observed": 3.7740769391149045,
+      "null_mean": 4.932604780991768,
+      "null_quantiles": [
+        0.6003543483778522,
+        3.4302110028799397,
+        27.58492182862264
+      ],
+      "raw_monte_carlo_p": 0.45951219512195124,
+      "familywise_adjusted_p": 0.9960975609756098
+    },
+    "geometry_distance_distribution": {
+      "observed": 25.246305352884477,
+      "null_mean": 23.10619662424265,
+      "null_quantiles": [
+        11.8940919038714,
+        22.41635964641391,
+        37.65710188340716
+      ],
+      "raw_monte_carlo_p": 0.3463414634146341,
+      "familywise_adjusted_p": 0.9707317073170731
+    },
+    "main_frequency_change_scan": {
+      "observed": 63.49031117361634,
+      "null_mean": 54.265489961004164,
+      "null_quantiles": [
+        39.86510317257734,
+        53.29543356919963,
+        74.40418620967091
+      ],
+      "raw_monte_carlo_p": 0.13170731707317074,
+      "familywise_adjusted_p": 0.7180487804878048
+    },
+    "bonus_frequency_change_scan": {
+      "observed": 67.71134333218056,
+      "null_mean": 54.234068032987885,
+      "null_quantiles": [
+        40.40597598535763,
+        53.748744635907585,
+        72.89284280887323
+      ],
+      "raw_monte_carlo_p": 0.06146341463414634,
+      "familywise_adjusted_p": 0.4653658536585366
+    }
+  },
+  "positive_controls": {
+    "main_anchor_20pct": {
+      "detected": 24,
+      "histories": 24
+    },
+    "triple_anchor_2pct": {
+      "detected": 24,
+      "histories": 24
+    },
+    "quad_anchor_2pct": {
+      "detected": 24,
+      "histories": 24
+    }
+  },
+  "positive_control_draws": 90288,
+  "limits": "Retrospective diagnostics chosen after prior research, not independent confirmation. Finite 1024 null histories; one-sided upper tails for dispersion and collision metrics; no claim actual draw manipulation, fair distribution not proved by non-rejection. No prospective picks.",
+  "elapsed_seconds": 6.39,
+  "full_result_sha256": "298b9e6b283c585a0f4a4e6962efa30dac3313f2659356ed069c0f64b6ed1129",
+  "npz_sha256": "a65105d8f277c00ca7ee166b8dbbd7f421f18a09d1212ba795069906e10ac051",
+  "two_sided_exploratory": {
+    "scope": "post-primary exploratory two-sided sensitivity; joint prior upper+two-sided rank correction over 30 columns; not independent confirmation",
+    "input_npz_sha256": "a65105d8f277c00ca7ee166b8dbbd7f421f18a09d1212ba795069906e10ac051",
+    "two_sided_min_raw_p": 0.0721951219512195,
+    "two_sided_global_p": 0.5492682926829269,
+    "combined_global_p": 0.624390243902439,
+    "combined_min_raw_p": 0.06146341463414634,
+    "combined_most_extreme": "bonus_frequency_change_scan",
+    "combined_tail": "upper",
+    "statistic_details": {
+      "main_frequency_dispersion": {
+        "lower_tail": 0.11121951219512195,
+        "upper_tail": 0.8897560975609756,
+        "two_sided_raw": 0.2224390243902439,
+        "combined_familywise_adjusted_two_sided": 0.9785365853658536
+      },
+      "bonus_frequency_dispersion": {
+        "lower_tail": 0.2497560975609756,
+        "upper_tail": 0.7531707317073171,
+        "two_sided_raw": 0.4995121951219512,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "pair_collision": {
+        "lower_tail": 0.26926829268292685,
+        "upper_tail": 0.7317073170731707,
+        "two_sided_raw": 0.5385365853658537,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "pair_max": {
+        "lower_tail": 0.5678048780487804,
+        "upper_tail": 0.6682926829268293,
+        "two_sided_raw": 1.0,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "triple_collision": {
+        "lower_tail": 0.055609756097560976,
+        "upper_tail": 0.9473170731707317,
+        "two_sided_raw": 0.11121951219512195,
+        "combined_familywise_adjusted_two_sided": 0.8263414634146341
+      },
+      "triple_max": {
+        "lower_tail": 0.2809756097560976,
+        "upper_tail": 1.0,
+        "two_sided_raw": 0.5619512195121952,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "quad_collision": {
+        "lower_tail": 0.03609756097560975,
+        "upper_tail": 0.9648780487804878,
+        "two_sided_raw": 0.0721951219512195,
+        "combined_familywise_adjusted_two_sided": 0.6858536585365854
+      },
+      "quad_max": {
+        "lower_tail": 0.9648780487804878,
+        "upper_tail": 0.7560975609756098,
+        "two_sided_raw": 1.0,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "main_lag1_transition_dispersion": {
+        "lower_tail": 0.09073170731707317,
+        "upper_tail": 0.9102439024390244,
+        "two_sided_raw": 0.18146341463414634,
+        "combined_familywise_adjusted_two_sided": 0.953170731707317
+      },
+      "bonus_lag1_transition_dispersion": {
+        "lower_tail": 0.5141463414634146,
+        "upper_tail": 0.4868292682926829,
+        "two_sided_raw": 0.9736585365853658,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "same_draw_bonus_main_dispersion": {
+        "lower_tail": 0.2048780487804878,
+        "upper_tail": 0.7970731707317074,
+        "two_sided_raw": 0.4097560975609756,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "consecutive_overlap_distribution": {
+        "lower_tail": 0.5414634146341464,
+        "upper_tail": 0.45951219512195124,
+        "two_sided_raw": 0.9190243902439025,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "geometry_distance_distribution": {
+        "lower_tail": 0.6546341463414634,
+        "upper_tail": 0.3463414634146341,
+        "two_sided_raw": 0.6926829268292682,
+        "combined_familywise_adjusted_two_sided": 1.0
+      },
+      "main_frequency_change_scan": {
+        "lower_tail": 0.8692682926829268,
+        "upper_tail": 0.13170731707317074,
+        "two_sided_raw": 0.2634146341463415,
+        "combined_familywise_adjusted_two_sided": 0.9931707317073171
+      },
+      "bonus_frequency_change_scan": {
+        "lower_tail": 0.9395121951219512,
+        "upper_tail": 0.06146341463414634,
+        "two_sided_raw": 0.12292682926829268,
+        "combined_familywise_adjusted_two_sided": 0.8546341463414634
+      }
+    }
+  }
+}
