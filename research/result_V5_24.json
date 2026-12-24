@@ -1,0 +1,228 @@
+{
+  "version": "V5.24",
+  "scope": "retrospective V1 replay; shared random stream and historical rounds reused, not independent validation",
+  "input_sha256": {
+    "original_v1_run.py": "e4e58e41d403d62f54a62d7d29213d9cb36e9d1537c39e684800d03e094b0c4a",
+    "history.csv": "07db981c3cc999af747fc29fb6baf7eff594eabbedb609a77c2069ad0b6857aa",
+    "legacy_results.csv": "5f99b30f5077e7a09cb5508652ce34e41756a3b36748118a04015794f972d70e",
+    "research.sqlite": "1796fb64782bd4e14305078b2780b14195c870726fe040a20961945fb45a920b",
+    "LottoMinute_Windows_Setup.zip": "d53cda6b28c4d93311cc97465fc6247e97d72f12cbd145c8a742ad29b5951434"
+  },
+  "models": 2978,
+  "rounds": {
+    "validation": [
+      701,
+      1000
+    ],
+    "test": [
+      1001,
+      1253
+    ]
+  },
+  "tickets_per_model": {
+    "validation": 3000,
+    "test": 2530,
+    "total": 5530
+  },
+  "archived_test_tickets": 7534340,
+  "archived_total_tickets": 16468340,
+  "field_match_counts": {
+    "validation": 2978,
+    "test": 2978,
+    "baseline": 2978,
+    "four": 2978,
+    "five": 2978,
+    "second_plus": 2978,
+    "tickets": 2978
+  },
+  "mismatches": [],
+  "all_fields_match": true,
+  "archived_reported_second_plus": 6,
+  "replayed_second_plus": 6,
+  "unique_round_ticket_tier": 6,
+  "rank_counts": {
+    "1": 2,
+    "2": 4
+  },
+  "feature_causality_checks": {
+    "count": 10,
+    "rounds": [
+      701,
+      1000,
+      1001,
+      1031,
+      1040,
+      1097,
+      1143,
+      1160,
+      1197,
+      1253
+    ],
+    "all_pass": true,
+    "note": "Checks target feature; does not establish independently pre-registered model weights."
+  },
+  "events": [
+    {
+      "version": 10020570,
+      "round": 1031,
+      "rep": 1,
+      "ticket": [
+        6,
+        7,
+        22,
+        32,
+        35,
+        36
+      ],
+      "winning": [
+        6,
+        7,
+        22,
+        32,
+        35,
+        36
+      ],
+      "bonus": 19,
+      "main_matches": 6,
+      "tier": 1
+    },
+    {
+      "version": 10022674,
+      "round": 1040,
+      "rep": 0,
+      "ticket": [
+        8,
+        11,
+        16,
+        26,
+        31,
+        36
+      ],
+      "winning": [
+        8,
+        16,
+        26,
+        29,
+        31,
+        36
+      ],
+      "bonus": 11,
+      "main_matches": 5,
+      "tier": 2
+    },
+    {
+      "version": 10022243,
+      "round": 1097,
+      "rep": 0,
+      "ticket": [
+        4,
+        14,
+        33,
+        34,
+        35,
+        40
+      ],
+      "winning": [
+        14,
+        33,
+        34,
+        35,
+        37,
+        40
+      ],
+      "bonus": 4,
+      "main_matches": 5,
+      "tier": 2
+    },
+    {
+      "version": 10021747,
+      "round": 1143,
+      "rep": 1,
+      "ticket": [
+        6,
+        10,
+        16,
+        17,
+        28,
+        36
+      ],
+      "winning": [
+        10,
+        16,
+        17,
+        27,
+        28,
+        36
+      ],
+      "bonus": 6,
+      "main_matches": 5,
+      "tier": 2
+    },
+    {
+      "version": 10020692,
+      "round": 1160,
+      "rep": 1,
+      "ticket": [
+        7,
+        13,
+        18,
+        36,
+        39,
+        45
+      ],
+      "winning": [
+        7,
+        13,
+        18,
+        36,
+        39,
+        45
+      ],
+      "bonus": 19,
+      "main_matches": 6,
+      "tier": 1
+    },
+    {
+      "version": 10021978,
+      "round": 1197,
+      "rep": 1,
+      "ticket": [
+        1,
+        5,
+        7,
+        26,
+        30,
+        43
+      ],
+      "winning": [
+        1,
+        5,
+        7,
+        26,
+        28,
+        43
+      ],
+      "bonus": 30,
+      "main_matches": 5,
+      "tier": 2
+    }
+  ],
+  "uniform_test": {
+    "tickets": 2530,
+    "second_plus": 0,
+    "mean_portfolio_max": 1.8557312252964426
+  },
+  "model_mean_portfolio_max": 1.834344481401158,
+  "reference": {
+    "fair_single_ticket_p_second_or_better": 8.594166279929184e-07,
+    "expected_test_events_by_linearity": 6.475137076952165,
+    "observed_to_expected": 0.9266213098957573,
+    "note": "Expectation only; shared RNG and repeated rounds prevent iid binomial inference; no p-value claimed."
+  },
+  "checkpoint_original_event_rows": {
+    "events": 0,
+    "hits": 0
+  },
+  "numpy_version": "2.3.5",
+  "elapsed_seconds": 6.367
+}
