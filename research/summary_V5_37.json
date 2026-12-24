@@ -1,0 +1,330 @@
+{
+  "version": "V5.37",
+  "scope": "exact normalized change-point and finite-duration mixture, artificial power only; actual history repeatedly explored, not independent confirmation",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "result_V5_36.json": "298b9e6b283c585a0f4a4e6962efa30dac3313f2659356ed069c0f64b6ed1129",
+    "evidence_paths_V5_33.npz": "138b130262a0101d92777d64377256b441b1ffa3a53f9c90cbfd16bb90cf9b06"
+  },
+  "motifs": 14190,
+  "strength_grid": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.3
+  ],
+  "start_candidates": 40,
+  "start_step": 25,
+  "duration_candidates": [
+    50,
+    100,
+    200,
+    400,
+    1000
+  ],
+  "window_experts": 200,
+  "uniform_prior": 0.2,
+  "threshold_e": 20.0,
+  "synthetic_histories": 120,
+  "synthetic_draws": 204000,
+  "warmup": 700,
+  "monitor_horizon": 1000,
+  "summary": {
+    "fair": {
+      "artificial_anchor_probability": 0.0,
+      "onset": null,
+      "end": null,
+      "histories": 24,
+      "detectors": {
+        "fixed_start": {
+          "ever_detected": 0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 0,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": null
+        },
+        "restart_mixture": {
+          "ever_detected": 0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 0,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": null
+        },
+        "finite_window_mixture": {
+          "ever_detected": 0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 0,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": null
+        },
+        "combined": {
+          "ever_detected": 0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 0,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": null
+        }
+      }
+    },
+    "early_persistent_2pct": {
+      "artificial_anchor_probability": 0.02,
+      "onset": 1,
+      "end": 1000,
+      "histories": 24,
+      "detectors": {
+        "fixed_start": {
+          "ever_detected": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 24,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 425.0
+        },
+        "restart_mixture": {
+          "ever_detected": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 24,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 465.5
+        },
+        "finite_window_mixture": {
+          "ever_detected": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 24,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 526.0
+        },
+        "combined": {
+          "ever_detected": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 24,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 437.0
+        }
+      }
+    },
+    "late_persistent_5pct": {
+      "artificial_anchor_probability": 0.05,
+      "onset": 501,
+      "end": 1000,
+      "histories": 24,
+      "detectors": {
+        "fixed_start": {
+          "ever_detected": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 24,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 185.0
+        },
+        "restart_mixture": {
+          "ever_detected": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 24,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 126.5
+        },
+        "finite_window_mixture": {
+          "ever_detected": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 24,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 126.5
+        },
+        "combined": {
+          "ever_detected": 24,
+          "wilson95": [
+            0.8620237953250198,
+            1
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 24,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 126.5
+        }
+      }
+    },
+    "transient_5pct": {
+      "artificial_anchor_probability": 0.05,
+      "onset": 401,
+      "end": 500,
+      "histories": 24,
+      "detectors": {
+        "fixed_start": {
+          "ever_detected": 2,
+          "wilson95": [
+            0.023158815297043306,
+            0.25848802193210685
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 2,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 84.0
+        },
+        "restart_mixture": {
+          "ever_detected": 8,
+          "wilson95": [
+            0.1797219032729775,
+            0.5329368316186824
+          ],
+          "pre_onset_detections": 1,
+          "during_active": 7,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 59.0
+        },
+        "finite_window_mixture": {
+          "ever_detected": 8,
+          "wilson95": [
+            0.1797219032729775,
+            0.5329368316186824
+          ],
+          "pre_onset_detections": 1,
+          "during_active": 7,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 59.0
+        },
+        "combined": {
+          "ever_detected": 7,
+          "wilson95": [
+            0.14914648196960875,
+            0.49167693664496637
+          ],
+          "pre_onset_detections": 1,
+          "during_active": 6,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 72.0
+        }
+      }
+    },
+    "transient_10pct": {
+      "artificial_anchor_probability": 0.1,
+      "onset": 401,
+      "end": 500,
+      "histories": 24,
+      "detectors": {
+        "fixed_start": {
+          "ever_detected": 20,
+          "wilson95": [
+            0.6414692935030095,
+            0.9332132367136705
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 20,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 67.5
+        },
+        "restart_mixture": {
+          "ever_detected": 22,
+          "wilson95": [
+            0.741511978067893,
+            0.9768411847029567
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 22,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 50.5
+        },
+        "finite_window_mixture": {
+          "ever_detected": 22,
+          "wilson95": [
+            0.741511978067893,
+            0.9768411847029567
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 22,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 50.5
+        },
+        "combined": {
+          "ever_detected": 22,
+          "wilson95": [
+            0.741511978067893,
+            0.9768411847029567
+          ],
+          "pre_onset_detections": 0,
+          "during_active": 22,
+          "after_end": 0,
+          "median_delay_after_onset_detected_only": 50.5
+        }
+      }
+    }
+  },
+  "historical_reused_descriptive": {
+    "fixed_start": {
+      "max_e": 1.0,
+      "final_e": 0.5044018940222755,
+      "crossing": null
+    },
+    "restart_mixture": {
+      "max_e": 1.0219137272126881,
+      "final_e": 0.7936457259468676,
+      "crossing": null
+    },
+    "finite_window_mixture": {
+      "max_e": 1.0219137272126877,
+      "final_e": 0.8280786440947617,
+      "crossing": null
+    },
+    "combined": {
+      "max_e": 1.0,
+      "final_e": 0.7087087546879682,
+      "crossing": null
+    }
+  },
+  "causality_targets": [
+    901,
+    1001,
+    1101,
+    1254
+  ],
+  "normalization": "toy exact expectation; fixed start V5.33 evidence reproduced; every change start/duration masked prospectively; e-process mixture under fixed fair null, evidence threshold20 for joint mixture",
+  "limitations": "Synthetic 24 per scenario, detection delay conditional on detection, pre-onset crossing not counted as detecting artificial bias; individual variants descriptive, combined fixed mixture controls anytime false alarm under fair null. Artificial anchor probability is not real lottery bias; no prospective tickets.",
+  "elapsed_seconds": 54.76,
+  "full_result_sha256": "7118ff0e7ac10fb31642c8a0e95c182ec9d8a0d6193b78a9b13d166082250dce",
+  "npz_sha256": "1207da7f5b8813db80d468e479ebd13ff9632afc8575db64a199a4dec2bbde5b"
+}
