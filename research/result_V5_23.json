@@ -1,0 +1,158 @@
+{
+  "version": "V5.23",
+  "classification": "archive evidence audit; not independent hypothesis count or prospective validation",
+  "source_db_sha": "1796fb64782bd4e14305078b2780b14195c870726fe040a20961945fb45a920b",
+  "source_external_shas": {
+    "result_V5_20.json": "3a3a992b6d1a40887e608612acf87016a9df93c536580e360a842989ace6ede5",
+    "result_V5_21.json": "dff7bd42297a9cd0475022cf45066725e07ba0507e7bdac663354ce6c33d6c77",
+    "result_V5_22.json": "001b14ddfc170dd199c62a3ccabf3d758a8acb2226b8b6c9e9352612043f26dc"
+  },
+  "code_sha": "1bd64942c3c07b47772086f75882c513a59cd2716ed11d0bc19d70cc0e361c0e",
+  "counts": {
+    "legacy_records": 2986,
+    "verification_db_records": 452,
+    "unique_contiguous_version_records": 3438,
+    "external_audits": 3,
+    "records_with_raw": 89,
+    "records_with_adjusted": 449,
+    "records_with_adjusted_no_raw": 360,
+    "records_with_neither": 6,
+    "raw_numeric_fields": 272,
+    "adjusted_numeric_fields": 642,
+    "raw_below_005": 18,
+    "adjusted_below_005": 1,
+    "explicit_factor_fields": 54,
+    "arithmetic_pairs_checked": 203,
+    "arithmetic_mismatches": 0
+  },
+  "raw_min": {
+    "version": "10023395",
+    "origin": "archive_db",
+    "kind": "raw",
+    "field": "/tests/2/p",
+    "value": 0.002
+  },
+  "adjusted_min": {
+    "version": "10023014",
+    "origin": "archive_db",
+    "kind": "adjusted",
+    "field": "/p_bonferroni",
+    "value": 0.013793002405116224
+  },
+  "raw_fields_per_key": {
+    "p_raw": 34,
+    "p": 229,
+    "sign_p": 8,
+    "descriptive_sign_p": 1
+  },
+  "factor_range": [
+    3362,
+    4261
+  ],
+  "legacy_test_above_baseline_rows": 729,
+  "legacy_five_counts": 240,
+  "legacy_recorded_second_plus_counts": 6,
+  "legacy_second_plus_rows": [
+    {
+      "version": 10020570,
+      "four": 4,
+      "five": 1,
+      "second_plus": 1,
+      "tickets": 5530
+    },
+    {
+      "version": 10020692,
+      "four": 5,
+      "five": 1,
+      "second_plus": 1,
+      "tickets": 5530
+    },
+    {
+      "version": 10021747,
+      "four": 3,
+      "five": 1,
+      "second_plus": 1,
+      "tickets": 5530
+    },
+    {
+      "version": 10021978,
+      "four": 5,
+      "five": 1,
+      "second_plus": 1,
+      "tickets": 5530
+    },
+    {
+      "version": 10022243,
+      "four": 2,
+      "five": 1,
+      "second_plus": 1,
+      "tickets": 5530
+    },
+    {
+      "version": 10022674,
+      "four": 6,
+      "five": 1,
+      "second_plus": 1,
+      "tickets": 5530
+    }
+  ],
+  "legacy_hit_event_table_rows": {
+    "hits": 0,
+    "events": 0
+  },
+  "limitations": [
+    "Numeric p-value field counts not independent tests; duplicated metrics or repeated model runs possible. Some legacy records have adjusted values without raw values.",
+    "Reported historical rank counts cannot be reconstructed as unique tickets without event-level records.",
+    "Latest reported V10023443 not recovered; audit covers durable V10023438 DB and explicitly linked V5.20\u2013V5.22 summaries.",
+    "Repeated historical intervals and post-hoc model choices invalidate confirmatory interpretation."
+  ],
+  "arithmetic_mismatch_details": [],
+  "legacy_local_significance_reproduction": {
+    "classification": "reused historical exploration; original batch reproducible, six-test local correction only; no confirmatory inference",
+    "source_code_sha": "bfea718b93c1ddac061fc4feb87ab80c093ec11eead70f57c3f283c15518f1dd",
+    "source_history_sha": "07db981c3cc999af747fc29fb6baf7eff594eabbedb609a77c2069ad0b6857aa",
+    "archive_report_sha": "1a2e2470f0482ed68d075b139eaeb3c7cdc0ad8a417a7315eac57b1502f51f75",
+    "rounds": [
+      1164,
+      1193
+    ],
+    "seeds": [
+      13019,
+      23019,
+      33019
+    ],
+    "matched_model_rows": 7,
+    "raw_p_values": [
+      0.00907728019712608,
+      0.04802350847412838,
+      0.025203470808607846,
+      0.002298833734186037,
+      0.008434579999381856,
+      0.21174754424667325
+    ],
+    "exception": {
+      "name": "transition",
+      "version": 10023014,
+      "mean_best": 1.6888888888888889,
+      "five_plus": 0,
+      "unique_five_plus": 0,
+      "second_plus": 0,
+      "p_bonferroni": 0.013793002405116224
+    },
+    "uniform": {
+      "name": "uniform",
+      "version": null,
+      "mean_best": 1.5888888888888888,
+      "five_plus": 0,
+      "unique_five_plus": 0,
+      "second_plus": 0,
+      "p_bonferroni": null
+    },
+    "local_factor": 6,
+    "raw_p": 0.002298833734186037,
+    "raw_times_4261_provisional": 1,
+    "provisional_factor": 4261,
+    "events": [],
+    "original_db_modified": false
+  }
+}
