@@ -1,0 +1,234 @@
+{
+  "version": "V5.31",
+  "scope": "retrospective and synthetic fair-draw exact scoring; 31 fixed mass experts and prior-only online posterior; not independent future evidence",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "movement625.py": "6487940c888faf064667368bd3d27896bb78f6b0c54fe649aad66cc2d9dcc3a6",
+    "exact_motif_components_V5_30.py": "ad42af099901817a01c18e0a69619e24300b13679998ce97a039ab748ba3ca5e",
+    "result_V5_30.json": "1b318c5a982d904d5f1564fd3b6d3f350a6c4750dd90f4815d2dcaab5a6bec9a"
+  },
+  "training_rounds": [
+    701,
+    900
+  ],
+  "evaluation_rounds": [
+    901,
+    1254
+  ],
+  "experts": 31,
+  "mass_grid": [
+    0.001,
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "uniform_prior": 0.5,
+  "threshold_e_value": 20.0,
+  "exact_null_bound": "If fair independent main draws, fixed before observing outcomes, normalized predictive likelihood ratios form a nonnegative martingale. Probability of ever reaching wealth >=20 is <=0.05; retrospective use does not establish a real-world significance claim.",
+  "historical": {
+    "final_logwealth": -0.1418570650140027,
+    "max_logwealth": 0.10093986047012495,
+    "first_cross_round": null,
+    "active_test_rounds": 0,
+    "final_uniform_weight": 0.5762059583915669,
+    "final_expected_anchor_mass": 0.009501222919398327,
+    "final_weights": [
+      0.5762059583915669,
+      0.0192055649673895,
+      0.019198036725823747,
+      0.019183396892917995,
+      0.019104775347213644,
+      0.018859828217472188,
+      0.01796644361073421,
+      0.019195567352448286,
+      0.019148075201005775,
+      0.019083567771804047,
+      0.018856363649086192,
+      0.018369867076504207,
+      0.017035071445979037,
+      0.01904778329154734,
+      0.018318828477264137,
+      0.01722484608391713,
+      0.013176238279785889,
+      0.006461006582515066,
+      0.0006099257408765549,
+      0.01838993053644218,
+      0.014462979935286745,
+      0.00933603868892732,
+      0.0011636334746596834,
+      5.095464747724354e-06,
+      6.795805681000847e-13,
+      0.01901092062849551,
+      0.018212632177958897,
+      0.017189024838204024,
+      0.014052031839894575,
+      0.009158301905249884,
+      0.002768265403602124
+    ]
+  },
+  "summary": {
+    "uniform": {
+      "historical_mean_log_gain": 0.0,
+      "historical_brier": 0.11555555555555504,
+      "historical_expected_matches_on_outcomes": 0.8000000000000053,
+      "historical_log_bonferroni_interval": [
+        0.0,
+        0.0
+      ],
+      "synthetic_mean_log_gain": 0.0,
+      "synthetic_mean_brier": 0.11555555555555504,
+      "synthetic_log_quantiles": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "fixed_1pct": {
+      "historical_mean_log_gain": -0.0006116222221599356,
+      "historical_brier": 0.11555645599111919,
+      "historical_expected_matches_on_outcomes": 0.7999800466038486,
+      "historical_log_bonferroni_interval": [
+        -0.001473177951371941,
+        0.00037564504978669454
+      ],
+      "synthetic_mean_log_gain": -0.00018172212524009547,
+      "synthetic_mean_brier": 0.11555573318880846,
+      "synthetic_log_quantiles": [
+        -0.0006986440446457823,
+        -0.00024585281546998745,
+        0.0005347413144949563
+      ]
+    },
+    "fixed_5pct": {
+      "historical_mean_log_gain": -0.0036358099940903797,
+      "historical_brier": 0.11556033009251397,
+      "historical_expected_matches_on_outcomes": 0.7999002330192437,
+      "historical_log_bonferroni_interval": [
+        -0.007732890725980964,
+        0.0010841069275605495
+      ],
+      "synthetic_mean_log_gain": -0.0017662437091674687,
+      "synthetic_mean_brier": 0.11555674005480257,
+      "synthetic_log_quantiles": [
+        -0.004027813110288865,
+        -0.0020703761841504176,
+        0.0015747445604305569
+      ]
+    },
+    "v530_online_5pct": {
+      "historical_mean_log_gain": -0.001674779721763317,
+      "historical_brier": 0.1155585664010498,
+      "historical_expected_matches_on_outcomes": 0.7999348849021675,
+      "historical_log_bonferroni_interval": [
+        -0.0029560026450613387,
+        -0.0004044302196866378
+      ],
+      "synthetic_mean_log_gain": -0.0006434884456361065,
+      "synthetic_mean_brier": 0.11555668271275674,
+      "synthetic_log_quantiles": [
+        -0.002278396387893834,
+        -0.0005502667376293104,
+        0.00021413057991564826
+      ]
+    },
+    "bayes_grid": {
+      "historical_mean_log_gain": -0.000555204872459021,
+      "historical_brier": 0.11555663492569614,
+      "historical_expected_matches_on_outcomes": 0.7999759736045731,
+      "historical_log_bonferroni_interval": [
+        -0.0010187290041848765,
+        -0.00012981366089267178
+      ],
+      "synthetic_mean_log_gain": -0.0001970373584438631,
+      "synthetic_mean_brier": 0.1155558992974022,
+      "synthetic_log_quantiles": [
+        -0.0006546631337457416,
+        -0.000178862769012854,
+        7.723598087724641e-05
+      ]
+    },
+    "shrink_quarter": {
+      "historical_mean_log_gain": -0.00013733784504574634,
+      "historical_brier": 0.11555582323615116,
+      "historical_expected_matches_on_outcomes": 0.7999939934011429,
+      "historical_log_bonferroni_interval": [
+        -0.0002529201346072992,
+        -3.152747133613138e-05
+      ],
+      "synthetic_mean_log_gain": -4.538261159763751e-05,
+      "synthetic_mean_brier": 0.11555563726453576,
+      "synthetic_log_quantiles": [
+        -0.00014966914528438834,
+        -4.413741776575526e-05,
+        2.292043572116648e-05
+      ]
+    },
+    "evidence_gate": {
+      "historical_mean_log_gain": 0.0,
+      "historical_brier": 0.11555555555555504,
+      "historical_expected_matches_on_outcomes": 0.8000000000000053,
+      "historical_log_bonferroni_interval": [
+        0.0,
+        0.0
+      ],
+      "synthetic_mean_log_gain": 0.0,
+      "synthetic_mean_brier": 0.11555555555555504,
+      "synthetic_log_quantiles": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "synthetic_histories": 32,
+  "synthetic_draws": 40128,
+  "synthetic_seeds": [
+    531001,
+    531002,
+    531003,
+    531004,
+    531005,
+    531006,
+    531007,
+    531008,
+    531009,
+    531010,
+    531011,
+    531012,
+    531013,
+    531014,
+    531015,
+    531016,
+    531017,
+    531018,
+    531019,
+    531020,
+    531021,
+    531022,
+    531023,
+    531024,
+    531025,
+    531026,
+    531027,
+    531028,
+    531029,
+    531030,
+    531031,
+    531032
+  ],
+  "synthetic_crossing_histories": 0,
+  "synthetic_active_test_rounds": 0,
+  "causality_targets": [
+    901,
+    1001,
+    1101,
+    1254
+  ],
+  "prior_metrics_reproduced": true,
+  "limitations": "32 synthetic histories have coarse crossing-frequency precision; archived historical reuse and strategy-development multiplicity preclude independent inference; evidence gate deliberately outputs uniform absent sufficient evidence, not a probability improvement. No new prospective tickets.",
+  "elapsed_seconds": 18.42,
+  "full_result_sha256": "e08d1f533d39d1825d9c3489a347dda7805803fbc065dbd82ad23c72692eeab6",
+  "npz_sha256": "ca9c106911f7cdafb5728450d7f092566dc805648b59f341f38ab1e18511256a"
+}
