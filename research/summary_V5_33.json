@@ -1,0 +1,187 @@
+{
+  "version": "V5.33",
+  "scope": "predeclared uniform prior across all triples for synthetic sensitivity; no real bias claim or forecasts; real historical path reused as descriptive audit",
+  "input_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "movement625.py": "6487940c888faf064667368bd3d27896bb78f6b0c54fe649aad66cc2d9dcc3a6",
+    "controlled_power_V5_32.py": "e74970a1ba0bf10968f6ee05999761ce09940c397927d2e3844bcea1a4554e47",
+    "result_V5_32.json": "21ac92972e04137ba080e66ff01bb450a64b10fa80b21c6c96bbabcf382e6031"
+  },
+  "all_triples": 14190,
+  "strength_grid": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.3
+  ],
+  "uniform_prior": 0.2,
+  "threshold_e": 20.0,
+  "replayed_histories": 100,
+  "new_independent_synthetic_histories": 250,
+  "total_synthetic_draws": 438900,
+  "test_range": [
+    701,
+    1254
+  ],
+  "summary": {
+    "fair": {
+      "kind": "uniform",
+      "rho": 0.0,
+      "replay": {
+        "histories": 20,
+        "detections": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.16112515805281938
+        ],
+        "median_delay_detected_only": null,
+        "median_max_log_e": 0.2637099736236573,
+        "v532_detections": 0,
+        "v532_median_delay": null
+      },
+      "independent_synthetic": {
+        "histories": 50,
+        "detections": 0,
+        "rate": 0.0,
+        "wilson95": [
+          6.938893903907228e-18,
+          0.07134759913335872
+        ],
+        "median_delay_detected_only": null,
+        "median_max_log_e": 0.014475323438169083
+      }
+    },
+    "triple_2pct": {
+      "kind": "triple",
+      "rho": 0.02,
+      "replay": {
+        "histories": 20,
+        "detections": 17,
+        "rate": 0.85,
+        "wilson95": [
+          0.6395811352592431,
+          0.9476312541037835
+        ],
+        "median_delay_detected_only": 317.0,
+        "median_max_log_e": 10.723075185388115,
+        "v532_detections": 0,
+        "v532_median_delay": null
+      },
+      "independent_synthetic": {
+        "histories": 50,
+        "detections": 43,
+        "rate": 0.86,
+        "wilson95": [
+          0.7381380628941446,
+          0.9304916657298371
+        ],
+        "median_delay_detected_only": 305.0,
+        "median_max_log_e": 10.528673408332814
+      }
+    },
+    "triple_10pct": {
+      "kind": "triple",
+      "rho": 0.1,
+      "replay": {
+        "histories": 20,
+        "detections": 20,
+        "rate": 1.0,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ],
+        "median_delay_detected_only": 47.5,
+        "median_max_log_e": 169.55599145307286,
+        "v532_detections": 20,
+        "v532_median_delay": 264.5
+      },
+      "independent_synthetic": {
+        "histories": 50,
+        "detections": 50,
+        "rate": 1.0,
+        "wilson95": [
+          0.9286524008666414,
+          1
+        ],
+        "median_delay_detected_only": 46.0,
+        "median_max_log_e": 177.78905205028883
+      }
+    },
+    "triple_30pct": {
+      "kind": "triple",
+      "rho": 0.3,
+      "replay": {
+        "histories": 20,
+        "detections": 20,
+        "rate": 1.0,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ],
+        "median_delay_detected_only": 12.0,
+        "median_max_log_e": 730.2689687242716,
+        "v532_detections": 20,
+        "v532_median_delay": 34.5
+      },
+      "independent_synthetic": {
+        "histories": 50,
+        "detections": 50,
+        "rate": 1.0,
+        "wilson95": [
+          0.9286524008666414,
+          1
+        ],
+        "median_delay_detected_only": 11.5,
+        "median_max_log_e": 738.1364377482334
+      }
+    },
+    "movement_30pct": {
+      "kind": "path",
+      "rho": 0.3,
+      "replay": {
+        "histories": 20,
+        "detections": 1,
+        "rate": 0.05,
+        "wilson95": [
+          0.008881448800795402,
+          0.23613119344674205
+        ],
+        "median_delay_detected_only": 457.0,
+        "median_max_log_e": 0.00047758680484233373,
+        "v532_detections": 0,
+        "v532_median_delay": null
+      },
+      "independent_synthetic": {
+        "histories": 50,
+        "detections": 0,
+        "rate": 0.0,
+        "wilson95": [
+          6.938893903907228e-18,
+          0.07134759913335872
+        ],
+        "median_delay_detected_only": null,
+        "median_max_log_e": 0.0
+      }
+    }
+  },
+  "historical_descriptive": {
+    "crossing_delay": null,
+    "max_e": 1.0,
+    "final_e": 0.5044018940222755
+  },
+  "normalization": "all toy conditional expert likelihood ratios sum to one; arbitrary posterior mixture expectation one; exact histogram vs full array checks on real data",
+  "causality_targets": [
+    901,
+    1001,
+    1101,
+    1254
+  ],
+  "limitations": "Artificial triplet alternatives deliberately favor a detector tailored to triplets; replay used for comparison only. New synthetic histories not new real observations. 50 histories per condition limited precision, no inference about actual draw bias. Threshold 20 has theoretical anytime false-alarm bound 5% only when test is fixed before a fair independent evaluation.",
+  "elapsed_seconds": 42.93,
+  "full_result_sha256": "24cceec3293d472813abd4310fd24be9048f2e1586df4da4d5dfe7a779569467",
+  "npz_sha256": "138b130262a0101d92777d64377256b441b1ffa3a53f9c90cbfd16bb90cf9b06"
+}
