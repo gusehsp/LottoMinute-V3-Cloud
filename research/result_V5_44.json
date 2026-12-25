@@ -1,0 +1,60 @@
+{
+  "version": "V5.44",
+  "scope": "Historical reused rounds 701-1254 only; no ticket generation, prospective scoring or purchases. Scores are not hits.",
+  "files": {
+    "tier44.py": "dd7109a77490da022ac0424ed571ca3f790162904aff0d7cd943f3c1fb8679bf",
+    "joint_V5_42.py": "f6a4c54eaedbc20e4f96366bcab9a0919775024ab22135d956953647415e5f13",
+    "predict43.py": "11a6cc57c0d0ddfba0014d5829192edf3491ef9dd17728b3ea3bb832d43293a8",
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948"
+  },
+  "rounds": 554,
+  "labels": 3324,
+  "uniform_second": 7.3664282399393e-07,
+  "conditional_given_five": 0.02564102564102564,
+  "columns": [
+    "second_vs_uniform",
+    "five_only_model_on_second_labels",
+    "increment_from_bonus"
+  ],
+  "mean_log_gain": [
+    -5.471218283591624e-06,
+    0.00010866119270434193,
+    -0.00011413241098793303
+  ],
+  "block20_95": [
+    [
+      -0.0019369903404925903,
+      0.0017787599485938766
+    ],
+    [
+      -0.0007117399633925547,
+      0.00086312745305303
+    ],
+    [
+      -0.0012339402902639383,
+      0.0009161328056069958
+    ]
+  ],
+  "fair1024_mean": [
+    -0.0004316138238883229,
+    -8.006632850738178e-05,
+    -0.0003515474953809413
+  ],
+  "upper_p": [
+    0.3551219512195122,
+    0.35024390243902437,
+    0.36390243902439023
+  ],
+  "bonferroni3": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "provisional4266plus3": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "checks": "Full enumeration N=7,9,11 for uniform and asymmetric inputs; uniform 45; four suffix mutations. Within-round labels averaged.",
+  "decision": "Retain uniform baseline unless evidence established independently."
+}
