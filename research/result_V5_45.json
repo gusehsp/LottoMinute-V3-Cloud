@@ -1,0 +1,145 @@
+{
+  "version": "V5.45",
+  "assumption": "fair unordered 7-set. At least one first or second prize among five.",
+  "denominator": 45379620,
+  "cases": {
+    "common_0": {
+      "covered": 195,
+      "multiplicity": {
+        "1": 195
+      },
+      "probability": 4.297083139964592e-06,
+      "one_in": 232716.0,
+      "relative_loss": 0.0
+    },
+    "common_1": {
+      "covered": 195,
+      "multiplicity": {
+        "1": 195
+      },
+      "probability": 4.297083139964592e-06,
+      "one_in": 232716.0,
+      "relative_loss": 0.0
+    },
+    "common_2": {
+      "covered": 195,
+      "multiplicity": {
+        "1": 195
+      },
+      "probability": 4.297083139964592e-06,
+      "one_in": 232716.0,
+      "relative_loss": 0.0
+    },
+    "common_3": {
+      "covered": 195,
+      "multiplicity": {
+        "1": 195
+      },
+      "probability": 4.297083139964592e-06,
+      "one_in": 232716.0,
+      "relative_loss": 0.0
+    },
+    "common_4": {
+      "covered": 195,
+      "multiplicity": {
+        "1": 195
+      },
+      "probability": 4.297083139964592e-06,
+      "one_in": 232716.0,
+      "relative_loss": 0.0
+    },
+    "common_5": {
+      "covered": 185,
+      "multiplicity": {
+        "2": 10,
+        "1": 175
+      },
+      "probability": 4.07671990201769e-06,
+      "one_in": 245295.24324324325,
+      "relative_loss": 0.05128205128205132
+    },
+    "common_6": {
+      "covered": 39,
+      "multiplicity": {
+        "5": 39
+      },
+      "probability": 8.594166279929184e-07,
+      "one_in": 1163580.0,
+      "relative_loss": 0.8
+    },
+    "same_seven": {
+      "covered": 191,
+      "multiplicity": {
+        "5": 1,
+        "1": 190
+      },
+      "probability": 4.2089378447858315e-06,
+      "one_in": 237589.6335078534,
+      "relative_loss": 0.02051282051282055
+    },
+    "one_pair": {
+      "covered": 194,
+      "multiplicity": {
+        "2": 1,
+        "1": 193
+      },
+      "probability": 4.275046816169901e-06,
+      "one_in": 233915.56701030929,
+      "relative_loss": 0.00512820512820511
+    }
+  },
+  "uniform_distinct_mean_probability": 4.297076809136783e-06,
+  "relative_gain_over_uniform_distinct": 1.4732870950359043e-06,
+  "replay": {
+    "model": {
+      "max_overlap": {
+        "2": 1436,
+        "3": 457,
+        "1": 287,
+        "4": 36
+      },
+      "totals": {
+        "top2": 0,
+        "matches": 8906,
+        "ge4": 21,
+        "ge5": 1,
+        "four_bonus": 1,
+        "second": 0,
+        "first": 0
+      },
+      "distinct_ge5": 1,
+      "mean": 0.8037906137184115
+    },
+    "uniform": {
+      "max_overlap": {
+        "2": 1430,
+        "1": 321,
+        "3": 433,
+        "4": 32
+      },
+      "totals": {
+        "top2": 0,
+        "matches": 8703,
+        "ge4": 17,
+        "ge5": 0,
+        "four_bonus": 0,
+        "second": 0,
+        "first": 0
+      },
+      "distinct_ge5": 0,
+      "mean": 0.7854693140794223
+    }
+  },
+  "coverage_hist": {
+    "195": 4432
+  },
+  "scope": "V5.42 tickets replayed, 701-1254 exploratory only. Not new hits or prospective validation. No statistical model selection.",
+  "test": "150 small portfolios, all seven sets and bonus assignments, n=8,10,12",
+  "sha256": {
+    "overlap45.py": "18c2476e5c6fd7bb3b0a27274eb784ef21ce3b58f26f6d60eb60fa8d78b519fa",
+    "joint_V5_42.py": "f6a4c54eaedbc20e4f96366bcab9a0919775024ab22135d956953647415e5f13",
+    "predict43.py": "11a6cc57c0d0ddfba0014d5829192edf3491ef9dd17728b3ea3bb832d43293a8",
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "replay45.csv": "d49b4fd3d7088e0d8ed1f6782b19dc35c93788fdf0e6c949fdca26236ab58d66"
+  }
+}
