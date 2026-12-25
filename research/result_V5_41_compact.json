@@ -1,0 +1,1345 @@
+{
+  "version": "V5.41",
+  "code_sha256": "3bf22289ac7360b82f2a1ff23d0b7adb224c915f37e55819c5990cbd8e015b6c",
+  "history_sha256": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+  "families": {
+    "1": 45,
+    "2": 990,
+    "3": 14190,
+    "4": 148995
+  },
+  "strengths": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.3
+  ],
+  "uniform_prior": 0.2,
+  "block_length": 200,
+  "history": {
+    "rounds": "701–1254",
+    "draws": 554,
+    "mean_log_gain": {
+      "uniform": 0.0,
+      "triple_gate": 0.0,
+      "multi_static_gate": 0.0,
+      "multi_block_gate": 0.0,
+      "multi_ensemble_gate": 0.0,
+      "multi_ensemble_state": 0.0
+    },
+    "final_e": {
+      "triple": 0.5044018940222755,
+      "static": 0.555131279929599,
+      "block": 0.345785403543843,
+      "ensemble": 0.45045834173672106
+    },
+    "mean_brier_gain": {
+      "uniform": 0.0,
+      "triple_gate": 0.0,
+      "multi_static_gate": 0.0,
+      "multi_block_gate": 0.0,
+      "multi_ensemble_gate": 0.0,
+      "multi_ensemble_state": 0.0
+    },
+    "virtual": {
+      "research": {
+        "tickets": 11080,
+        "total_match": 8831,
+        "ge4": 26,
+        "ge5": 1,
+        "four_bonus": 0,
+        "second": 0,
+        "first": 0,
+        "mean_match": 0.7970216606498195,
+        "unique_5plus": 1,
+        "unique_2plus": 0
+      },
+      "control": {
+        "tickets": 11080,
+        "total_match": 8927,
+        "ge4": 14,
+        "ge5": 1,
+        "four_bonus": 0,
+        "second": 0,
+        "first": 0,
+        "mean_match": 0.8056859205776173,
+        "unique_5plus": 1,
+        "unique_2plus": 0
+      }
+    }
+  },
+  "history_paired": {
+    "mean": -0.00866425992779784,
+    "circular20_block_bootstrap95": [
+      -0.02815884476534297,
+      0.010381317689530649
+    ],
+    "replicates": 10000,
+    "seed": 549991,
+    "scope": "historical reused; four seeds averaged within each round, not independent future evidence"
+  },
+  "synthetic": {
+    "conditions": {
+      "fair": [],
+      "single_20pct": [
+        [
+          0,
+          1000,
+          1,
+          0.2
+        ]
+      ],
+      "pair_5pct": [
+        [
+          0,
+          1000,
+          2,
+          0.05
+        ]
+      ],
+      "triple_2pct": [
+        [
+          0,
+          1000,
+          3,
+          0.02
+        ]
+      ],
+      "quad_2pct": [
+        [
+          0,
+          1000,
+          4,
+          0.02
+        ]
+      ],
+      "late_pair_10pct": [
+        [
+          500,
+          1000,
+          2,
+          0.1
+        ]
+      ],
+      "transient_quad_5pct": [
+        [
+          400,
+          500,
+          4,
+          0.05
+        ]
+      ],
+      "family_switch": [
+        [
+          200,
+          400,
+          1,
+          0.2
+        ],
+        [
+          650,
+          850,
+          4,
+          0.05
+        ]
+      ],
+      "unsupported_five_1pct": [
+        [
+          0,
+          1000,
+          5,
+          0.01
+        ]
+      ]
+    },
+    "histories": 216,
+    "draws": 367200,
+    "scored": 216000,
+    "brier_scored": 4320,
+    "seed_formula": "541100+100*i+j",
+    "per_condition": 24
+  },
+  "synthetic_result": {
+    "fair": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            -0.00014185814574129446,
+            -0.00043531407852895787,
+            0.00015159778704636892
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            -2.004586900141315e-06,
+            -6.151390846864975e-06,
+            2.1422170465823455e-06
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            -4.595899580287408e-05,
+            -0.0001410324222377067,
+            4.911443063195853e-05
+          ],
+          "paired_vs_triple_mean_ci95": [
+            9.589914993842039e-05,
+            -0.00010248335641441044,
+            0.00029428165629125124
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            9.589914993842039e-05,
+            -0.00019750042261385182,
+            0.0003892987224906926
+          ],
+          "brier_gain_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            -4.0284339767829e-05,
+            -0.0001236188458092552,
+            4.3050166273597195e-05
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.00010157380597346547,
+            -0.00010854762077277172,
+            0.00031169523271970263
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.00010157380597346547,
+            -0.00020918714732235348,
+            0.0004123347592692844
+          ],
+          "brier_gain_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 1,
+          "during_active": 0,
+          "median_first_crossing_detected_only": 169.0
+        },
+        "static": {
+          "ever": 1,
+          "during_active": 0,
+          "median_first_crossing_detected_only": 169.0
+        },
+        "block": {
+          "ever": 1,
+          "during_active": 0,
+          "median_first_crossing_detected_only": 169.0
+        },
+        "ensemble": {
+          "ever": 1,
+          "during_active": 0,
+          "median_first_crossing_detected_only": 169.0
+        }
+      },
+      "inactive": {
+        "triple_gate": [
+          -0.00014185814574129446,
+          -0.00043531407852895787,
+          0.00015159778704636892
+        ],
+        "multi_static_gate": [
+          -4.595899580287408e-05,
+          -0.0001410324222377067,
+          4.911443063195853e-05
+        ],
+        "multi_block_gate": [
+          -6.372905150147234e-05,
+          -0.0001955626388947806,
+          6.810453589183592e-05
+        ],
+        "multi_ensemble_gate": [
+          -4.595899580287408e-05,
+          -0.0001410324222377067,
+          4.911443063195853e-05
+        ],
+        "multi_ensemble_state": [
+          -4.0284339767829e-05,
+          -0.0001236188458092552,
+          4.3050166273597195e-05
+        ]
+      }
+    },
+    "single_20pct": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            -0.0005040808892274026,
+            -0.0011958908208715585,
+            0.00018772904241675314
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            2.2769741473828718e-05,
+            -1.3911509596869175e-06,
+            4.6930633907344354e-05
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            0.0786665552394912,
+            0.06876189167708292,
+            0.08857121880189948
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.07917063612871861,
+            0.06897427202458543,
+            0.08936700023285178
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.07917063612871861,
+            0.06409063273154753,
+            0.09425063952588969
+          ],
+          "brier_gain_mean_ci95": [
+            0.00037035251741432694,
+            1.2470983877245403e-05,
+            0.0007282340509514085
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            0.07633540833918034,
+            0.06647091734532606,
+            0.08619989933303462
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.07683948922840773,
+            0.0666751147910224,
+            0.08700386366579307
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.07683948922840773,
+            0.06180679723344875,
+            0.09187218122336673
+          ],
+          "brier_gain_mean_ci95": [
+            0.00038401902359355304,
+            0.00010088959612812733,
+            0.0006671484510589788
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 10,
+          "during_active": 10,
+          "median_first_crossing_detected_only": 533.0
+        },
+        "static": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 98.5
+        },
+        "block": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 98.5
+        },
+        "ensemble": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 98.5
+        }
+      },
+      "active": {
+        "triple_gate": [
+          -0.0005040808892274026,
+          -0.0011958908208715585,
+          0.00018772904241675314
+        ],
+        "multi_static_gate": [
+          0.0793004651068181,
+          0.06937952602759351,
+          0.08922140418604269
+        ],
+        "multi_block_gate": [
+          0.05521201442272707,
+          0.046014106253676364,
+          0.06440992259177777
+        ],
+        "multi_ensemble_gate": [
+          0.0786665552394912,
+          0.06876189167708292,
+          0.08857121880189948
+        ],
+        "multi_ensemble_state": [
+          0.07633540833918034,
+          0.06647091734532606,
+          0.08619989933303462
+        ]
+      }
+    },
+    "pair_5pct": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            6.074161799892588e-05,
+            -0.000479678459055314,
+            0.0006011616950531658
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            2.6949060139188837e-06,
+            -3.590965217650971e-06,
+            8.980777245488738e-06
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            0.027925055040007186,
+            0.023393580701854648,
+            0.032456529378159724
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.02786431342200826,
+            0.023417744195287728,
+            0.03231088264872879
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.02786431342200826,
+            0.02128802030812062,
+            0.034440606535895896
+          ],
+          "brier_gain_mean_ci95": [
+            0.00010948854092852755,
+            3.468832705708675e-05,
+            0.00018428875479996836
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            0.026196863512156332,
+            0.02190547266081163,
+            0.030488254363501034
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.026136121894157403,
+            0.02193277255555518,
+            0.030339471232759624
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.026136121894157403,
+            0.019919540997450885,
+            0.03235270279086392
+          ],
+          "brier_gain_mean_ci95": [
+            9.335055216971458e-05,
+            2.9510215371654207e-05,
+            0.00015719088896777497
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 13,
+          "during_active": 13,
+          "median_first_crossing_detected_only": 683.0
+        },
+        "static": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 320.5
+        },
+        "block": {
+          "ever": 19,
+          "during_active": 19,
+          "median_first_crossing_detected_only": 395.0
+        },
+        "ensemble": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 339.5
+        }
+      },
+      "active": {
+        "triple_gate": [
+          6.074161799892588e-05,
+          -0.000479678459055314,
+          0.0006011616950531658
+        ],
+        "multi_static_gate": [
+          0.02862471481969381,
+          0.02427920017098843,
+          0.032970229468399184
+        ],
+        "multi_block_gate": [
+          0.0024670234673817015,
+          0.00011016550974692627,
+          0.004823881425016477
+        ],
+        "multi_ensemble_gate": [
+          0.027925055040007186,
+          0.023393580701854648,
+          0.032456529378159724
+        ],
+        "multi_ensemble_state": [
+          0.026196863512156332,
+          0.02190547266081163,
+          0.030488254363501034
+        ]
+      }
+    },
+    "triple_2pct": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            0.01890398556226969,
+            0.012547283482220152,
+            0.02526068764231923
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            1.4362158084209898e-05,
+            -2.0712317453660345e-05,
+            4.9436633622080137e-05
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            0.017083325565003537,
+            0.01073996337679493,
+            0.023426687753212144
+          ],
+          "paired_vs_triple_mean_ci95": [
+            -0.0018206599972661523,
+            -0.0022548203933433542,
+            -0.0013864996011889504
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            -0.0018206599972661523,
+            -0.0024627653772718956,
+            -0.0011785546172604089
+          ],
+          "brier_gain_mean_ci95": [
+            1.3303226972034439e-05,
+            -2.293901782009069e-05,
+            4.954547176415957e-05
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            0.01616568583051078,
+            0.010054855983038048,
+            0.022276515677983513
+          ],
+          "paired_vs_triple_mean_ci95": [
+            -0.0027382997317589083,
+            -0.0032066675358196173,
+            -0.0022699319276981993
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            -0.0027382997317589083,
+            -0.0034309964621059563,
+            -0.00204560300141186
+          ],
+          "brier_gain_mean_ci95": [
+            1.3661746666896713e-05,
+            -1.0436217980666511e-05,
+            3.775971131445994e-05
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 462.5
+        },
+        "static": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 473.5
+        },
+        "block": {
+          "ever": 8,
+          "during_active": 8,
+          "median_first_crossing_detected_only": 340.5
+        },
+        "ensemble": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 484.0
+        }
+      },
+      "active": {
+        "triple_gate": [
+          0.01890398556226969,
+          0.012547283482220152,
+          0.02526068764231923
+        ],
+        "multi_static_gate": [
+          0.017831714939668057,
+          0.01150138214131671,
+          0.024162047738019405
+        ],
+        "multi_block_gate": [
+          0.0010830187938150031,
+          -0.0007295685559060435,
+          0.0028956061435360496
+        ],
+        "multi_ensemble_gate": [
+          0.017083325565003537,
+          0.01073996337679493,
+          0.023426687753212144
+        ],
+        "multi_ensemble_state": [
+          0.01616568583051078,
+          0.010054855983038048,
+          0.022276515677983513
+        ]
+      }
+    },
+    "quad_2pct": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            0.02526060120029457,
+            0.020025177325442525,
+            0.030496025075146614
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            3.207943066992852e-05,
+            -2.5631545229149487e-05,
+            8.979040656900654e-05
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            0.06476172371553003,
+            0.05479834222380951,
+            0.07472510520725055
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.03950112251523546,
+            0.034515746816708145,
+            0.04448649821376277
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.03950112251523546,
+            0.03212795677672564,
+            0.046874288253745275
+          ],
+          "brier_gain_mean_ci95": [
+            3.863187564035374e-05,
+            -2.515981457378396e-05,
+            0.00010242356585449144
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            0.06277663566432001,
+            0.053131047136422346,
+            0.07242222419221768
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.03751603446402544,
+            0.03283444467613188,
+            0.042197624251919
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.03751603446402544,
+            0.03059215560048242,
+            0.04443991332756846
+          ],
+          "brier_gain_mean_ci95": [
+            3.8842651707735126e-05,
+            -9.765887891421077e-06,
+            8.745119130689134e-05
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 217.5
+        },
+        "static": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 171.0
+        },
+        "block": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 171.0
+        },
+        "ensemble": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 171.0
+        }
+      },
+      "active": {
+        "triple_gate": [
+          0.02526060120029457,
+          0.020025177325442525,
+          0.030496025075146614
+        ],
+        "multi_static_gate": [
+          0.06513670316838285,
+          0.05513565803114648,
+          0.07513774830561923
+        ],
+        "multi_block_gate": [
+          0.02021416992859816,
+          0.01368535994497074,
+          0.02674297991222558
+        ],
+        "multi_ensemble_gate": [
+          0.06476172371553003,
+          0.05479834222380951,
+          0.07472510520725055
+        ],
+        "multi_ensemble_state": [
+          0.06277663566432001,
+          0.053131047136422346,
+          0.07242222419221768
+        ]
+      }
+    },
+    "late_pair_10pct": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            0.0014820423696779864,
+            0.0003452249441972578,
+            0.002618859795158715
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            8.409518874000036e-06,
+            1.0461074289162282e-06,
+            1.5772930319083845e-05
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            0.032095490682246895,
+            0.026083130148874516,
+            0.03810785121561927
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.030613448312568913,
+            0.025161659977642418,
+            0.036065236647495405
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.030613448312568913,
+            0.022550477456317945,
+            0.03867641916881988
+          ],
+          "brier_gain_mean_ci95": [
+            2.484856206123711e-05,
+            -9.399507846664861e-05,
+            0.00014369220258912284
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            0.03090457294744539,
+            0.025014442184776522,
+            0.03679470371011426
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.029422530577767406,
+            0.024085438626011462,
+            0.034759622529523346
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.029422530577767406,
+            0.021529190957728768,
+            0.03731587019780604
+          ],
+          "brier_gain_mean_ci95": [
+            2.0537184872759503e-05,
+            -7.638154876975955e-05,
+            0.00011745591851527855
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 14,
+          "during_active": 14,
+          "median_first_crossing_detected_only": 858.0
+        },
+        "static": {
+          "ever": 24,
+          "during_active": 23,
+          "median_first_crossing_detected_only": 712.0
+        },
+        "block": {
+          "ever": 24,
+          "during_active": 23,
+          "median_first_crossing_detected_only": 687.5
+        },
+        "ensemble": {
+          "ever": 24,
+          "during_active": 23,
+          "median_first_crossing_detected_only": 688.5
+        }
+      },
+      "active": {
+        "triple_gate": [
+          0.002964084739355973,
+          0.0006904498883945156,
+          0.00523771959031743
+        ],
+        "multi_static_gate": [
+          0.06338955807851204,
+          0.05204632275645193,
+          0.07473279340057215
+        ],
+        "multi_block_gate": [
+          0.060813896304713344,
+          0.04790528327665244,
+          0.07372250933277426
+        ],
+        "multi_ensemble_gate": [
+          0.06427635549185833,
+          0.05221174411910311,
+          0.07634096686461354
+        ],
+        "multi_ensemble_state": [
+          0.06188866002152459,
+          0.050070223481706984,
+          0.0737070965613422
+        ]
+      },
+      "inactive": {
+        "triple_gate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "multi_static_gate": [
+          -8.537412736452646e-05,
+          -0.0002619839656700393,
+          9.123571094098637e-05
+        ],
+        "multi_block_gate": [
+          -8.537412736452646e-05,
+          -0.0002619839656700393,
+          9.123571094098637e-05
+        ],
+        "multi_ensemble_gate": [
+          -8.537412736452642e-05,
+          -0.0002619839656700392,
+          9.123571094098633e-05
+        ],
+        "multi_ensemble_state": [
+          -7.951412663380473e-05,
+          -0.00024400162983064888,
+          8.49733765630394e-05
+        ]
+      }
+    },
+    "transient_quad_5pct": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            -0.0002535123932802705,
+            -0.0004843047996503096,
+            -2.2719986910231445e-05
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            8.730332229795081e-07,
+            -1.1149524451183237e-05,
+            1.2895590897142253e-05
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            0.00412517759578641,
+            0.0010546322739769976,
+            0.007195722917595822
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.00437868998906668,
+            0.0011238494738259283,
+            0.007633530504307432
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.00437868998906668,
+            -0.00043508534553366937,
+            0.00919246532366703
+          ],
+          "brier_gain_mean_ci95": [
+            3.8463436523783044e-05,
+            -3.758539373068309e-05,
+            0.00011451226677824917
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            0.005956904892818177,
+            0.0023070720893412495,
+            0.009606737696295104
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.006210417286098446,
+            0.0023800772085887335,
+            0.010040757363608158
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.006210417286098446,
+            0.0005455017543205074,
+            0.011875332817876385
+          ],
+          "brier_gain_mean_ci95": [
+            3.49423243069006e-05,
+            -2.8133848427784235e-05,
+            9.801849704158544e-05
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 6,
+          "during_active": 6,
+          "median_first_crossing_detected_only": 482.5
+        },
+        "static": {
+          "ever": 15,
+          "during_active": 15,
+          "median_first_crossing_detected_only": 484.0
+        },
+        "block": {
+          "ever": 18,
+          "during_active": 17,
+          "median_first_crossing_detected_only": 460.0
+        },
+        "ensemble": {
+          "ever": 18,
+          "during_active": 18,
+          "median_first_crossing_detected_only": 462.0
+        }
+      },
+      "active": {
+        "triple_gate": [
+          0.004610472819428207,
+          -0.0004254026345874261,
+          0.00964634827344384
+        ],
+        "multi_static_gate": [
+          0.03648062371433335,
+          0.010350024127699909,
+          0.0626112233009668
+        ],
+        "multi_block_gate": [
+          0.07709556388254402,
+          0.035071177100115196,
+          0.11911995066497283
+        ],
+        "multi_ensemble_gate": [
+          0.0750223307047277,
+          0.034952921067102814,
+          0.11509174034235259
+        ],
+        "multi_ensemble_state": [
+          0.07466135113742269,
+          0.03483946550033531,
+          0.11448323677451006
+        ]
+      },
+      "inactive": {
+        "triple_gate": [
+          -0.0007939551946923237,
+          -0.0015309680375411466,
+          -5.694235184350088e-05
+        ],
+        "multi_static_gate": [
+          -0.0017412321532376672,
+          -0.0028351710435035463,
+          -0.0006472932629717884
+        ],
+        "multi_block_gate": [
+          -0.0038614215127168137,
+          -0.005101736379262544,
+          -0.002621106646171084
+        ],
+        "multi_ensemble_gate": [
+          -0.0037522838607626243,
+          -0.005029174409630366,
+          -0.0024753933118948825
+        ],
+        "multi_ensemble_state": [
+          -0.0016769224676934369,
+          -0.0022256801211688443,
+          -0.0011281648142180294
+        ]
+      }
+    },
+    "family_switch": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            0.003237669325048752,
+            0.0014543742712132752,
+            0.005020964378884229
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            9.246832106776011e-06,
+            -5.509146012063843e-06,
+            2.4002810225615866e-05
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            0.028615748593846992,
+            0.021836897218274247,
+            0.03539459996941974
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.025378079268798242,
+            0.0198487366169265,
+            0.030907421920669982
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.025378079268798242,
+            0.017200408765589245,
+            0.03355574977200724
+          ],
+          "brier_gain_mean_ci95": [
+            8.794585932082751e-05,
+            -8.274208431794686e-05,
+            0.0002586338029596019
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            0.028956494962240276,
+            0.02205993913477657,
+            0.03585305078970398
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.025718825637191533,
+            0.02015884686160151,
+            0.03127880441278155
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.025718825637191533,
+            0.01749584556627491,
+            0.03394180570810816
+          ],
+          "brier_gain_mean_ci95": [
+            8.161797375978079e-05,
+            -7.178170412034692e-05,
+            0.0002350176516399085
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 17,
+          "during_active": 15,
+          "median_first_crossing_detected_only": 796.0
+        },
+        "static": {
+          "ever": 24,
+          "during_active": 22,
+          "median_first_crossing_detected_only": 383.0
+        },
+        "block": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 302.5
+        },
+        "ensemble": {
+          "ever": 24,
+          "during_active": 24,
+          "median_first_crossing_detected_only": 308.0
+        }
+      },
+      "active": {
+        "triple_gate": [
+          0.010711323914148835,
+          0.005396617552014119,
+          0.01602603027628355
+        ],
+        "multi_static_gate": [
+          0.05061408401462566,
+          0.03656501079144378,
+          0.06466315723780754
+        ],
+        "multi_block_gate": [
+          0.08102589101372805,
+          0.06338423439573908,
+          0.09866754763171702
+        ],
+        "multi_ensemble_gate": [
+          0.07870537520783569,
+          0.06080065655743541,
+          0.09661009385823596
+        ],
+        "multi_ensemble_state": [
+          0.07583361427091219,
+          0.058254350581505965,
+          0.09341287796031841
+        ]
+      },
+      "inactive": {
+        "triple_gate": [
+          -0.0017447670676846358,
+          -0.0025549554326055376,
+          -0.0009345787027637342
+        ],
+        "multi_static_gate": [
+          -0.0065630004301062,
+          -0.008366661689970798,
+          -0.004759339170241602
+        ],
+        "multi_block_gate": [
+          -0.004862317104851858,
+          -0.00686332462541373,
+          -0.002861309584289986
+        ],
+        "multi_ensemble_gate": [
+          -0.00477733581547881,
+          -0.0067222841962324325,
+          -0.0028323874347251877
+        ],
+        "multi_ensemble_state": [
+          -0.0022949179102076576,
+          -0.0030349665884683366,
+          -0.0015548692319469783
+        ]
+      }
+    },
+    "unsupported_five_1pct": {
+      "all": {
+        "triple_gate": {
+          "log_gain_mean_ci95": [
+            0.0035487865646923714,
+            0.0012468055424889554,
+            0.005850767586895787
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "brier_gain_mean_ci95": [
+            -3.2463209024029217e-06,
+            -1.5694793510203176e-05,
+            9.202151705397332e-06
+          ]
+        },
+        "multi_ensemble_gate": {
+          "log_gain_mean_ci95": [
+            0.014800136028229398,
+            0.008559058299385847,
+            0.02104121375707295
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.011251349463537027,
+            0.006971823640574323,
+            0.015530875286499731
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.011251349463537027,
+            0.004922106677630711,
+            0.017580592249443344
+          ],
+          "brier_gain_mean_ci95": [
+            -8.629407131652539e-06,
+            -2.3984028170540004e-05,
+            6.725213907234925e-06
+          ]
+        },
+        "multi_ensemble_state": {
+          "log_gain_mean_ci95": [
+            0.014596744294072123,
+            0.008539740983790064,
+            0.02065374760435418
+          ],
+          "paired_vs_triple_mean_ci95": [
+            0.01104795772937975,
+            0.006986597860807258,
+            0.015109317597952242
+          ],
+          "paired_vs_triple_Bonferroni_9_scenarios": [
+            0.01104795772937975,
+            0.005041373422491251,
+            0.017054542036268248
+          ],
+          "brier_gain_mean_ci95": [
+            -6.996624180364163e-06,
+            -1.819242092208752e-05,
+            4.199172561359195e-06
+          ]
+        }
+      },
+      "detections": {
+        "triple": {
+          "ever": 16,
+          "during_active": 16,
+          "median_first_crossing_detected_only": 541.0
+        },
+        "static": {
+          "ever": 20,
+          "during_active": 20,
+          "median_first_crossing_detected_only": 386.0
+        },
+        "block": {
+          "ever": 14,
+          "during_active": 14,
+          "median_first_crossing_detected_only": 377.0
+        },
+        "ensemble": {
+          "ever": 20,
+          "during_active": 20,
+          "median_first_crossing_detected_only": 392.5
+        }
+      },
+      "active": {
+        "triple_gate": [
+          0.0035487865646923714,
+          0.0012468055424889554,
+          0.005850767586895787
+        ],
+        "multi_static_gate": [
+          0.014813663695877033,
+          0.008692428628610758,
+          0.020934898763143306
+        ],
+        "multi_block_gate": [
+          0.0014671781845308391,
+          -0.0008228022512733882,
+          0.0037571586203350663
+        ],
+        "multi_ensemble_gate": [
+          0.014800136028229398,
+          0.008559058299385847,
+          0.02104121375707295
+        ],
+        "multi_ensemble_state": [
+          0.014596744294072123,
+          0.008539740983790064,
+          0.02065374760435418
+        ]
+      }
+    }
+  },
+  "checks": [
+    "small-universe exact normalization all motifs k1-4",
+    "first-step uniform exchangeability",
+    "full posterior marginal/likelihood agreement at four historical times",
+    "3 future mutations",
+    "each marginal sums to six",
+    "source history contiguous and rows valid",
+    "16 independent full-array posterior vs sparse marginals",
+    "9 condition lines reproduced after JSON int64 fix"
+  ],
+  "limitations": "New synthetic paths only; static and 200-draw reset banks differ from V5.40, not a direct reproduction; single predefined reference triple family; 24 histories per artificial condition, paired t intervals across histories, 9-scenario correction applies only to primary ensemble-vs-triple all-period comparisons. No global historical multiplicity claim. The four-family anchor model excludes 625 paths and bonus prediction in this run; synthetic biases are deliberately artificial. No demonstrated future predictive edge. Historical virtual draws are uniform in both arms if ensemble gate does not activate. The historical research seed range overlaps the unsupported synthetic scenario seed range; within each experiment arms/replicates are distinct, and historical scores are not pooled with synthetic results.",
+  "full_file_sha256": {
+    "summary_V5_41.json": "654f357293aa1b510dadfae2d4a70f191355dfd9a39cad2b7129c0863c542bfa",
+    "historical_round_scores_V5_41.json": "50464af4be051a1e177637c0e3d621878e8f7dd8d86b4fa7473f876a08b6131f",
+    "paths_V5_41.npz": "6a22e47f0e6936da73fa33c42740f6789e2706bc4c9bab66fc75ef0a3ef38aa2",
+    "test_family_mixture_V5_41.py": "0acb2659011939674838fe407f8e099d6c828ded8ff5d9005c3ddb2b5597c7d6",
+    "full_array_test_V5_41.json": "82a3f29eb0862b1f1b791d118c23cb9d7719bbadbc16abc33e3003a6ed3d78a8",
+    "execution.log": "2d23def65f9484b0e92b27a339550bd6472d8f0eac7e0686b5f0478d6abee2ca",
+    "first_attempt.log": "a9be2d6c66730e48475063f2ae2aae873e38cfd81534ab4ff97c4d81f502705c"
+  },
+  "source_checkpoint": {
+    "V10023438": "7933f18a6c5757cd2f4b6c53457e0a7abe3744f9e2fed425b2cf361789d58dd7",
+    "V5.40": "f980e6c66afb02db78c53cee328e2ba658093f5217aed8e1119b5c39de199bea",
+    "database_integrity": "ok; 3438 contiguous versions 10020001-10023438",
+    "V10023443": "not acquired; no legacy version increment"
+  }
+}
