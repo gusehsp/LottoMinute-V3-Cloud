@@ -1,0 +1,34 @@
+{
+  "scope": "Conditional on observed draws, 5 independent tickets as sampled before any duplicate check; zero duplicates observed in sampled bundles. Not a forecast.",
+  "model": [
+    0.01031310021319047,
+    0.3711590521110059,
+    0.5049050425551955,
+    0.10667483201596532,
+    0.00680372350775741,
+    0.00014363573484621513,
+    6.13862039073988e-07
+  ],
+  "uniform": [
+    0.01031247783033784,
+    0.3711559880400105,
+    0.5049079874258487,
+    0.10667552422681137,
+    0.0068037715813416,
+    0.00014363702678066304,
+    6.138688692924887e-07
+  ],
+  "model_mean": 1.7289303891467886,
+  "uniform_mean": 1.7289354902446274,
+  "difference": -5.101097839050174e-06,
+  "block20_95": [
+    -0.00018645108485945675,
+    0.00016817401981233232
+  ],
+  "halves": [
+    -9.237283447240093e-06,
+    -9.649122308602538e-07
+  ],
+  "tests": "6 outcomes x 7776 ordered bundles and uniform hypergeometric law",
+  "sha256": "bd4bf5fb6118f9c72e33618c50b63f1e74156d0d2026214388ef45e9e87fb91d"
+}
