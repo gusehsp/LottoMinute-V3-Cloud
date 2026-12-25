@@ -1,0 +1,89 @@
+{
+  "version": "V5.53",
+  "scope": "701-1254 reused. 90% uniform plus 10% historical quadruples. Five independent tickets, conditional expectations only.",
+  "coverage": {
+    "possible": 148995,
+    "known_first": 10177,
+    "known_last": 17717,
+    "known_after": 17732,
+    "total": 8310,
+    "first": 7555,
+    "expected": 7532.86625241039,
+    "null95": [
+      7473.575,
+      7586.7
+    ]
+  },
+  "arms": [
+    "uniform",
+    "triple",
+    "quad"
+  ],
+  "mean_max": [
+    1.728935490244627,
+    1.7288384587831072,
+    1.7288093048201207
+  ],
+  "ge4": [
+    0.0069480224769914445,
+    0.006944852445868949,
+    0.006941057357980287
+  ],
+  "ge5": [
+    0.00014425089564995552,
+    0.00014413040791745295,
+    0.00014393492983288516
+  ],
+  "contrasts": [
+    "quad-uniform",
+    "quad-triple"
+  ],
+  "delta": [
+    -0.00012618542450617618,
+    -2.9153962986411204e-05
+  ],
+  "block20_95": [
+    [
+      -0.00027658163326911957,
+      2.104848453443137e-05
+    ],
+    [
+      -8.130047216098774e-05,
+      2.1066984350445618e-05
+    ]
+  ],
+  "halves": [
+    [
+      -0.0003101099847439369,
+      -0.00010031458164607733
+    ],
+    [
+      5.773913573158451e-05,
+      4.2006655673254925e-05
+    ]
+  ],
+  "upper_p": [
+    0.8751219512195122,
+    0.791219512195122
+  ],
+  "two_sided": [
+    0.25170731707317073,
+    0.4195121951219512
+  ],
+  "bonferroni2": [
+    1.0,
+    1.0
+  ],
+  "provisional4277plus2": [
+    1.0,
+    1.0
+  ],
+  "checks": "554 chronological full enumerations of 148995 quadruples; four suffix tests; 1024 matched simulations with 16 baseline spot checks",
+  "sha256": {
+    "quad53.py": "62820753c656c90ac06f25b6bdd58c421fa6eba09d6663587b227c6206dadfbf",
+    "manifest52.json": "753e40f2972cbc07097919b517cc510a21d4f1266d690b7d079328807233c99c",
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "rounds53.csv": "b18a425bb97230603df62a191074142f0bdad86db69dbfc0b4c47daf297298a7",
+    "null53.csv": "c86ce2f2da896e57a4531003ec2914496b11de6189833d4ac7faf12e284378ac"
+  }
+}
