@@ -1,0 +1,13 @@
+{
+  "scope": "Post-hoc descriptive comparison. Number of first occurrences in rounds 701-1254. Within-draw dependencies retained.",
+  "observed": 2897,
+  "expected": 2866.698859837995,
+  "observed_pct": 26.146209386281587,
+  "expected_pct": 25.872733392039663,
+  "sim_mean": 2863.4697265625,
+  "sim95": [
+    2781.0,
+    2951.0
+  ],
+  "script": "f2d0203dc2b420c64f77ed65470530726ab5701991432e6de5296bea77ede799"
+}
