@@ -1,0 +1,72 @@
+{
+  "version": "V5.43",
+  "scope": "701-1254 reused exploratory only. Previous draw only. No tickets or prospective scores.",
+  "files": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "joint_V5_42.py": "f6a4c54eaedbc20e4f96366bcab9a0919775024ab22135d956953647415e5f13",
+    "predict43.py": "11a6cc57c0d0ddfba0014d5829192edf3491ef9dd17728b3ea3bb832d43293a8",
+    "marginal43.cpp": "e4543578b205c1af501f058276d506a32e98cbbdfe8cd3ba2d6432191f30afe4",
+    "evaluate43.py": "223fed62e78e38189be11785c2345efac6d82552b22a5b1d8ce1fb6b9799453a",
+    "bonus43.csv": "0b94a3f8681c0ec7efcbe48366be6ea74bd7b58337717b55a597495eef13b0d1"
+  },
+  "n": 554,
+  "subsets": 4512363240,
+  "max_norm_error": 3.164135620181696e-14,
+  "columns": [
+    "bonus log gain vs uniform 45",
+    "Brier sum gain"
+  ],
+  "mean": [
+    0.0006275516295645089,
+    2.7956608171181904e-05
+  ],
+  "block20_95": [
+    [
+      -0.0020897714805972866,
+      0.0033059277992495383
+    ],
+    [
+      -9.476962578570395e-05,
+      0.00014837763961681643
+    ]
+  ],
+  "conditional42": 0.0006080037085385181,
+  "parity": [
+    {
+      "first": 701,
+      "n": 277,
+      "mean": -0.00022002415649120856,
+      "upper_p": 0.41063199975586684,
+      "hits": [
+        1736,
+        1669,
+        1722,
+        1645,
+        1733,
+        1634,
+        1630,
+        1686
+      ]
+    },
+    {
+      "first": 702,
+      "n": 277,
+      "mean": 0.0014751274156202267,
+      "upper_p": 0.16692605816472886,
+      "hits": [
+        677,
+        674,
+        711,
+        707,
+        670,
+        674,
+        690,
+        666
+      ]
+    }
+  ],
+  "bonferroni2": 0.3338521163294577,
+  "provisional4264plus2": 1.0,
+  "checks": "32 direct small cases, uniform 45, 4 future mutations; 8 seeds x 4096 null paths per parity",
+  "decision": "Keep uniform baseline. No new future data."
+}
