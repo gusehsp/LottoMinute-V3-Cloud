@@ -1,0 +1,71 @@
+{
+  "version": "V5.49",
+  "scope": "701-1254 reused historical outcomes. Conditional expectation for five independently generated tickets. No prospective tickets or scores.",
+  "arms": [
+    "uniform",
+    "single",
+    "pair"
+  ],
+  "mean_max": [
+    1.7289354902446503,
+    1.7289303891467915,
+    1.728928804726199
+  ],
+  "ge4": [
+    0.006948022476991449,
+    0.006947973104642974,
+    0.006947832230621785
+  ],
+  "ge5": [
+    0.00014425089564995552,
+    0.00014424959688557468,
+    0.00014424418596359145
+  ],
+  "contrasts": [
+    "pair-single",
+    "pair-uniform"
+  ],
+  "mean_delta": [
+    -1.584420591718214e-06,
+    -6.685518429308564e-06
+  ],
+  "block20_95": [
+    [
+      -5.9445137953451335e-06,
+      3.306092450446747e-06
+    ],
+    [
+      -0.00018609412619817925,
+      0.00016576589030061034
+    ]
+  ],
+  "halves": [
+    [
+      -3.269320981501194e-06,
+      -1.250660442723908e-05
+    ],
+    [
+      1.0047979806476618e-07,
+      -8.644324313780494e-07
+    ]
+  ],
+  "fair1024_p": [
+    0.7931707317073171,
+    0.4995121951219512
+  ],
+  "bonferroni2": [
+    1.0,
+    0.9990243902439024
+  ],
+  "provisional4269plus2": [
+    1.0,
+    1.0
+  ],
+  "checks": "210 x 210 small outcomes/tickets, all 990 pair weights each round, zero marginal change, 4 suffix tests, V5.48 reproduced",
+  "sha256": {
+    "pair49.py": "b2e12f7143ebc4bf742b3d500f8f981b42cf42afd4470300aea6329d0005875a",
+    "manifest48.json": "7c8d342dca7654be407393606cc6759f6a1ae69a9f9830d05fc43271499b01f9",
+    "rounds49.csv": "55b8d5a3479e8128dc94ac17ff6e35f8299af6bbb868e25c94709eda6ad5f06a",
+    "null49.csv": "a99f618041acfe2adb87e284468dff5f2d3214aeb63b7525f0de59399b270b30"
+  }
+}
