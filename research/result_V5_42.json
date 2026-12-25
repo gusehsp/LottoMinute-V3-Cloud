@@ -1,0 +1,115 @@
+{
+  "version": "V5.42",
+  "input_sha256": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+  "code_sha256": "f6a4c54eaedbc20e4f96366bcab9a0919775024ab22135d956953647415e5f13",
+  "scope": "701-1254 reused historical only; previous main .85, previous bonus .15. Equal 625 paths, invalid uniform. Main anchor and conditional bonus each 10%. No tuning. Bonus conditional on current main, not a pre-draw number pick.",
+  "columns": [
+    "main log gain",
+    "bonus conditional log gain",
+    "joint log gain",
+    "conditional bonus Brier sum gain",
+    "ticket mean difference"
+  ],
+  "mean": [
+    -0.0001205090389724208,
+    0.0006080037085385182,
+    0.0004874946695660909,
+    3.129075947897751e-05,
+    0.018321299638989194
+  ],
+  "block20_95_descriptive": [
+    [
+      -0.0012232003416711638,
+      0.0009318804830502478
+    ],
+    [
+      -0.0022110298995032013,
+      0.0033541160270423903
+    ],
+    [
+      -0.002478198111062723,
+      0.003302797482178408
+    ],
+    [
+      -0.00011489546603853363,
+      0.000173592645160966
+    ],
+    [
+      -0.0023488267148014334,
+      0.03998420577617323
+    ]
+  ],
+  "fair512_avg": [
+    -0.00011228869748790614,
+    -0.000843519141111851,
+    -0.0009558078385997565,
+    -4.37920153983462e-05
+  ],
+  "upper_p_plus_one": [
+    0.4951267056530214,
+    0.18323586744639375,
+    0.1871345029239766
+  ],
+  "bonferroni3": [
+    1.0,
+    0.5497076023391813,
+    0.5614035087719298
+  ],
+  "provisional4261plus3": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "positive32_avg": [
+    -0.00012562304497461385,
+    0.014732064373294685,
+    0.014606441328320072,
+    0.0007619628261758473
+  ],
+  "tickets": {
+    "model": {
+      "n": 11080,
+      "mean": 0.8037906137184114,
+      "counts_sum_ge4_ge5_fourbonus_second_first": [
+        8906,
+        21,
+        1,
+        1,
+        0,
+        0
+      ],
+      "unique5plus": [
+        [
+          1252,
+          [
+            10,
+            19,
+            23,
+            28,
+            33,
+            44
+          ],
+          5,
+          false
+        ]
+      ],
+      "unique_top2": 0
+    },
+    "uniform": {
+      "n": 11080,
+      "mean": 0.7854693140794223,
+      "counts_sum_ge4_ge5_fourbonus_second_first": [
+        8703,
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique5plus": [],
+      "unique_top2": 0
+    }
+  },
+  "checks": "18305 valid paths, 9 choose 6 joint normalization, four future mutations, five distinct tickets per seed-round",
+  "limitations": "Prior multiplicity unknown. 4261 provisional baseline only. Artificial positive controls, no prospective scoring. Four seeds per arm averaged within round. No favorable evidence assumed."
+}
