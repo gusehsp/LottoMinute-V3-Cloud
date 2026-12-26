@@ -1,0 +1,287 @@
+{
+  "version": "V5.68",
+  "scope": "Retrospective time split; previously examined history. This is not independent prospective validation.",
+  "train": [
+    701,
+    976
+  ],
+  "holdout": [
+    977,
+    1252
+  ],
+  "N_null": 16384,
+  "seed_range": [
+    670000,
+    686383
+  ],
+  "reused_null_histories": "V5.67",
+  "strategy_order": [
+    "uniform",
+    "pair",
+    "triple",
+    "quad",
+    "mix",
+    "fixed",
+    "rolling"
+  ],
+  "selection": "Primary: lowest sum of first-half descending average ranks, then second-prize rank, then fixed strategy order. Freeze strategy for second half; rolling policy may update only from earlier draws. Secondary: single metric rank.",
+  "units": [
+    "relative second-prize probability mass change vs uniform, percent",
+    "expected maximum main-number matches over five independent tickets, difference vs uniform"
+  ],
+  "scores_by_strategy": [
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -0.07981849257874153,
+        -0.0001208130829872466
+      ],
+      [
+        -0.0855133383791463,
+        -0.0002017081016887795
+      ],
+      [
+        -0.1189648305930728,
+        -0.0002984961270679767
+      ],
+      [
+        -0.09476555385032019,
+        -0.0002068365029444397
+      ],
+      [
+        -0.104351212241916,
+        -3.5077131547908644e-05
+      ],
+      [
+        -0.1073488028218694,
+        -5.761794934430185e-05
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.01975349811715905,
+        -9.41874613046958e-06
+      ],
+      [
+        0.1440749770195168,
+        1.014631373701516e-05
+      ],
+      [
+        0.6200518979553045,
+        4.953789707859897e-05
+      ],
+      [
+        0.2612934576973268,
+        1.688320395600228e-05
+      ],
+      [
+        0.7589598489018194,
+        4.762377122033594e-05
+      ],
+      [
+        0.6472449403908414,
+        -1.664164604624987e-05
+      ]
+    ]
+  ],
+  "ranks_by_strategy": [
+    [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        4.0
+      ],
+      [
+        3.0,
+        5.0
+      ],
+      [
+        7.0,
+        7.0
+      ],
+      [
+        4.0,
+        6.0
+      ],
+      [
+        5.0,
+        2.0
+      ],
+      [
+        6.0,
+        3.0
+      ]
+    ],
+    [
+      [
+        7.0,
+        5.0
+      ],
+      [
+        6.0,
+        6.0
+      ],
+      [
+        5.0,
+        4.0
+      ],
+      [
+        3.0,
+        1.0
+      ],
+      [
+        4.0,
+        3.0
+      ],
+      [
+        1.0,
+        2.0
+      ],
+      [
+        2.0,
+        7.0
+      ]
+    ]
+  ],
+  "primary": {
+    "selected": "uniform",
+    "first_half_score": [
+      0.0,
+      0.0
+    ],
+    "second_half_score": [
+      0.0,
+      0.0
+    ],
+    "second_half_ranks": [
+      7.0,
+      5.0
+    ],
+    "observed_both_top": false,
+    "observed_both_sole": false,
+    "observed_both_positive": false,
+    "simulated_selection_counts": [
+      4528,
+      1459,
+      1544,
+      3983,
+      334,
+      3448,
+      1088
+    ],
+    "simulated_both_top_count": 1528,
+    "simulated_both_sole_count": 1382,
+    "simulated_both_positive_count": 3546,
+    "upper_tail_counts": [
+      10793,
+      10485
+    ],
+    "upper_tail_p": [
+      0.6587732682331401,
+      0.6399755874275251
+    ],
+    "intersection_union_p": 0.6587732682331401,
+    "joint_exceedance_count": 8513,
+    "simulated_same_selection_count": 4528
+  },
+  "secondary_second": {
+    "selected": "uniform",
+    "first_half_score": [
+      0.0,
+      0.0
+    ],
+    "second_half_score": [
+      0.0,
+      0.0
+    ],
+    "second_half_ranks": [
+      7.0,
+      5.0
+    ],
+    "observed_both_top": false,
+    "observed_both_sole": false,
+    "observed_both_positive": false,
+    "simulated_selection_counts": [
+      3666,
+      1485,
+      1276,
+      5053,
+      0,
+      3840,
+      1064
+    ],
+    "simulated_both_top_count": 1597,
+    "simulated_both_sole_count": 1421,
+    "simulated_both_positive_count": 3807,
+    "upper_tail_counts": [
+      10359,
+      9973
+    ],
+    "upper_tail_p": [
+      0.6322856270979554,
+      0.6087274946597497
+    ],
+    "intersection_union_p": 0.6322856270979554,
+    "joint_exceedance_count": 7791,
+    "simulated_same_selection_count": 3666
+  },
+  "secondary_max": {
+    "selected": "uniform",
+    "first_half_score": [
+      0.0,
+      0.0
+    ],
+    "second_half_score": [
+      0.0,
+      0.0
+    ],
+    "second_half_ranks": [
+      7.0,
+      5.0
+    ],
+    "observed_both_top": false,
+    "observed_both_sole": false,
+    "observed_both_positive": false,
+    "simulated_selection_counts": [
+      5991,
+      631,
+      323,
+      5240,
+      0,
+      3123,
+      1076
+    ],
+    "simulated_both_top_count": 1817,
+    "simulated_both_sole_count": 1660,
+    "simulated_both_positive_count": 3024,
+    "upper_tail_counts": [
+      11562,
+      11292
+    ],
+    "upper_tail_p": [
+      0.7057064388159903,
+      0.6892279523954836
+    ],
+    "intersection_union_p": 0.7057064388159903,
+    "joint_exceedance_count": 9454,
+    "simulated_same_selection_count": 5991
+  },
+  "checks": "Whole-window means for all seven strategies and literal gate matched V5.67 on real and 16384 fair histories; rank sums 28, ordered rounds. No 1255 or 1256 scoring.",
+  "sha256": {
+    "split68.cpp": "f5582b3e628006aa81827bf061f32ae271c92ae24ca99585de9e9de8a9310b02",
+    "validate68.py": "108ab5bb132f0d7adffe1f3ba12f31372756a57e20a322a06755d9a3bfab460a",
+    "sim68.npz": "c9f354356a8d9da8c8f4dbf9e8b453f9b8ec04c17e7850e8b0a6bd20f6a9c865",
+    "ranks68.csv": "215fb1d2027f9b2c461ceb6797645ac0481d2aaac8c166dc5e03718c2341c468",
+    "manifest67.json": "bd744946a857e538caad28ceb692e687a7441ad756f0e4aa3039c8b936647a11"
+  }
+}
