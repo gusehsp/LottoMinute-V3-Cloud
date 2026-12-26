@@ -1,0 +1,56 @@
+{
+  "version": "V5.61",
+  "scope": "Post hoc quad relative second-prize mass, 138 overlapping starts. No actual hits. Common window 286-1252. Sensitivity: seven full blocks from each start.",
+  "seeds": [
+    630000,
+    646383
+  ],
+  "common": {
+    "positive_tail": 0.13823619163869394,
+    "original": 0.2397758173015902,
+    "mean": 0.1840837942054069,
+    "median": 0.2105634852321131,
+    "low": -0.006085722631311664,
+    "high": 0.3852074377577392,
+    "first_best_start": 265,
+    "positive": 136,
+    "unique": 138,
+    "raw_at_best": 0.017943240768996033,
+    "selection_p": 0.1556301495270064,
+    "median_p": 0.07580103753433018,
+    "null_best95": [
+      -0.19158192456267678,
+      0.5460076407987062
+    ],
+    "null_best_mean": 0.20956710425074065,
+    "null_selection_increment": 0.20746228020064178
+  },
+  "seven": {
+    "positive_tail": 0.1529447665547757,
+    "original": 0.2951413986333823,
+    "mean": 0.19543558177146547,
+    "median": 0.2113636442244632,
+    "low": -0.05559179148024285,
+    "high": 0.4076708335326494,
+    "first_best_start": 245,
+    "positive": 133,
+    "unique": 138,
+    "raw_at_best": 0.01647848642050656,
+    "selection_p": 0.1935306682941715,
+    "median_p": 0.07921879768080561,
+    "null_best95": [
+      -0.17716978086671092,
+      0.6141774502787314
+    ],
+    "null_best_mean": 0.24646349718864177,
+    "null_selection_increment": 0.2441303683050095
+  },
+  "checks": "All starts and V5.60 checked using six target tickets per draw.",
+  "sha256": {
+    "phase61.cpp": "b906ef59dcfcfb0ddcae29ce2244349bcbe6e02a94bf3a564e56fe9562861ec2",
+    "selection61.py": "8c28dd84cb0b0c05f9325a012d5db69223c225ee763f4c4fccd401f93e7c288d",
+    "starts61.csv": "5105444b00d69fac9ec9b5ba85267d2fde0180206b0a9e7dbba1a5f744b76ced",
+    "maxima61.npz": "340c15ec7c1027504fd4a62e5796734d792e1d5aacad1b371f185f1630d4e758",
+    "manifest60.json": "05df4114dcd26f5581084872245db052a42bc68533c23aeccb578c942a839821"
+  }
+}
