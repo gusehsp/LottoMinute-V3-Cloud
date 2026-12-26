@@ -1,0 +1,83 @@
+{
+  "alternating_both_directions": [
+    287,
+    274,
+    305,
+    292
+  ],
+  "any_model": 802,
+  "version": "V5.58",
+  "scope": "Post hoc 701-1254, same 16384 fair histories as V5.57; shifts in rounds. No forecasts.",
+  "names": [
+    "pair",
+    "triple",
+    "quad",
+    "mix"
+  ],
+  "original_quad": [
+    2.948900344038914,
+    0.0024412572474824534,
+    0.042233750381446444,
+    0.05291425083918218
+  ],
+  "best": [
+    "mix",
+    [
+      20,
+      0,
+      -10
+    ],
+    1.3373524897160545,
+    0.001098565761367104,
+    0.022276472383277388,
+    0.028074458346048214
+  ],
+  "quad_diagonal": [
+    [
+      -20,
+      2.10562784194735
+    ],
+    [
+      -10,
+      2.0569067886266907
+    ],
+    [
+      0,
+      2.948900344038914
+    ],
+    [
+      10,
+      2.5361775397260455
+    ],
+    [
+      20,
+      1.7754601249702593
+    ]
+  ],
+  "quad_min_max": [
+    1.4937984095655912,
+    3.062149604898015
+  ],
+  "median_pp": [
+    0.211773224919159,
+    0.6369663240893411,
+    2.357575931690546,
+    1.028649581831779
+  ],
+  "median_p4": [
+    0.16679890143423864,
+    0.07451937747940189,
+    0.04974061641745499,
+    0.039975587427525175
+  ],
+  "quad_pattern": 125,
+  "quad_raw_under_05": 76,
+  "checks": "500 observed contrasts and all 65540 original boundary results reproduced",
+  "sha256": {
+    "sim58.cpp": "7e2fa24919d9ae4d7c1943c3cce42385f86aee432afad2a8bff89c0b63b0b400",
+    "boundaries58.py": "09d38533e95a4fc8ed8ed924339598a0cec14f905e2030840878e1f9a17739f9",
+    "comparisons58.csv": "4b2bf8f6724fef0306249480999dcc2a3c2880c26fedc3f9849156cbf2238529",
+    "prefix58.npz": "4d109a4524f33e39a71b06139b9ca9b74e8098448a63ee2da6820474b58397ee",
+    "manifest57.json": "fff7a629683856d4a17dbc93eec6377f9cb4ceb02f6ba0d9a1c83cf98e1f5eb5"
+  }
+}
