@@ -1,0 +1,101 @@
+{
+  "version": "V5.65",
+  "scope": "Post hoc, 701-1252. Remove scores, not training. 532 overlapping windows. Strict sign reversal either direction; ties excluded from flips, retained in total.",
+  "observed": [
+    -1.0,
+    0.2505435336811158,
+    63.0,
+    -0.05735624954546566,
+    -1.0,
+    17.0,
+    2.0,
+    15.0,
+    0.03077993154923743
+  ],
+  "groups": [
+    {
+      "start": 929,
+      "end": 949,
+      "windows": 1,
+      "common": [
+        929,
+        949
+      ],
+      "drop_common_only": 0.0008437657893751801
+    },
+    {
+      "start": 1202,
+      "end": 1238,
+      "windows": 16,
+      "common": [
+        1218,
+        1222
+      ],
+      "drop_common_only": -0.014480087940347707
+    }
+  ],
+  "best": [
+    1216.0,
+    1236.0,
+    0.030779931549238
+  ],
+  "previous": {
+    "n": 16384,
+    "ties": 4350,
+    "any": 7542,
+    "at_least17": 3520,
+    "rate": 0.21484375,
+    "two_clusters": 2855,
+    "run15": 2820,
+    "fixed_leads": 6219,
+    "conditional17": 1778,
+    "conditional_rate": 0.2858980543495739,
+    "median": 0.0,
+    "central95": [
+      0.0,
+      65.0
+    ]
+  },
+  "fresh": {
+    "n": 16384,
+    "ties": 4483,
+    "any": 7575,
+    "at_least17": 3539,
+    "rate": 0.21600341796875,
+    "two_clusters": 2918,
+    "run15": 2841,
+    "fixed_leads": 6261,
+    "conditional17": 1834,
+    "conditional_rate": 0.2929244529627855,
+    "median": 0.0,
+    "central95": [
+      0.0,
+      62.0
+    ]
+  },
+  "pooled": {
+    "n": 32768,
+    "ties": 8833,
+    "any": 15117,
+    "at_least17": 7059,
+    "rate": 0.215423583984375,
+    "two_clusters": 5773,
+    "run15": 5661,
+    "fixed_leads": 12480,
+    "conditional17": 3612,
+    "conditional_rate": 0.28942307692307695,
+    "median": 0.0,
+    "central95": [
+      0.0,
+      63.0
+    ]
+  },
+  "checks": "532 historical windows and 16385 previous deltas reproduced",
+  "sha256": {
+    "overlap65.py": "0eb17f00e8e6a0e9ae51df7c5ffff0f366b9bd0b9e6d753398cb90ed9baee0de",
+    "window65.cpp": "8b690b18f43efbc9f9d0be75a1820b0a3f55ec5cf0ad9f194b1a764d9712b8f7",
+    "manifest64.json": "08877ef96054f777eab2e72e2f15767340fed61075607915eeed2fdb4adcddba",
+    "flips65.csv": "f2d26a616c956b156a498a5658b548e5328f4ab35ec77496554f43ed4b0732f8",
+    "sim65.npz": "190778a809a9759be2e72f70ac6efb870778304220b7d4e7950cdcc41ad17355"
+  }
+}
