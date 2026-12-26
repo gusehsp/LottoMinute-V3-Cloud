@@ -1,0 +1,210 @@
+{
+  "version": "V5.71",
+  "scope": "Exploratory, reused V5.69 histories, no prospective draws or additional simulations",
+  "evaluation": [
+    839,
+    1252
+  ],
+  "seeds": [
+    670000,
+    702767
+  ],
+  "N": 32768,
+  "rule": "Prior 138 draws only. Best minimizes and worst maximizes sum of ranks then second-prize rank. Final ties use strategy order.",
+  "order": [
+    "uniform",
+    "pair",
+    "triple",
+    "quad",
+    "mix",
+    "fixed",
+    "rolling"
+  ],
+  "choices_best_worst": [
+    [
+      "uniform",
+      "pair"
+    ],
+    [
+      "uniform",
+      "quad"
+    ],
+    [
+      "quad",
+      "uniform"
+    ]
+  ],
+  "metrics": [
+    "second mass relative percent vs uniform",
+    "expected max hits difference per five tickets"
+  ],
+  "blocks_best_worst": [
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -0.1245122080804419,
+        -0.0001288780520986228
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.531089837281829,
+        0.0001203609272348151
+      ]
+    ],
+    [
+      [
+        -0.2909860413712202,
+        -2.128513307761711e-05
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  ],
+  "mean_best_worst": [
+    [
+      -0.09699534712374007,
+      -7.095044359205703e-06
+    ],
+    [
+      0.46885920973379563,
+      -2.839041621269234e-06
+    ]
+  ],
+  "spearman": {
+    "observed": [
+      0.5014858873767987,
+      -0.7857142857142856,
+      -0.5426488617097118
+    ],
+    "mean": -0.27562575334906625,
+    "valid_null": 30809,
+    "undefined_excluded": 1959,
+    "lower_p": 0.2000324569944823
+  },
+  "best": {
+    "N": 32768,
+    "observed": [
+      -0.09699534712374007,
+      -7.095044359205703e-06
+    ],
+    "upper_tail_counts": [
+      24121,
+      16764
+    ],
+    "p": [
+      0.7361225548536727,
+      0.511611584119137
+    ],
+    "intersection_union_p": 0.7361225548536727,
+    "positive_both_count": 7787,
+    "means": [
+      0.001386215087298215,
+      -1.0139437519128984e-06
+    ]
+  },
+  "worst": {
+    "N": 32768,
+    "observed": [
+      0.46885920973379563,
+      -2.839041621269234e-06
+    ],
+    "upper_tail_counts": [
+      422,
+      18515
+    ],
+    "p": [
+      0.012908541609447955,
+      0.5650462327199487
+    ],
+    "intersection_union_p": 0.5650462327199487,
+    "positive_both_count": 10837,
+    "means": [
+      -0.0008897349861143029,
+      -1.2930063082863297e-06
+    ]
+  },
+  "worst_minus_best": {
+    "N": 32768,
+    "observed": [
+      0.5658545568575357,
+      4.256002737936469e-06
+    ],
+    "upper_tail_counts": [
+      570,
+      15655
+    ],
+    "p": [
+      0.017425005340413195,
+      0.4777686227837285
+    ],
+    "intersection_union_p": 0.4777686227837285,
+    "positive_both_count": 9279,
+    "means": [
+      -0.002275950073412525,
+      -2.7906255637343085e-07
+    ]
+  },
+  "post_selection_upper_p_for_worst": [
+    0.0367725594311697,
+    0.7048735084988862
+  ],
+  "two_sided_direction_p": [
+    0.03680307607800055,
+    0.9554456956269645
+  ],
+  "limits": "Correction covers best/worst direction only. No family-wide inference over earlier versions.",
+  "leave_one_out": [
+    [
+      0.7655449186409145,
+      6.018046361740755e-05
+    ],
+    [
+      -0.06225610404022097,
+      -6.44390260493114e-05
+    ],
+    [
+      0.7032888146006935,
+      -4.258562431903851e-06
+    ]
+  ],
+  "worst_leave_one_out_min": {
+    "N": 32768,
+    "observed": [
+      -0.06225610404022097,
+      -6.44390260493114e-05
+    ],
+    "upper_tail_counts": [
+      18115,
+      20826
+    ],
+    "p": [
+      0.5528395739876102,
+      0.6355702035460343
+    ],
+    "intersection_union_p": 0.6355702035460343,
+    "positive_both_count": 1608,
+    "means": [
+      -0.13387349410118357,
+      -5.431279907834317e-05
+    ]
+  },
+  "two_endpoint_bonferroni_after_direction": [
+    0.0735451188623394,
+    1.0
+  ],
+  "sha256": {
+    "reverse71.py": "5eff5279c4365d53781dc4d29336923d666717d41ea31bec5dbfc2e193fe3c7b",
+    "manifest70.json": "aba459e99e3189df943ed6142f7878ae832a197f4a916ceb8376b9d597b374b4",
+    "sim69.npz": "332c868ba049c6d4dcb30ea8f0cddbf1b23c7e23bda9441e9a1801e4aceb6ae1"
+  }
+}
