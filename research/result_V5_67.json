@@ -1,0 +1,86 @@
+{
+  "version": "V5.67",
+  "scope": "Historical 701-1252. Reused V5.66 fair histories, ranks on relative second-prize mass and max-match gain. Counts, not p-values.",
+  "strategies": [
+    "uniform",
+    "pair",
+    "triple",
+    "quad",
+    "mix",
+    "fixed",
+    "rolling"
+  ],
+  "thresholds": [
+    0.3273043183299517,
+    6.273319836213648e-06
+  ],
+  "reselect_train_then_freeze": {
+    "N": 16384,
+    "any_sole": 5371,
+    "any_including_ties": 5899,
+    "sole_by_strategy": [
+      2234,
+      62,
+      17,
+      2142,
+      0,
+      485,
+      431
+    ],
+    "including_ties_by_strategy": [
+      2235,
+      62,
+      17,
+      2142,
+      0,
+      1013,
+      958
+    ],
+    "any_nonuniform_sole": 3137,
+    "any_sole_meeting_observed": 1152,
+    "any_meeting_observed": 1722,
+    "fixed_meeting_observed": 454,
+    "fixed_sole_meeting_observed": 62,
+    "tie_occurs": 2225
+  },
+  "literal265_instead": {
+    "N": 16384,
+    "any_sole": 5713,
+    "any_including_ties": 5713,
+    "sole_by_strategy": [
+      1943,
+      44,
+      11,
+      1821,
+      0,
+      1000,
+      894
+    ],
+    "including_ties_by_strategy": [
+      1943,
+      44,
+      11,
+      1821,
+      0,
+      1000,
+      894
+    ],
+    "any_nonuniform_sole": 3770,
+    "any_sole_meeting_observed": 1218,
+    "any_meeting_observed": 1862,
+    "fixed_meeting_observed": 478,
+    "fixed_sole_meeting_observed": 148,
+    "tie_occurs": 246
+  },
+  "seeds": [
+    670000,
+    686383
+  ],
+  "checks": "7 observed score pairs and 3 strategies in all 16384 simulations matched V5.66",
+  "sha256": {
+    "winner67.cpp": "96d3c809b70bb6cb6afbae5c4d53bb34f6ab402fa9bea6708b17cf0242731a07",
+    "ranks67.py": "31d7656f5af12eaff6cb5800630c91d5381919f7787c7584f75897e039ac1f8b",
+    "sim67.npz": "5325d1fd0a6138e53f23334b014e361c50c9114c1adb199eb9d19d471670318d",
+    "manifest66.json": "0deed92b71ce88ef9ff3ec77dc735d44a59edacffee948a2977380a53323ebdf"
+  }
+}
