@@ -1,0 +1,35 @@
+{
+  "version": "V5.57",
+  "scope": "Post hoc variability of historical second-prize mass, not predictions. 701-1254 reused.",
+  "seeds": [
+    557000,
+    573383
+  ],
+  "target": "quad_4",
+  "range_pp": 2.948900344038913,
+  "ge": 39,
+  "p": 0.0024412572474824534,
+  "minP20": 0.024351541043637473,
+  "bonferroni20": 0.04882514494964907,
+  "batches_raw_adjusted": [
+    [
+      0.0029293299157817643,
+      0.029049188331502503
+    ],
+    [
+      0.0020749420236787497,
+      0.020627364823629927
+    ]
+  ],
+  "smallest": "mix_4",
+  "global_p": 0.02056759231003967,
+  "provisional_4291plus20": 1,
+  "checks": "All 20 observed ranges matched V5.55 within 1e-11 pp.",
+  "sha256": {
+    "ranges57.py": "54db0a88babea85790cf0aa48603ab4d515e4c8e649ecb26870fddd19a1bb718",
+    "sim57.cpp": "99146e56ee890e0985290f0898db41702f9e49dddfd822840b81101b0c52f2de",
+    "comparisons57.csv": "5cf432f473f045f85ecf8f7700c8bc6c57e9167c41d9bd23830fdda7f0f99ae2",
+    "ranges57.npz": "ed40a95651a3bcd934e202d02170ed71fae6f5b2ac9e6b7f41218dac3cd8eb8f",
+    "manifest56.json": "01674bad7b55d97324c72570b40eb56afcfa0cc9527965925f92b2cbc3d92ea6"
+  }
+}
