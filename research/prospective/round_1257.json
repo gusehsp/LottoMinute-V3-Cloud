@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "round": 1257,
+  "history_through_round": 1256,
+  "draw_date_kst": "2027-01-02",
+  "registered_at_utc": "2026-12-26T14:35:01+00:00",
+  "freeze_deadline_utc": "2027-01-02T00:00:00Z",
+  "settlement_not_before_utc": "2027-01-02T12:30:00Z",
+  "source_sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "verified_draw_1255.csv": "a38424e0512297ada9931424cdce6524b9214ff381850ffa799b64a40f196fb7",
+    "verified_draw_1256.csv": "4ecb54b882cfe8b92d9c24205b1ec40b26b577bc7a6742bf40c11f1a956110c4",
+    "register71.py": "2765fd4cb6b27cdba3c0b8724067c92565fa7d1374dadabc7942144ce0b58700",
+    "v517_register_1256.py": "3c21191b5dad1f39d8321c8e905927b7c70241d8f99d7e73fdaa5c5d3bd2cb96",
+    "v517_predictive_likelihood.py": "372f01c1d285c5eb6b6d3fec80437a2ab5cb3d493dcd0298ff906c80e9b02ff9",
+    "prospective_eval.py": "82178204773dc9842f4adf3888f5bee42ea0d2482c9417799104a6f1ba887cfc"
+  },
+  "research_provenance": "V5.17 repeat_transition, selected on reused development history; evaluation likelihood below uniform. Experimental arm, not recommended numbers or established advantage.",
+  "research_seed": 125720261226,
+  "research": [
+    [
+      3,
+      10,
+      13,
+      22,
+      26,
+      34
+    ],
+    [
+      1,
+      5,
+      6,
+      9,
+      28,
+      42
+    ],
+    [
+      14,
+      19,
+      32,
+      38,
+      43,
+      45
+    ],
+    [
+      15,
+      21,
+      31,
+      35,
+      37,
+      40
+    ],
+    [
+      8,
+      11,
+      24,
+      27,
+      29,
+      41
+    ]
+  ],
+  "control_seed": 125720261227,
+  "control": [
+    [
+      1,
+      2,
+      4,
+      11,
+      22,
+      23
+    ],
+    [
+      12,
+      21,
+      26,
+      29,
+      31,
+      42
+    ],
+    [
+      20,
+      25,
+      28,
+      39,
+      40,
+      41
+    ],
+    [
+      3,
+      5,
+      9,
+      19,
+      33,
+      44
+    ],
+    [
+      8,
+      13,
+      17,
+      27,
+      30,
+      43
+    ]
+  ],
+  "control_method": "Seeded uniform shuffle; five disjoint tickets, same within-portfolio overlap as experimental arm.",
+  "model_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.034217279726262,
+    1.034217279726262,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.034217279726262,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.034217279726262,
+    1.0,
+    1.034217279726262,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.034217279726262,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "virtual_only": true,
+  "spend_krw": 0,
+  "status": "preregistered; actual result pending",
+  "analysis_plan": "Use frozen tickets and control once; compare all registered metrics; uniform remains benchmark; do not substitute or regenerate tickets.",
+  "registration_sha256": "506f857fb13dfabb5ba2de53bcad57702fde01191b801dc5351a3eae59823200"
+}
