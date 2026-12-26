@@ -1,0 +1,401 @@
+{
+  "version": "V5.70",
+  "scope": "Retrospective only; previously examined real history and reused V5.69 simulated histories. No prospective evidence.",
+  "evaluation": [
+    977,
+    1252
+  ],
+  "n_eval": 276,
+  "N_null": 32768,
+  "seed_ranges": {
+    "reused": [
+      670000,
+      702767
+    ]
+  },
+  "strategy_order": [
+    "uniform",
+    "pair",
+    "triple",
+    "quad",
+    "mix",
+    "fixed",
+    "rolling"
+  ],
+  "rule": "Eligible nonuniform strategy has each endpoint strictly above uniform in both prior 138-round blocks, with V5.68 numeric tolerances. Among eligible, select balanced ranks on pooled prior 276 scores, then second-prize rank, then fixed order; if none, uniform. Freeze identity for next 138 rounds.",
+  "observed_eligible": [
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  ],
+  "observed_chosen": [
+    "uniform",
+    "uniform"
+  ],
+  "observed_v569_chosen": [
+    "uniform",
+    "quad"
+  ],
+  "observed_scores": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "observed_score": [
+    0.0,
+    0.0
+  ],
+  "observed_v569_score": [
+    -0.1454930206856101,
+    -1.0642566538808555e-05
+  ],
+  "activity": {
+    "block_active_count": [
+      6994,
+      7076
+    ],
+    "history_active_count": [
+      21717,
+      8032,
+      3019
+    ],
+    "count_active_blocks": 14070,
+    "count_positive_both_active_blocks": 4183,
+    "active_mean_score": [
+      -0.002371456183188694,
+      -2.0546230881400667e-06
+    ],
+    "old_active_count": 45782,
+    "old_positive_both_active_blocks": 13376,
+    "selection_count_by_block": [
+      [
+        25774,
+        1569,
+        1241,
+        2336,
+        305,
+        1127,
+        416
+      ],
+      [
+        25692,
+        1486,
+        1217,
+        2370,
+        318,
+        1026,
+        659
+      ]
+    ],
+    "eligibility_count_by_block": [
+      [
+        0,
+        4694,
+        3530,
+        2540,
+        2915,
+        1689,
+        1808
+      ],
+      [
+        0,
+        4630,
+        3583,
+        2588,
+        2979,
+        1575,
+        1705
+      ]
+    ]
+  },
+  "comparisons": {
+    "uniform": {
+      "all": {
+        "N": 32768,
+        "observed": [
+          0.0,
+          0.0
+        ],
+        "upper_tail_counts": [
+          26973,
+          26831
+        ],
+        "p": [
+          0.8231560316152461,
+          0.8188226677652659
+        ],
+        "intersection_union_p": 0.8231560316152461,
+        "positive_both_count": 2662,
+        "means": [
+          -0.0005091306838602427,
+          -4.4110941848954694e-07
+        ]
+      },
+      "V569_first": {
+        "N": 16384,
+        "observed": [
+          0.0,
+          0.0
+        ],
+        "upper_tail_counts": [
+          13475,
+          13436
+        ],
+        "p": [
+          0.8224595666768386,
+          0.8200793408605431
+        ],
+        "intersection_union_p": 0.8224595666768386,
+        "positive_both_count": 1300,
+        "means": [
+          -0.0011487259892755685,
+          -2.8480804987034534e-07
+        ]
+      },
+      "V569_second": {
+        "N": 16384,
+        "observed": [
+          0.0,
+          0.0
+        ],
+        "upper_tail_counts": [
+          13498,
+          13395
+        ],
+        "p": [
+          0.823863289594141,
+          0.8175770521818737
+        ],
+        "intersection_union_p": 0.823863289594141,
+        "positive_both_count": 1362,
+        "means": [
+          0.00013046462155508418,
+          -5.974107871087488e-07
+        ]
+      }
+    },
+    "previous_policy": {
+      "all": {
+        "N": 32768,
+        "observed": [
+          0.1454930206856101,
+          1.0642566538808555e-05
+        ],
+        "upper_tail_counts": [
+          5399,
+          12146
+        ],
+        "p": [
+          0.16478989288656962,
+          0.3706857090542891
+        ],
+        "intersection_union_p": 0.3706857090542891,
+        "positive_both_count": 9009,
+        "means": [
+          -0.001414043715813859,
+          5.663190975047428e-07
+        ]
+      },
+      "V569_first": {
+        "N": 16384,
+        "observed": [
+          0.1454930206856101,
+          1.0642566538808555e-05
+        ],
+        "upper_tail_counts": [
+          2726,
+          6083
+        ],
+        "p": [
+          0.16643271284711628,
+          0.37131522734208117
+        ],
+        "intersection_union_p": 0.37131522734208117,
+        "positive_both_count": 4513,
+        "means": [
+          -0.001921821757360809,
+          2.0162327747206057e-07
+        ]
+      },
+      "V569_second": {
+        "N": 16384,
+        "observed": [
+          0.1454930206856101,
+          1.0642566538808555e-05
+        ],
+        "upper_tail_counts": [
+          2673,
+          6063
+        ],
+        "p": [
+          0.163198046994202,
+          0.37009459871833994
+        ],
+        "intersection_union_p": 0.37009459871833994,
+        "positive_both_count": 4496,
+        "means": [
+          -0.0009062656742669081,
+          9.310149175374266e-07
+        ]
+      }
+    },
+    "fixed": {
+      "all": {
+        "N": 32768,
+        "observed": [
+          -0.7589598489018194,
+          -4.762377122033594e-05
+        ],
+        "upper_tail_counts": [
+          32643,
+          23883
+        ],
+        "p": [
+          0.9961854191461442,
+          0.7288595929079312
+        ],
+        "intersection_union_p": 0.9961854191461442,
+        "positive_both_count": 8106,
+        "means": [
+          0.0004922750476909028,
+          8.138505572515479e-07
+        ]
+      },
+      "V569_first": {
+        "N": 16384,
+        "observed": [
+          -0.7589598489018194,
+          -4.762377122033594e-05
+        ],
+        "upper_tail_counts": [
+          16326,
+          11908
+        ],
+        "p": [
+          0.9964601769911504,
+          0.7268233140067134
+        ],
+        "intersection_union_p": 0.9964601769911504,
+        "positive_both_count": 4027,
+        "means": [
+          -0.0019236820296771942,
+          4.5238927207619236e-07
+        ]
+      },
+      "V569_second": {
+        "N": 16384,
+        "observed": [
+          -0.7589598489018194,
+          -4.762377122033594e-05
+        ],
+        "upper_tail_counts": [
+          16317,
+          11975
+        ],
+        "p": [
+          0.9959108941104668,
+          0.7309124198962466
+        ],
+        "intersection_union_p": 0.9959108941104668,
+        "positive_both_count": 4079,
+        "means": [
+          0.0029082321250589916,
+          1.1753118424269008e-06
+        ]
+      }
+    },
+    "rolling": {
+      "all": {
+        "N": 32768,
+        "observed": [
+          -0.6472449403908414,
+          1.664164604624987e-05
+        ],
+        "upper_tail_counts": [
+          32446,
+          13152
+        ],
+        "p": [
+          0.9901736397204676,
+          0.4013854557661204
+        ],
+        "intersection_union_p": 0.9901736397204676,
+        "positive_both_count": 8555,
+        "means": [
+          0.0017076952752421975,
+          1.5507278619282323e-06
+        ]
+      },
+      "V569_first": {
+        "N": 16384,
+        "observed": [
+          -0.6472449403908414,
+          1.664164604624987e-05
+        ],
+        "upper_tail_counts": [
+          16224,
+          6565
+        ],
+        "p": [
+          0.9902349710100702,
+          0.40073237717424476
+        ],
+        "intersection_union_p": 0.9902349710100702,
+        "positive_both_count": 4228,
+        "means": [
+          -0.0007185487260886308,
+          1.2492524177780583e-06
+        ]
+      },
+      "V569_second": {
+        "N": 16384,
+        "observed": [
+          -0.6472449403908414,
+          1.664164604624987e-05
+        ],
+        "upper_tail_counts": [
+          16222,
+          6587
+        ],
+        "p": [
+          0.990112908147696,
+          0.4020750686603601
+        ],
+        "intersection_union_p": 0.990112908147696,
+        "positive_both_count": 4327,
+        "means": [
+          0.00413393927657303,
+          1.8522033060784316e-06
+        ]
+      }
+    }
+  },
+  "checks": "All parent manifest hashes verified; prior V5.68 half means and V5.69 selection/selected scores match; target-block modification does not affect choice. 1255/1256 not scored.",
+  "sha256": {
+    "guard70.py": "0523004fc74108af29df2536fa8f094832883e897d87d4cb8748eb5f4a7c7035",
+    "guard70.csv": "7d79af4ddb2f9fe9b0cf5fa9e1084d9e5cb8a66769c440feb66bcd52262b2b16",
+    "guard70.npz": "59faa9444eac3b4e89a3e00cd426e9752e90680407f25a282ca2dcc1a7ef72d7",
+    "manifest69.json": "8bf5735e4f079a07bed4ac7cb4db845b45c968c8073e0046ce6ad048d0c730ec",
+    "sim69.npz": "332c868ba049c6d4dcb30ea8f0cddbf1b23c7e23bda9441e9a1801e4aceb6ae1"
+  }
+}
