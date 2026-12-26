@@ -1,0 +1,77 @@
+{
+  "version": "V5.60",
+  "scope": "Post hoc. Relative mass assigned to six historical second-prize tickets. 149-1252, 8 blocks. No realized hits or prospective scoring.",
+  "seeds": "590000-606383 and 610000-626383",
+  "active": 3,
+  "always_pct": 0.06571631070374226,
+  "switch_pct": 0.25824872380420955,
+  "baseline_pct": 0,
+  "contrasts": [
+    "switch-uniform",
+    "switch-always",
+    "switch-random_timing_same_count"
+  ],
+  "delta_pp": [
+    0.25824872380420955,
+    0.1925324131004673,
+    0.2336051072903062
+  ],
+  "upper_previous": [
+    0.08873970094598718,
+    0.14659749771132133,
+    0.06347268843454379
+  ],
+  "upper_fresh": [
+    0.08715288373512359,
+    0.14726884345437902,
+    0.062435154104363746
+  ],
+  "upper": [
+    0.08791845951966798,
+    0.14690713784369375,
+    0.06292532576520492
+  ],
+  "bonferroni12": [
+    1.0,
+    1.0,
+    0.755103909182459
+  ],
+  "null95": [
+    [
+      -0.4476908344751688,
+      0.3847647907238369
+    ],
+    [
+      -0.45150999412872456,
+      0.3487762234584181
+    ],
+    [
+      -0.21701101784925195,
+      0.29500549953302646
+    ]
+  ],
+  "first_last_four": [
+    [
+      0.13372498828796187,
+      0.2528359005615933,
+      0.19328044442477757
+    ],
+    [
+      0.3827724593204572,
+      0.1322289256393413,
+      0.32013657590017824
+    ]
+  ],
+  "fixed_timing_total": 56,
+  "fixed_at_least": 7,
+  "largest_share": 0.7410926444899975,
+  "drop_largest_switch_pct": 0.0764142790216925,
+  "checks": "Prior observed values reproduced. Every decision uses previous block. Matched-count expectation checked against all 56 schedules.",
+  "sha256": {
+    "switch60.py": "08f9662710bfff681d211ec173ed0b759fc02cf82d296c3ee007db4b0915aa03",
+    "blocks60.cpp": "a693650035a98607c12707db2fe8cf123337b12e72e1ea1635238829f48801dd",
+    "manifest59.json": "65a24c15bb8b3a809afa7e03d7d14fe7f835afe38ca97c9db124533ed33cdb49",
+    "decisions60.csv": "5d895215044b30c01ede0f155c226cf7413fb0387b2344fafa57b6fc507c5eb8",
+    "null60.npz": "aa0df3f11c58aba4083a50f2e10a112647f725d60ccf325ccd3f613aee62ddcd"
+  }
+}
