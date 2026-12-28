@@ -1,0 +1,259 @@
+{
+  "version": "V6.4",
+  "scope": "retrospective only",
+  "events": [
+    {
+      "draw": 913,
+      "slot": 5,
+      "ticket": [
+        32,
+        37,
+        6,
+        21,
+        27,
+        14
+      ],
+      "matches": [
+        37,
+        6,
+        21,
+        27,
+        14
+      ],
+      "bonus": 40,
+      "bonus_present": 0,
+      "touch": 228,
+      "lower_after_removal": 0,
+      "higher_after_removal": 0,
+      "fixed_ticket": [
+        32,
+        37,
+        6,
+        21,
+        27,
+        14
+      ],
+      "fixed_hits": 5
+    },
+    {
+      "draw": 996,
+      "slot": 2,
+      "ticket": [
+        6,
+        5,
+        39,
+        32,
+        11,
+        14
+      ],
+      "matches": [
+        6,
+        39,
+        32,
+        11
+      ],
+      "bonus": 28,
+      "bonus_present": 0,
+      "touch": 258,
+      "lower_after_removal": 0,
+      "higher_after_removal": 0,
+      "fixed_ticket": [
+        6,
+        5,
+        39,
+        32,
+        11,
+        14
+      ],
+      "fixed_hits": 4
+    },
+    {
+      "draw": 1090,
+      "slot": 4,
+      "ticket": [
+        34,
+        12,
+        29,
+        45,
+        19,
+        4
+      ],
+      "matches": [
+        12,
+        29,
+        45,
+        19
+      ],
+      "bonus": 1,
+      "bonus_present": 0,
+      "touch": 239,
+      "lower_after_removal": 0,
+      "higher_after_removal": 0,
+      "fixed_ticket": [
+        34,
+        12,
+        29,
+        45,
+        19,
+        4
+      ],
+      "fixed_hits": 4
+    },
+    {
+      "draw": 1152,
+      "slot": 5,
+      "ticket": [
+        37,
+        28,
+        31,
+        36,
+        12,
+        35
+      ],
+      "matches": [
+        37,
+        31,
+        36,
+        35
+      ],
+      "bonus": 5,
+      "bonus_present": 0,
+      "touch": 104,
+      "lower_after_removal": 37,
+      "higher_after_removal": 32,
+      "fixed_ticket": [
+        37,
+        28,
+        31,
+        12,
+        36,
+        21
+      ],
+      "fixed_hits": 3
+    }
+  ],
+  "direct_counts_913": [
+    64,
+    52,
+    50,
+    49,
+    48,
+    45
+  ],
+  "shared_touch": 0,
+  "all_second": 0,
+  "all_4bonus": 0,
+  "post": [
+    914,
+    1256
+  ],
+  "selected": {
+    "total": 1332,
+    "mean": 0.7766763848396502,
+    "hist": [
+      708,
+      724,
+      243,
+      38,
+      2,
+      0,
+      0
+    ],
+    "five_plus": 0,
+    "second": 0,
+    "p": [
+      0.9775423592142553,
+      1.0,
+      1.0
+    ],
+    "blocks": [
+      0.7843478260869565,
+      0.7771929824561403,
+      0.7684210526315789
+    ]
+  },
+  "all_same_rounding": {
+    "total": 1375,
+    "mean": 0.8017492711370262,
+    "hist": [
+      702,
+      692,
+      282,
+      37,
+      2,
+      0,
+      0
+    ],
+    "five_plus": 0,
+    "second": 0,
+    "p": [
+      0.4514163839058529,
+      1.0,
+      1.0
+    ],
+    "blocks": [
+      0.8156521739130435,
+      0.8035087719298246,
+      0.7859649122807018
+    ]
+  },
+  "original": {
+    "total": 1377,
+    "mean": 0.8029154518950438,
+    "hist": [
+      701,
+      691,
+      286,
+      34,
+      3,
+      0,
+      0
+    ],
+    "five_plus": 0,
+    "second": 0,
+    "p": [
+      0.41235455052987285,
+      1.0,
+      1.0
+    ],
+    "blocks": [
+      0.8173913043478261,
+      0.8035087719298246,
+      0.787719298245614
+    ]
+  },
+  "rounding_diff": 33,
+  "adjusted34": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "seeds": [
+    64001,
+    64002,
+    64003,
+    64004
+  ],
+  "control95": [
+    0.7772594752186589,
+    0.8233236151603499
+  ],
+  "control_mean": 0.8002057725947521,
+  "paired_win_tie_loss": [
+    97,
+    124,
+    122
+  ],
+  "common_stable": 20,
+  "sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "verified_draw_1255.csv": "a38424e0512297ada9931424cdce6524b9214ff381850ffa799b64a40f196fb7",
+    "verified_draw_1256.csv": "4ecb54b882cfe8b92d9c24205b1ec40b26b577bc7a6742bf40c11f1a956110c4",
+    "trace_v64.py": "567f069be70f265df2ff77d27bb7d405346a6a3504062333d2292739ca63d540",
+    "joint_V5_42.py": "f6a4c54eaedbc20e4f96366bcab9a0919775024ab22135d956953647415e5f13",
+    "rounds_v63.csv": "0bab5d4ac05d0e275b15c060040e4c7e2addb0eedaa16e8adef90f608b5af81b",
+    "paths913_v64.csv": "8b3b7d66dbde568fa7634fdd716a6463822dad805be1dffe15fc5e5146138f32",
+    "rounds_v64.csv": "2bd2b010d0d87d0d19562a7605d4f2f115f343b432d06e6f2e250b3293fd31ee",
+    "round_1257.json": "0c282c01a0519256b72aee275e00d610a1e97842289b25d094c52fc6cfa55fbb"
+  }
+}
