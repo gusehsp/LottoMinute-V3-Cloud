@@ -1,0 +1,106 @@
+{
+  "version": "V7.0",
+  "scope": "retrospective V6 ticket logs only, frozen portfolios benchmark",
+  "raw": 90667,
+  "distinct": 52415,
+  "models": 36,
+  "unique": 31,
+  "aliases": {
+    "6.6/4": "6.5/base625",
+    "6.6/5": "6.5/equal3125",
+    "6.7/base": "6.5/equal3125",
+    "6.8/base": "6.5/equal3125",
+    "6.9/base": "6.5/equal3125"
+  },
+  "events": [
+    {
+      "draw": 913,
+      "ticket": [
+        6,
+        14,
+        21,
+        27,
+        32,
+        37
+      ],
+      "hits": 5,
+      "second": false,
+      "labels": [
+        "6.3/paths",
+        "6.5/base625",
+        "6.6/4"
+      ]
+    },
+    {
+      "draw": 1144,
+      "ticket": [
+        3,
+        12,
+        13,
+        15,
+        26,
+        34
+      ],
+      "hits": 5,
+      "second": false,
+      "labels": [
+        "6.5/equal3125",
+        "6.6/5",
+        "6.7/base",
+        "6.7/replace",
+        "6.8/base",
+        "6.9/base"
+      ]
+    }
+  ],
+  "expected": [
+    1.4649973112536927,
+    0.038479538990032446
+  ],
+  "observed_rounds": 2,
+  "tail": 0.4306015426963223,
+  "null95": [
+    0,
+    4
+  ],
+  "seeds": [
+    70001,
+    70002,
+    70003,
+    70004
+  ],
+  "mc_tail": 0.42848,
+  "eligible": 26,
+  "leader": "6.8/apart",
+  "early": [
+    3,
+    0,
+    1129
+  ],
+  "late": [
+    1,
+    0,
+    1107
+  ],
+  "late_expected4": 1.9369409187900397,
+  "late_upper_p": 0.8568296587898533,
+  "sha256": {
+    "history_1254.csv": "d147ca0a56c6d01b12537c554696929038c1fb6134f00a05a3fa4ca93fa53948",
+    "verified_draw_1255.csv": "a38424e0512297ada9931424cdce6524b9214ff381850ffa799b64a40f196fb7",
+    "verified_draw_1256.csv": "4ecb54b882cfe8b92d9c24205b1ec40b26b577bc7a6742bf40c11f1a956110c4",
+    "backtest60.csv": "b93bb6a00e357fc44f230c17e9ec4525396b78d2206d58439ad8fb13b295f023",
+    "rounds_v61.csv": "f7a06d7af65383f3895f6c6c1c280715322c1ebc379c2335891d064f921b4171",
+    "rounds_v62.csv": "1f8a1582214bd548efd9d78652296418da36d0a5300d056bb51f90fd91a97537",
+    "rounds_v63.csv": "0bab5d4ac05d0e275b15c060040e4c7e2addb0eedaa16e8adef90f608b5af81b",
+    "rounds_v64.csv": "2bd2b010d0d87d0d19562a7605d4f2f115f343b432d06e6f2e250b3293fd31ee",
+    "rounds_v65.csv": "3827fdc859a51e754429f997f9b1632c8eb5a6a4356ade240aaeba4a1e787aeb",
+    "rounds_v66.csv": "12a12219ade2c7918bc520d9826991b7cfaf7366f3dfff8359d39dda08b640a8",
+    "rounds_v67.csv": "4202e002da9d11f9ff589322995f8b2ec63020005b1c78447aa7992be1ce7c66",
+    "rounds_v68.csv": "067b952bfc6e11e7d4bf82322e801ff8c3e463261be6c06a79cb246514dbcec8",
+    "rounds_v69.csv": "cef44bf340d9e8648c704d32eb0bc2c3a48d9872a5373c9012a19b541af2e71f",
+    "audit_v70.py": "56e86c4c94769a05418117ef0e824a1fb3d0fc53f13b288331ad2eabc583665e",
+    "models_v70.csv": "94893d77572494fccd1912e3099b36a514632a882a95d4c6cd52a4ed91bbd780",
+    "coverage_v70.csv": "c98b32e519f732e65157f1d9e1e0044255c981d497d9c4800c9e4269b252e342",
+    "round_1257.json": "0c282c01a0519256b72aee275e00d610a1e97842289b25d094c52fc6cfa55fbb"
+  }
+}
