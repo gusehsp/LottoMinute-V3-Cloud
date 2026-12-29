@@ -1,0 +1,293 @@
+{
+  "ranks": [
+    {
+      "round": 621,
+      "ranks": [
+        4938,
+        3850,
+        3806
+      ]
+    },
+    {
+      "round": 664,
+      "ranks": [
+        4280,
+        2398,
+        2785
+      ]
+    },
+    {
+      "round": 699,
+      "ranks": [
+        80,
+        106,
+        45
+      ]
+    },
+    {
+      "round": 724,
+      "ranks": [
+        267,
+        1112,
+        440
+      ]
+    },
+    {
+      "round": 737,
+      "ranks": [
+        11371,
+        6021,
+        8437
+      ]
+    },
+    {
+      "round": 977,
+      "ranks": [
+        3889,
+        4799,
+        3775
+      ]
+    },
+    {
+      "round": 1057,
+      "ranks": [
+        9536,
+        13340,
+        11815
+      ]
+    },
+    {
+      "round": 1059,
+      "ranks": [
+        7087,
+        1381,
+        3617
+      ]
+    },
+    {
+      "round": 1130,
+      "ranks": [
+        6070,
+        13159,
+        9693
+      ]
+    },
+    {
+      "round": 1155,
+      "ranks": [
+        4138,
+        3396,
+        2973
+      ]
+    },
+    {
+      "round": 1191,
+      "ranks": [
+        1445,
+        1794,
+        1073
+      ]
+    }
+  ],
+  "history": [
+    {
+      "atLeast": [
+        84,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.909814323607428,
+      "meanMatch": 0.806631299734748
+    },
+    {
+      "atLeast": [
+        82,
+        7,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.855437665782492,
+      "meanMatch": 0.8026525198938992
+    },
+    {
+      "atLeast": [
+        79,
+        6,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.846153846153847,
+      "meanMatch": 0.8037135278514589
+    }
+  ],
+  "first": [
+    {
+      "atLeast": [
+        37,
+        2,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.848806366047747,
+      "meanMatch": 0.8244031830238727
+    },
+    {
+      "atLeast": [
+        43,
+        4,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.838196286472147,
+      "meanMatch": 0.8159151193633952
+    },
+    {
+      "atLeast": [
+        38,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.822281167108752,
+      "meanMatch": 0.8116710875331565
+    }
+  ],
+  "last": [
+    {
+      "atLeast": [
+        47,
+        1,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.97082228116711,
+      "meanMatch": 0.7888594164456233
+    },
+    {
+      "atLeast": [
+        39,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.872679045092838,
+      "meanMatch": 0.7893899204244031
+    },
+    {
+      "atLeast": [
+        41,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "meanCoverage": 16.870026525198938,
+      "meanMatch": 0.7957559681697612
+    }
+  ],
+  "extra": [
+    [
+      {
+        "rank": null,
+        "best": 2,
+        "second": false,
+        "coverage": 17,
+        "counts": [
+          1,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "rank": null,
+        "best": 2,
+        "second": false,
+        "coverage": 17,
+        "counts": [
+          1,
+          2,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "rank": null,
+        "best": 1,
+        "second": false,
+        "coverage": 15,
+        "counts": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    ],
+    [
+      {
+        "rank": null,
+        "best": 1,
+        "second": false,
+        "coverage": 16,
+        "counts": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": null,
+        "best": 1,
+        "second": false,
+        "coverage": 18,
+        "counts": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "rank": null,
+        "best": 1,
+        "second": false,
+        "coverage": 16,
+        "counts": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  ],
+  "extraPool": [
+    {
+      "t": 1255,
+      "main": 2,
+      "bonus": false
+    },
+    {
+      "t": 1256,
+      "main": 2,
+      "bonus": false
+    }
+  ]
+}
