@@ -1,0 +1,131 @@
+{
+  "1255": {
+    "research": {
+      "matches": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "bonus": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ranks": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "total": 3,
+      "mean": 0.6,
+      "best": 1,
+      "first": 0,
+      "second": 0,
+      "atLeast5": 0,
+      "atLeast4": 0,
+      "fourBonus": 0
+    },
+    "control": {
+      "matches": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "bonus": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "ranks": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "total": 4,
+      "mean": 0.8,
+      "best": 2,
+      "first": 0,
+      "second": 0,
+      "atLeast5": 0,
+      "atLeast4": 0,
+      "fourBonus": 0
+    }
+  },
+  "1256": {
+    "research": {
+      "matches": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "bonus": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "ranks": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "total": 3,
+      "mean": 0.6,
+      "best": 2,
+      "first": 0,
+      "second": 0,
+      "atLeast5": 0,
+      "atLeast4": 0,
+      "fourBonus": 0
+    },
+    "control": {
+      "matches": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "bonus": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "ranks": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "total": 5,
+      "mean": 1,
+      "best": 2,
+      "first": 0,
+      "second": 0,
+      "atLeast5": 0,
+      "atLeast4": 0,
+      "fourBonus": 0
+    }
+  },
+  "1257": "pending"
+}
