@@ -1,0 +1,1246 @@
+{
+  "results": {
+    "main": {
+      "15": {
+        "3": {
+          "primary": 93,
+          "mean32": 90.5,
+          "fair": 82.11365171036186,
+          "p": 0.11356961831471787,
+          "adjusted": 1
+        },
+        "4": {
+          "primary": 5,
+          "mean32": 6.09375,
+          "fair": 5.236766825535969,
+          "p": 0.6007431851182564,
+          "adjusted": 1
+        },
+        "5": {
+          "primary": 1,
+          "mean32": 0.25,
+          "fair": 0.10877145165290372,
+          "p": 0.10307165050871472,
+          "adjusted": 1
+        },
+        "6": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.0004628572410761861,
+          "p": 1,
+          "adjusted": 1
+        },
+        "second": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.002777143446457116,
+          "p": 1,
+          "adjusted": 1
+        },
+        "pool": {
+          "average": 2.050397877984085,
+          "expected": 2,
+          "atLeast5": 10
+        }
+      },
+      "18": {
+        "3": {
+          "primary": 102,
+          "mean32": 97.3125,
+          "fair": 84.70879968962782,
+          "p": 0.028768342338932006,
+          "adjusted": 0.8630502701679602
+        },
+        "4": {
+          "primary": 8,
+          "mean32": 6.375,
+          "fair": 5.2467645419432145,
+          "p": 0.15968193764530866,
+          "adjusted": 1
+        },
+        "5": {
+          "primary": 0,
+          "mean32": 0.09375,
+          "fair": 0.10877145165290372,
+          "p": 1,
+          "adjusted": 1
+        },
+        "6": {
+          "primary": 0,
+          "mean32": 0.03125,
+          "fair": 0.0004628572410761861,
+          "p": 1,
+          "adjusted": 1
+        },
+        "second": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.002777143446457116,
+          "p": 1,
+          "adjusted": 1
+        },
+        "pool": {
+          "average": 2.4549071618037135,
+          "expected": 2.4,
+          "atLeast5": 24
+        }
+      },
+      "20": {
+        "3": {
+          "primary": 104,
+          "mean32": 99.0625,
+          "fair": 86.4881154957729,
+          "p": 0.028254358703064152,
+          "adjusted": 0.8476307610919246
+        },
+        "4": {
+          "primary": 5,
+          "mean32": 5.875,
+          "fair": 5.253429686214712,
+          "p": 0.6035232963671976,
+          "adjusted": 1
+        },
+        "5": {
+          "primary": 0,
+          "mean32": 0.25,
+          "fair": 0.10877145165290372,
+          "p": 1,
+          "adjusted": 1
+        },
+        "6": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.0004628572410761861,
+          "p": 1,
+          "adjusted": 1
+        },
+        "second": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.002777143446457116,
+          "p": 1,
+          "adjusted": 1
+        },
+        "pool": {
+          "average": 2.7440318302387268,
+          "expected": 2.6666666666666665,
+          "atLeast5": 45
+        }
+      }
+    },
+    "plusBonus": {
+      "15": {
+        "3": {
+          "primary": 82,
+          "mean32": 93.03125,
+          "fair": 82.11365171036186,
+          "p": 0.5225393390850447,
+          "adjusted": 1
+        },
+        "4": {
+          "primary": 6,
+          "mean32": 6.34375,
+          "fair": 5.236766825535969,
+          "p": 0.42565203706750077,
+          "adjusted": 1
+        },
+        "5": {
+          "primary": 0,
+          "mean32": 0.34375,
+          "fair": 0.10877145165290372,
+          "p": 1,
+          "adjusted": 1
+        },
+        "6": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.0004628572410761861,
+          "p": 1,
+          "adjusted": 1
+        },
+        "second": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.002777143446457116,
+          "p": 1,
+          "adjusted": 1
+        },
+        "pool": {
+          "average": 2.046419098143236,
+          "expected": 2,
+          "atLeast5": 15
+        }
+      },
+      "18": {
+        "3": {
+          "primary": 93,
+          "mean32": 94.3125,
+          "fair": 84.70879968962782,
+          "p": 0.18364432656412935,
+          "adjusted": 1
+        },
+        "4": {
+          "primary": 7,
+          "mean32": 7.40625,
+          "fair": 5.2467645419432145,
+          "p": 0.2743130157084105,
+          "adjusted": 1
+        },
+        "5": {
+          "primary": 1,
+          "mean32": 0.1875,
+          "fair": 0.10877145165290372,
+          "p": 0.10307165050871472,
+          "adjusted": 1
+        },
+        "6": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.0004628572410761861,
+          "p": 1,
+          "adjusted": 1
+        },
+        "second": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.002777143446457116,
+          "p": 1,
+          "adjusted": 1
+        },
+        "pool": {
+          "average": 2.4456233421750664,
+          "expected": 2.4,
+          "atLeast5": 35
+        }
+      },
+      "20": {
+        "3": {
+          "primary": 85,
+          "mean32": 91.6875,
+          "fair": 86.4881154957729,
+          "p": 0.5844130321679818,
+          "adjusted": 1
+        },
+        "4": {
+          "primary": 4,
+          "mean32": 6.28125,
+          "fair": 5.253429686214712,
+          "p": 0.7697590098896583,
+          "adjusted": 1
+        },
+        "5": {
+          "primary": 0,
+          "mean32": 0.03125,
+          "fair": 0.10877145165290372,
+          "p": 1,
+          "adjusted": 1
+        },
+        "6": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.0004628572410761861,
+          "p": 1,
+          "adjusted": 1
+        },
+        "second": {
+          "primary": 0,
+          "mean32": 0,
+          "fair": 0.002777143446457116,
+          "p": 1,
+          "adjusted": 1
+        },
+        "pool": {
+          "average": 2.7082228116710874,
+          "expected": 2.6666666666666665,
+          "atLeast5": 49
+        }
+      }
+    }
+  },
+  "bonusGain": {
+    "mean": 3.504431351919744e-7,
+    "first": -4.7631426666382615e-7,
+    "second": 0.000001177200537047775
+  },
+  "plans": {
+    "15": [
+      [
+        0,
+        1,
+        2,
+        3,
+        10,
+        14
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        10,
+        11
+      ],
+      [
+        1,
+        4,
+        7,
+        8,
+        11,
+        12
+      ],
+      [
+        2,
+        5,
+        7,
+        9,
+        12,
+        13
+      ],
+      [
+        3,
+        6,
+        8,
+        9,
+        13,
+        14
+      ]
+    ],
+    "18": [
+      [
+        0,
+        1,
+        2,
+        3,
+        10,
+        12
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        10,
+        13
+      ],
+      [
+        1,
+        4,
+        7,
+        8,
+        11,
+        14
+      ],
+      [
+        2,
+        5,
+        7,
+        9,
+        11,
+        15
+      ],
+      [
+        3,
+        6,
+        8,
+        9,
+        16,
+        17
+      ]
+    ],
+    "20": [
+      [
+        0,
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        12,
+        13
+      ],
+      [
+        1,
+        4,
+        7,
+        8,
+        14,
+        15
+      ],
+      [
+        2,
+        5,
+        7,
+        9,
+        16,
+        17
+      ],
+      [
+        3,
+        6,
+        8,
+        9,
+        18,
+        19
+      ]
+    ]
+  },
+  "priorAudit": [
+    {
+      "method": "main",
+      "size": 20,
+      "round": 568,
+      "seed": 90068,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        17
+      ],
+      "extra": [
+        10
+      ],
+      "bonus": 40,
+      "bonusRank": 3,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 568,
+      "seed": 91426,
+      "missed": [
+        20
+      ],
+      "missedRank": [
+        2
+      ],
+      "extra": [
+        45
+      ],
+      "bonus": 40,
+      "bonusRank": 3,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 645,
+      "seed": 91038,
+      "missed": [
+        4
+      ],
+      "missedRank": [
+        40
+      ],
+      "extra": [
+        15
+      ],
+      "bonus": 31,
+      "bonusRank": 28,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 746,
+      "seed": 89680,
+      "missed": [
+        3
+      ],
+      "missedRank": [
+        13
+      ],
+      "extra": [
+        30
+      ],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 746,
+      "seed": 90262,
+      "missed": [
+        12
+      ],
+      "missedRank": [
+        6
+      ],
+      "extra": [
+        7
+      ],
+      "bonus": 25,
+      "bonusRank": 24,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 746,
+      "seed": 90553,
+      "missed": [
+        3
+      ],
+      "missedRank": [
+        12
+      ],
+      "extra": [
+        20
+      ],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 746,
+      "seed": 91232,
+      "missed": [
+        42
+      ],
+      "missedRank": [
+        8
+      ],
+      "extra": [
+        26
+      ],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 993,
+      "seed": 90068,
+      "missed": [
+        18
+      ],
+      "missedRank": [
+        32
+      ],
+      "extra": [
+        10
+      ],
+      "bonus": 44,
+      "bonusRank": 19,
+      "second": false,
+      "matched": 5
+    }
+  ],
+  "rare": [
+    {
+      "method": "main",
+      "size": 15,
+      "round": 568,
+      "seed": 89001,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        17
+      ],
+      "extra": [
+        6
+      ],
+      "bonus": 40,
+      "bonusRank": 6,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 568,
+      "seed": 89195,
+      "missed": [
+        44
+      ],
+      "missedRank": [
+        8
+      ],
+      "extra": [
+        13
+      ],
+      "bonus": 40,
+      "bonusRank": 6,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 568,
+      "seed": 89583,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        5
+      ],
+      "extra": [
+        16
+      ],
+      "bonus": 40,
+      "bonusRank": 3,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 568,
+      "seed": 89874,
+      "missed": [
+        44
+      ],
+      "missedRank": [
+        5
+      ],
+      "extra": [
+        37
+      ],
+      "bonus": 40,
+      "bonusRank": 3,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 18,
+      "round": 568,
+      "seed": 90068,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        17
+      ],
+      "extra": [
+        16
+      ],
+      "bonus": 40,
+      "bonusRank": 3,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 568,
+      "seed": 90068,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        17
+      ],
+      "extra": [
+        10
+      ],
+      "bonus": 40,
+      "bonusRank": 3,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 568,
+      "seed": 91426,
+      "missed": [
+        20
+      ],
+      "missedRank": [
+        2
+      ],
+      "extra": [
+        45
+      ],
+      "bonus": 40,
+      "bonusRank": 3,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 568,
+      "seed": 91426,
+      "missed": [
+        31
+      ],
+      "missedRank": [
+        5
+      ],
+      "extra": [
+        13
+      ],
+      "bonus": 40,
+      "bonusRank": 4,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 568,
+      "seed": 91717,
+      "missed": [
+        44
+      ],
+      "missedRank": [
+        9
+      ],
+      "extra": [
+        13
+      ],
+      "bonus": 40,
+      "bonusRank": 4,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 604,
+      "seed": 89195,
+      "missed": [
+        18
+      ],
+      "missedRank": [
+        43
+      ],
+      "extra": [
+        23
+      ],
+      "bonus": 30,
+      "bonusRank": 13,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 612,
+      "seed": 91329,
+      "missed": [
+        25
+      ],
+      "missedRank": [
+        17
+      ],
+      "extra": [
+        10
+      ],
+      "bonus": 40,
+      "bonusRank": 33,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 15,
+      "round": 612,
+      "seed": 91523,
+      "missed": [
+        25
+      ],
+      "missedRank": [
+        26
+      ],
+      "extra": [
+        4
+      ],
+      "bonus": 40,
+      "bonusRank": 31,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 15,
+      "round": 633,
+      "seed": 91620,
+      "missed": [
+        39
+      ],
+      "missedRank": [
+        37
+      ],
+      "extra": [
+        16
+      ],
+      "bonus": 13,
+      "bonusRank": 38,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 18,
+      "round": 633,
+      "seed": 91620,
+      "missed": [
+        39
+      ],
+      "missedRank": [
+        37
+      ],
+      "extra": [
+        37
+      ],
+      "bonus": 13,
+      "bonusRank": 38,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 645,
+      "seed": 91038,
+      "missed": [
+        4
+      ],
+      "missedRank": [
+        40
+      ],
+      "extra": [
+        15
+      ],
+      "bonus": 31,
+      "bonusRank": 28,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 15,
+      "round": 746,
+      "seed": 89098,
+      "missed": [
+        42
+      ],
+      "missedRank": [
+        4
+      ],
+      "extra": [
+        29
+      ],
+      "bonus": 25,
+      "bonusRank": 25,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 746,
+      "seed": 89486,
+      "missed": [
+        12
+      ],
+      "missedRank": [
+        7
+      ],
+      "extra": [
+        13
+      ],
+      "bonus": 25,
+      "bonusRank": 28,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 15,
+      "round": 746,
+      "seed": 89680,
+      "missed": [
+        3
+      ],
+      "missedRank": [
+        13
+      ],
+      "extra": [
+        1
+      ],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 18,
+      "round": 746,
+      "seed": 89680,
+      "missed": [],
+      "missedRank": [],
+      "extra": [],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 6
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 746,
+      "seed": 89680,
+      "missed": [
+        3
+      ],
+      "missedRank": [
+        13
+      ],
+      "extra": [
+        30
+      ],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 746,
+      "seed": 90262,
+      "missed": [
+        12
+      ],
+      "missedRank": [
+        6
+      ],
+      "extra": [
+        7
+      ],
+      "bonus": 25,
+      "bonusRank": 24,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 15,
+      "round": 746,
+      "seed": 90456,
+      "missed": [
+        33
+      ],
+      "missedRank": [
+        4
+      ],
+      "extra": [
+        26
+      ],
+      "bonus": 25,
+      "bonusRank": 25,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 20,
+      "round": 746,
+      "seed": 90456,
+      "missed": [
+        33
+      ],
+      "missedRank": [
+        3
+      ],
+      "extra": [
+        26
+      ],
+      "bonus": 25,
+      "bonusRank": 29,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 15,
+      "round": 746,
+      "seed": 90553,
+      "missed": [
+        45
+      ],
+      "missedRank": [
+        13
+      ],
+      "extra": [
+        30
+      ],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 746,
+      "seed": 90553,
+      "missed": [
+        3
+      ],
+      "missedRank": [
+        12
+      ],
+      "extra": [
+        20
+      ],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 15,
+      "round": 746,
+      "seed": 90941,
+      "missed": [
+        12
+      ],
+      "missedRank": [
+        9
+      ],
+      "extra": [
+        20
+      ],
+      "bonus": 25,
+      "bonusRank": 25,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 746,
+      "seed": 91232,
+      "missed": [
+        42
+      ],
+      "missedRank": [
+        8
+      ],
+      "extra": [
+        26
+      ],
+      "bonus": 25,
+      "bonusRank": 26,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 746,
+      "seed": 91523,
+      "missed": [
+        12
+      ],
+      "missedRank": [
+        9
+      ],
+      "extra": [
+        29
+      ],
+      "bonus": 25,
+      "bonusRank": 29,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 746,
+      "seed": 91814,
+      "missed": [
+        3
+      ],
+      "missedRank": [
+        15
+      ],
+      "extra": [
+        24
+      ],
+      "bonus": 25,
+      "bonusRank": 31,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 15,
+      "round": 746,
+      "seed": 91911,
+      "missed": [
+        36
+      ],
+      "missedRank": [
+        5
+      ],
+      "extra": [
+        7
+      ],
+      "bonus": 25,
+      "bonusRank": 28,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "main",
+      "size": 20,
+      "round": 993,
+      "seed": 90068,
+      "missed": [
+        18
+      ],
+      "missedRank": [
+        32
+      ],
+      "extra": [
+        10
+      ],
+      "bonus": 44,
+      "bonusRank": 19,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 18,
+      "round": 1006,
+      "seed": 89001,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        26
+      ],
+      "extra": [
+        21
+      ],
+      "bonus": 36,
+      "bonusRank": 28,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 18,
+      "round": 1006,
+      "seed": 89098,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        26
+      ],
+      "extra": [
+        21
+      ],
+      "bonus": 36,
+      "bonusRank": 28,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 18,
+      "round": 1006,
+      "seed": 89583,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        26
+      ],
+      "extra": [
+        21
+      ],
+      "bonus": 36,
+      "bonusRank": 28,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 18,
+      "round": 1006,
+      "seed": 91135,
+      "missed": [
+        17
+      ],
+      "missedRank": [
+        26
+      ],
+      "extra": [
+        41
+      ],
+      "bonus": 36,
+      "bonusRank": 28,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 18,
+      "round": 1030,
+      "seed": 90165,
+      "missed": [
+        5
+      ],
+      "missedRank": [
+        22
+      ],
+      "extra": [
+        1
+      ],
+      "bonus": 9,
+      "bonusRank": 10,
+      "second": false,
+      "matched": 5
+    },
+    {
+      "method": "plusBonus",
+      "size": 18,
+      "round": 1030,
+      "seed": 91329,
+      "missed": [
+        5
+      ],
+      "missedRank": [
+        22
+      ],
+      "extra": [
+        1
+      ],
+      "bonus": 9,
+      "bonusRank": 10,
+      "second": false,
+      "matched": 5
+    }
+  ]
+}
