@@ -1,0 +1,658 @@
+{
+  "diagnostics": [
+    {
+      "round": 621,
+      "valid": 1,
+      "bestRank": 7504,
+      "of": 18564
+    },
+    {
+      "round": 664,
+      "valid": 1,
+      "bestRank": 4470,
+      "of": 18564
+    },
+    {
+      "round": 699,
+      "valid": 1,
+      "bestRank": 15866,
+      "of": 18564
+    },
+    {
+      "round": 724,
+      "valid": 1,
+      "bestRank": 16389,
+      "of": 18564
+    },
+    {
+      "round": 737,
+      "valid": 1,
+      "bestRank": 11291,
+      "of": 18564
+    },
+    {
+      "round": 977,
+      "valid": 6,
+      "bestRank": 1706,
+      "of": 18564
+    },
+    {
+      "round": 1057,
+      "valid": 1,
+      "bestRank": 11012,
+      "of": 18564
+    },
+    {
+      "round": 1059,
+      "valid": 1,
+      "bestRank": 16475,
+      "of": 18564
+    },
+    {
+      "round": 1130,
+      "valid": 1,
+      "bestRank": 8458,
+      "of": 18564
+    },
+    {
+      "round": 1155,
+      "valid": 1,
+      "bestRank": 1703,
+      "of": 18564
+    },
+    {
+      "round": 1191,
+      "valid": 1,
+      "bestRank": 10674,
+      "of": 18564
+    }
+  ],
+  "full": {
+    "v95": {
+      "3": {
+        "count": 81,
+        "expected": 84.70879968962782,
+        "p": 0.6822025568747525,
+        "adjusted": 1
+      },
+      "4": {
+        "count": 7,
+        "expected": 5.2467645419432145,
+        "p": 0.2743130157084105,
+        "adjusted": 1
+      },
+      "5": {
+        "count": 1,
+        "expected": 0.10877145165290372,
+        "p": 0.10307165050871472,
+        "adjusted": 1,
+        "rounds": [
+          1191
+        ]
+      },
+      "6": {
+        "count": 0,
+        "expected": 0.0004628572410761861,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "second": {
+        "count": 0,
+        "expected": 0.0027771434464571166,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "fourBonus": {
+        "count": 1,
+        "expected": 0.2666057708598832,
+        "p": 0.2340611298044686,
+        "adjusted": 1,
+        "rounds": [
+          1074
+        ]
+      }
+    },
+    "mainOnly": {
+      "3": {
+        "count": 75,
+        "expected": 84.70879968962782,
+        "p": 0.8817502315586392,
+        "adjusted": 1
+      },
+      "4": {
+        "count": 5,
+        "expected": 5.2467645419432145,
+        "p": 0.6024125735644202,
+        "adjusted": 1
+      },
+      "5": {
+        "count": 0,
+        "expected": 0.10877145165290372,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "6": {
+        "count": 0,
+        "expected": 0.0004628572410761861,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "second": {
+        "count": 0,
+        "expected": 0.0027771434464571166,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "fourBonus": {
+        "count": 1,
+        "expected": 0.2666057708598832,
+        "p": 0.2340611298044686,
+        "adjusted": 1,
+        "rounds": [
+          1074
+        ]
+      }
+    },
+    "joint": {
+      "3": {
+        "count": 82,
+        "expected": 84.70879968962782,
+        "p": 0.6394805599739374,
+        "adjusted": 1
+      },
+      "4": {
+        "count": 6,
+        "expected": 5.2467645419432145,
+        "p": 0.42740271011122494,
+        "adjusted": 1
+      },
+      "5": {
+        "count": 1,
+        "expected": 0.10877145165290372,
+        "p": 0.10307165050871472,
+        "adjusted": 1,
+        "rounds": [
+          1191
+        ]
+      },
+      "6": {
+        "count": 0,
+        "expected": 0.0004628572410761861,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "second": {
+        "count": 0,
+        "expected": 0.0027771434464571166,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "fourBonus": {
+        "count": 1,
+        "expected": 0.2666057708598832,
+        "p": 0.2340611298044686,
+        "adjusted": 1,
+        "rounds": [
+          621
+        ]
+      }
+    }
+  },
+  "exclude": {
+    "v95": {
+      "3": {
+        "count": 79,
+        "expected": 84.48410791326276,
+        "p": 0.7527563098643558,
+        "adjusted": 1
+      },
+      "4": {
+        "count": 6,
+        "expected": 5.232847394617106,
+        "p": 0.4249658786694053,
+        "adjusted": 1
+      },
+      "5": {
+        "count": 0,
+        "expected": 0.10848293321350609,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "6": {
+        "count": 0,
+        "expected": 0.0004616295030361962,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "second": {
+        "count": 0,
+        "expected": 0.002769777018217177,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "fourBonus": {
+        "count": 1,
+        "expected": 0.265898593748849,
+        "p": 0.23351918794729928,
+        "adjusted": 1,
+        "rounds": [
+          1074
+        ]
+      }
+    },
+    "mainOnly": {
+      "3": {
+        "count": 75,
+        "expected": 84.48410791326276,
+        "p": 0.8766695445624081,
+        "adjusted": 1
+      },
+      "4": {
+        "count": 5,
+        "expected": 5.232847394617106,
+        "p": 0.6000895636317977,
+        "adjusted": 1
+      },
+      "5": {
+        "count": 0,
+        "expected": 0.10848293321350609,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "6": {
+        "count": 0,
+        "expected": 0.0004616295030361962,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "second": {
+        "count": 0,
+        "expected": 0.002769777018217177,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "fourBonus": {
+        "count": 1,
+        "expected": 0.265898593748849,
+        "p": 0.23351918794729928,
+        "adjusted": 1,
+        "rounds": [
+          1074
+        ]
+      }
+    },
+    "joint": {
+      "3": {
+        "count": 81,
+        "expected": 84.48410791326276,
+        "p": 0.6729919992937224,
+        "adjusted": 1
+      },
+      "4": {
+        "count": 5,
+        "expected": 5.232847394617106,
+        "p": 0.6000895636317977,
+        "adjusted": 1
+      },
+      "5": {
+        "count": 0,
+        "expected": 0.10848293321350609,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "6": {
+        "count": 0,
+        "expected": 0.0004616295030361962,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "second": {
+        "count": 0,
+        "expected": 0.002769777018217177,
+        "p": 1,
+        "adjusted": 1,
+        "rounds": []
+      },
+      "fourBonus": {
+        "count": 1,
+        "expected": 0.265898593748849,
+        "p": 0.23351918794729928,
+        "adjusted": 1,
+        "rounds": [
+          621
+        ]
+      }
+    }
+  },
+  "focus": {
+    "746": {
+      "v95": {
+        "best": 3,
+        "second": false,
+        "fourBonus": false,
+        "covered": 3,
+        "bonus": false
+      },
+      "mainOnly": {
+        "best": 2,
+        "second": false,
+        "fourBonus": false,
+        "covered": 3,
+        "bonus": false
+      },
+      "joint": {
+        "best": 2,
+        "second": false,
+        "fourBonus": false,
+        "covered": 3,
+        "bonus": false
+      }
+    },
+    "1191": {
+      "v95": {
+        "best": 5,
+        "second": false,
+        "fourBonus": false,
+        "covered": 5,
+        "bonus": true
+      },
+      "mainOnly": {
+        "best": 2,
+        "second": false,
+        "fourBonus": false,
+        "covered": 5,
+        "bonus": true
+      },
+      "joint": {
+        "best": 5,
+        "second": false,
+        "fourBonus": false,
+        "covered": 5,
+        "bonus": true
+      }
+    }
+  },
+  "halves": [
+    {
+      "v95": {
+        "3": {
+          "count": 39,
+          "expected": 42.35439984481391,
+          "p": 0.7309569752611005,
+          "adjusted": 1
+        },
+        "4": {
+          "count": 5,
+          "expected": 2.6233822709716073,
+          "p": 0.12521434108823468,
+          "adjusted": 1
+        },
+        "5": {
+          "count": 0,
+          "expected": 0.05438572582645186,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "6": {
+          "count": 0,
+          "expected": 0.00023142862053809304,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "second": {
+          "count": 0,
+          "expected": 0.0013885717232285583,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "fourBonus": {
+          "count": 0,
+          "expected": 0.1333028854299416,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        }
+      },
+      "mainOnly": {
+        "3": {
+          "count": 34,
+          "expected": 42.35439984481391,
+          "p": 0.9292657063529003,
+          "adjusted": 1
+        },
+        "4": {
+          "count": 2,
+          "expected": 2.6233822709716073,
+          "p": 0.7381762808820914,
+          "adjusted": 1
+        },
+        "5": {
+          "count": 0,
+          "expected": 0.05438572582645186,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "6": {
+          "count": 0,
+          "expected": 0.00023142862053809304,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "second": {
+          "count": 0,
+          "expected": 0.0013885717232285583,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "fourBonus": {
+          "count": 0,
+          "expected": 0.1333028854299416,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        }
+      },
+      "joint": {
+        "3": {
+          "count": 45,
+          "expected": 42.35439984481391,
+          "p": 0.3563214374651145,
+          "adjusted": 1
+        },
+        "4": {
+          "count": 2,
+          "expected": 2.6233822709716073,
+          "p": 0.7381762808820914,
+          "adjusted": 1
+        },
+        "5": {
+          "count": 0,
+          "expected": 0.05438572582645186,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "6": {
+          "count": 0,
+          "expected": 0.00023142862053809304,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "second": {
+          "count": 0,
+          "expected": 0.0013885717232285583,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "fourBonus": {
+          "count": 1,
+          "expected": 0.1333028854299416,
+          "p": 0.1248206639804982,
+          "adjusted": 1,
+          "rounds": [
+            621
+          ]
+        }
+      }
+    },
+    {
+      "v95": {
+        "3": {
+          "count": 42,
+          "expected": 42.35439984481391,
+          "p": 0.547173392760319,
+          "adjusted": 1
+        },
+        "4": {
+          "count": 2,
+          "expected": 2.6233822709716073,
+          "p": 0.7381762808820914,
+          "adjusted": 1
+        },
+        "5": {
+          "count": 1,
+          "expected": 0.05438572582645186,
+          "p": 0.052936987581457845,
+          "adjusted": 0.9528657764662412,
+          "rounds": [
+            1191
+          ]
+        },
+        "6": {
+          "count": 0,
+          "expected": 0.00023142862053809304,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "second": {
+          "count": 0,
+          "expected": 0.0013885717232285583,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "fourBonus": {
+          "count": 1,
+          "expected": 0.1333028854299416,
+          "p": 0.1248206639804982,
+          "adjusted": 1,
+          "rounds": [
+            1074
+          ]
+        }
+      },
+      "mainOnly": {
+        "3": {
+          "count": 41,
+          "expected": 42.35439984481391,
+          "p": 0.6114317127531973,
+          "adjusted": 1
+        },
+        "4": {
+          "count": 3,
+          "expected": 2.6233822709716073,
+          "p": 0.48796783088589435,
+          "adjusted": 1
+        },
+        "5": {
+          "count": 0,
+          "expected": 0.05438572582645186,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "6": {
+          "count": 0,
+          "expected": 0.00023142862053809304,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "second": {
+          "count": 0,
+          "expected": 0.0013885717232285583,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "fourBonus": {
+          "count": 1,
+          "expected": 0.1333028854299416,
+          "p": 0.1248206639804982,
+          "adjusted": 1,
+          "rounds": [
+            1074
+          ]
+        }
+      },
+      "joint": {
+        "3": {
+          "count": 37,
+          "expected": 42.35439984481391,
+          "p": 0.8298159122747848,
+          "adjusted": 1
+        },
+        "4": {
+          "count": 4,
+          "expected": 2.6233822709716073,
+          "p": 0.2688060360905251,
+          "adjusted": 1
+        },
+        "5": {
+          "count": 1,
+          "expected": 0.05438572582645186,
+          "p": 0.052936987581457845,
+          "adjusted": 0.9528657764662412,
+          "rounds": [
+            1191
+          ]
+        },
+        "6": {
+          "count": 0,
+          "expected": 0.00023142862053809304,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "second": {
+          "count": 0,
+          "expected": 0.0013885717232285583,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        },
+        "fourBonus": {
+          "count": 0,
+          "expected": 0.1333028854299416,
+          "p": 1,
+          "adjusted": 1,
+          "rounds": []
+        }
+      }
+    }
+  ]
+}
