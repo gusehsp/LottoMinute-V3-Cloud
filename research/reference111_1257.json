@@ -1,0 +1,116 @@
+{
+  "virtualOnly": true,
+  "completed": 0,
+  "settled": [],
+  "pending": {
+    "round": 1257,
+    "overlap": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        2
+      ]
+    ],
+    "outcomes": 317657340,
+    "reference": {
+      "fourPlus": {
+        "perArm": 2213250,
+        "both": 4212,
+        "onlyOneSpecifiedArm": 2209038,
+        "neither": 313235052,
+        "probability": 0.006967413376942589,
+        "researchLeadTieTrail": [
+          1626846,
+          410085,
+          176319
+        ],
+        "controlLeadTieTrail": [
+          1673880,
+          400374,
+          138996
+        ]
+      },
+      "fivePlus": {
+        "perArm": 45825,
+        "both": 0,
+        "onlyOneSpecifiedArm": 45825,
+        "neither": 317565690,
+        "probability": 0.0001442592196988113,
+        "researchLeadTieTrail": [
+          38415,
+          6552,
+          858
+        ],
+        "controlLeadTieTrail": [
+          40833,
+          4563,
+          429
+        ]
+      },
+      "top2": {
+        "perArm": 1365,
+        "both": 0,
+        "onlyOneSpecifiedArm": 1365,
+        "neither": 317654610,
+        "probability": 0.000004297083139964592,
+        "researchLeadTieTrail": [
+          1175,
+          168,
+          22
+        ],
+        "controlLeadTieTrail": [
+          1237,
+          117,
+          11
+        ]
+      },
+      "first": {
+        "perArm": 195,
+        "both": 0,
+        "onlyOneSpecifiedArm": 195,
+        "neither": 317656950,
+        "probability": 6.138690199949418e-7,
+        "researchLeadTieTrail": [
+          195,
+          0,
+          0
+        ],
+        "controlLeadTieTrail": [
+          195,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
