@@ -1,0 +1,390 @@
+{
+  "mean64": [
+    90.71875,
+    5.59375,
+    0.09375,
+    0
+  ],
+  "verified": 255,
+  "v99": {
+    "atLeast": [
+      79,
+      6,
+      0,
+      0
+    ],
+    "second": 0,
+    "meanCoverage": 16.846153846153847,
+    "meanMatch": 0.8037135278514589
+  },
+  "historical": {
+    "ridge": {
+      "atLeast": [
+        87,
+        6,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.019893899204244
+    },
+    "inverse": {
+      "atLeast": [
+        98,
+        6,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.053050397877984
+    },
+    "mixed": {
+      "atLeast": [
+        91,
+        8,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.022546419098143
+    },
+    "v10": {
+      "atLeast": [
+        79,
+        6,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.022546419098143
+    },
+    "random": {
+      "atLeast": [
+        99,
+        6,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.022546419098143
+    }
+  },
+  "shared": {
+    "v71_distinct": {
+      "atLeast": [
+        63,
+        4,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 3.9946043165467624
+    },
+    "v71_raw": {
+      "atLeast": [
+        67,
+        5,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.0215827338129495
+    },
+    "ridge": {
+      "atLeast": [
+        67,
+        5,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.043165467625899
+    },
+    "inverse": {
+      "atLeast": [
+        71,
+        5,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.068345323741007
+    },
+    "mixed": {
+      "atLeast": [
+        70,
+        5,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.08273381294964
+    },
+    "v10": {
+      "atLeast": [
+        60,
+        4,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.08273381294964
+    },
+    "random": {
+      "atLeast": [
+        71,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.023381294964029
+    }
+  },
+  "first": {
+    "ridge": {
+      "atLeast": [
+        39,
+        2,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.021220159151194
+    },
+    "inverse": {
+      "atLeast": [
+        48,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.023872679045093
+    },
+    "mixed": {
+      "atLeast": [
+        43,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 3.907161803713528
+    },
+    "v10": {
+      "atLeast": [
+        31,
+        2,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 3.907161803713528
+    },
+    "random": {
+      "atLeast": [
+        51,
+        5,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.023872679045093
+    }
+  },
+  "last": {
+    "v71_distinct": {
+      "atLeast": [
+        39,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 3.9602122015915118
+    },
+    "v71_raw": {
+      "atLeast": [
+        44,
+        4,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.005305039787799
+    },
+    "ridge": {
+      "atLeast": [
+        48,
+        4,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.018567639257294
+    },
+    "inverse": {
+      "atLeast": [
+        50,
+        3,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.082228116710875
+    },
+    "mixed": {
+      "atLeast": [
+        48,
+        5,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.137931034482759
+    },
+    "v10": {
+      "atLeast": [
+        48,
+        4,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.137931034482759
+    },
+    "random": {
+      "atLeast": [
+        48,
+        1,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.021220159151194
+    }
+  },
+  "extra": {
+    "v71_distinct": {
+      "atLeast": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4
+    },
+    "v71_raw": {
+      "atLeast": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.5
+    },
+    "ridge": {
+      "atLeast": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 3.5
+    },
+    "inverse": {
+      "atLeast": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 5
+    },
+    "mixed": {
+      "atLeast": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.5
+    },
+    "v10": {
+      "atLeast": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.5
+    },
+    "random": {
+      "atLeast": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "second": 0,
+      "coverage": 4.5
+    }
+  },
+  "focus": {
+    "746": [
+      2,
+      6,
+      0,
+      [
+        1,
+        2,
+        2,
+        1,
+        0
+      ]
+    ],
+    "1191": [
+      2,
+      5,
+      0,
+      [
+        2,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "1255": [
+      2,
+      4,
+      0,
+      [
+        2,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "1256": [
+      1,
+      5,
+      0,
+      [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  }
+}
