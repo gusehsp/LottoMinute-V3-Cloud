@@ -1,0 +1,671 @@
+{
+  "13001": {
+    "rescueSlots": 1648,
+    "rescueGain": 219,
+    "rescueLoss": 215,
+    "models": {
+      "quota": {
+        "covered": 2225,
+        "mean": 4.016245,
+        "halves": [
+          1112,
+          1113
+        ],
+        "hist": [
+          1,
+          6,
+          36,
+          115,
+          217,
+          140,
+          39
+        ],
+        "hits": [
+          64,
+          3,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          65.7811,
+          3.79891,
+          0.07709,
+          0.00033
+        ],
+        "shuffleTail": [
+          0.6184221,
+          0.7338452,
+          1,
+          1
+        ],
+        "insufficient": 375,
+        "split": 179,
+        "zeroGivenPools": 0.9257753
+      },
+      "transition": {
+        "covered": 2226,
+        "mean": 4.018051,
+        "halves": [
+          1113,
+          1113
+        ],
+        "hist": [
+          0,
+          6,
+          42,
+          133,
+          173,
+          155,
+          45
+        ],
+        "hits": [
+          75,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          67.56979,
+          4.08762,
+          0.08758,
+          0.00038
+        ],
+        "shuffleTail": [
+          0.1708178,
+          0.388439,
+          1,
+          1
+        ],
+        "insufficient": 354,
+        "split": 200,
+        "zeroGivenPools": 0.916116
+      },
+      "fusion": {
+        "covered": 2219,
+        "mean": 4.005415,
+        "halves": [
+          1104,
+          1115
+        ],
+        "hist": [
+          0,
+          10,
+          37,
+          123,
+          197,
+          144,
+          43
+        ],
+        "hits": [
+          79,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          66.47884,
+          3.93988,
+          0.08282,
+          0.00036
+        ],
+        "shuffleTail": [
+          0.0512556,
+          0.3592772,
+          1,
+          1
+        ],
+        "insufficient": 367,
+        "split": 187,
+        "zeroGivenPools": 0.9204866
+      },
+      "rescue": {
+        "covered": 2223,
+        "mean": 4.012635,
+        "halves": [
+          1095,
+          1128
+        ],
+        "hist": [
+          0,
+          7,
+          36,
+          129,
+          191,
+          153,
+          38
+        ],
+        "hits": [
+          76,
+          7,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          66.09233,
+          3.85862,
+          0.07861,
+          0.00032
+        ],
+        "shuffleTail": [
+          0.0990435,
+          0.0943987,
+          1,
+          1
+        ],
+        "insufficient": 363,
+        "split": 191,
+        "zeroGivenPools": 0.9243736
+      },
+      "uniform": {
+        "covered": 2201,
+        "mean": 3.972924,
+        "halves": [
+          1117,
+          1084
+        ],
+        "hist": [
+          0,
+          6,
+          41,
+          135,
+          192,
+          140,
+          40
+        ],
+        "hits": [
+          70,
+          4,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          64.38613,
+          3.76658,
+          0.07831,
+          0.00034
+        ],
+        "shuffleTail": [
+          0.2353756,
+          0.5212692,
+          1,
+          1
+        ],
+        "insufficient": 374,
+        "split": 180,
+        "zeroGivenPools": 0.924645
+      }
+    },
+    "transitionFirst": 260,
+    "commonMiss": 362,
+    "commonSaved": 0,
+    "added": 465,
+    "dropped": 471
+  },
+  "13002": {
+    "rescueSlots": 1645,
+    "rescueGain": 218,
+    "rescueLoss": 227,
+    "models": {
+      "quota": {
+        "covered": 2240,
+        "mean": 4.043321,
+        "halves": [
+          1112,
+          1128
+        ],
+        "hist": [
+          1,
+          4,
+          42,
+          109,
+          207,
+          149,
+          42
+        ],
+        "hits": [
+          72,
+          6,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          67.69951,
+          3.99537,
+          0.08265,
+          0.00035
+        ],
+        "shuffleTail": [
+          0.2986697,
+          0.2125216,
+          1,
+          1
+        ],
+        "insufficient": 363,
+        "split": 191,
+        "zeroGivenPools": 0.9206422
+      },
+      "transition": {
+        "covered": 2226,
+        "mean": 4.018051,
+        "halves": [
+          1113,
+          1113
+        ],
+        "hist": [
+          0,
+          6,
+          42,
+          133,
+          173,
+          155,
+          45
+        ],
+        "hits": [
+          75,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          67.56979,
+          4.08762,
+          0.08758,
+          0.00038
+        ],
+        "shuffleTail": [
+          0.1708178,
+          0.388439,
+          1,
+          1
+        ],
+        "insufficient": 354,
+        "split": 200,
+        "zeroGivenPools": 0.916116
+      },
+      "fusion": {
+        "covered": 2209,
+        "mean": 3.987365,
+        "halves": [
+          1092,
+          1117
+        ],
+        "hist": [
+          2,
+          5,
+          37,
+          131,
+          197,
+          143,
+          39
+        ],
+        "hits": [
+          73,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          64.98851,
+          3.7827,
+          0.07772,
+          0.00033
+        ],
+        "shuffleTail": [
+          0.1486356,
+          0.3283484,
+          1,
+          1
+        ],
+        "insufficient": 372,
+        "split": 182,
+        "zeroGivenPools": 0.9251908
+      },
+      "rescue": {
+        "covered": 2200,
+        "mean": 3.971119,
+        "halves": [
+          1098,
+          1102
+        ],
+        "hist": [
+          1,
+          6,
+          47,
+          118,
+          205,
+          136,
+          41
+        ],
+        "hits": [
+          65,
+          6,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          64.68561,
+          3.78687,
+          0.07869,
+          0.00035
+        ],
+        "shuffleTail": [
+          0.5045421,
+          0.1806459,
+          1,
+          1
+        ],
+        "insufficient": 377,
+        "split": 177,
+        "zeroGivenPools": 0.924294
+      },
+      "uniform": {
+        "covered": 2225,
+        "mean": 4.016245,
+        "halves": [
+          1105,
+          1120
+        ],
+        "hist": [
+          1,
+          9,
+          41,
+          110,
+          199,
+          156,
+          38
+        ],
+        "hits": [
+          72,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          66.9664,
+          3.91903,
+          0.07924,
+          0.00032
+        ],
+        "shuffleTail": [
+          0.264661,
+          0.3551752,
+          1,
+          1
+        ],
+        "insufficient": 360,
+        "split": 194,
+        "zeroGivenPools": 0.9237899
+      }
+    },
+    "transitionFirst": 233,
+    "commonMiss": 366,
+    "commonSaved": 0,
+    "added": 448,
+    "dropped": 479
+  },
+  "13003": {
+    "rescueSlots": 1636,
+    "rescueGain": 216,
+    "rescueLoss": 209,
+    "models": {
+      "quota": {
+        "covered": 2235,
+        "mean": 4.034296,
+        "halves": [
+          1103,
+          1132
+        ],
+        "hist": [
+          0,
+          7,
+          36,
+          123,
+          197,
+          147,
+          44
+        ],
+        "hits": [
+          64,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          67.46861,
+          4.01448,
+          0.08467,
+          0.00037
+        ],
+        "shuffleTail": [
+          0.7028741,
+          0.3740041,
+          1,
+          1
+        ],
+        "insufficient": 363,
+        "split": 191,
+        "zeroGivenPools": 0.9187822
+      },
+      "transition": {
+        "covered": 2226,
+        "mean": 4.018051,
+        "halves": [
+          1113,
+          1113
+        ],
+        "hist": [
+          0,
+          6,
+          42,
+          133,
+          173,
+          155,
+          45
+        ],
+        "hits": [
+          75,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          67.56979,
+          4.08762,
+          0.08758,
+          0.00038
+        ],
+        "shuffleTail": [
+          0.1708178,
+          0.388439,
+          1,
+          1
+        ],
+        "insufficient": 354,
+        "split": 200,
+        "zeroGivenPools": 0.916116
+      },
+      "fusion": {
+        "covered": 2216,
+        "mean": 4,
+        "halves": [
+          1103,
+          1113
+        ],
+        "hist": [
+          2,
+          6,
+          39,
+          133,
+          182,
+          147,
+          45
+        ],
+        "hits": [
+          78,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          66.73045,
+          4.00952,
+          0.08589,
+          0.00038
+        ],
+        "shuffleTail": [
+          0.0710499,
+          0.3730234,
+          1,
+          1
+        ],
+        "insufficient": 362,
+        "split": 192,
+        "zeroGivenPools": 0.9176603
+      },
+      "rescue": {
+        "covered": 2223,
+        "mean": 4.012635,
+        "halves": [
+          1118,
+          1105
+        ],
+        "hist": [
+          0,
+          6,
+          43,
+          122,
+          191,
+          151,
+          41
+        ],
+        "hits": [
+          76,
+          6,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          66.61753,
+          3.94118,
+          0.08185,
+          0.00035
+        ],
+        "shuffleTail": [
+          0.112206,
+          0.2040585,
+          1,
+          1
+        ],
+        "insufficient": 362,
+        "split": 192,
+        "zeroGivenPools": 0.9213796
+      },
+      "uniform": {
+        "covered": 2215,
+        "mean": 3.998195,
+        "halves": [
+          1109,
+          1106
+        ],
+        "hist": [
+          0,
+          8,
+          43,
+          121,
+          200,
+          134,
+          48
+        ],
+        "hits": [
+          54,
+          2,
+          0,
+          0
+        ],
+        "top2": 0,
+        "shuffleExpected": [
+          66.48642,
+          4.00008,
+          0.08682,
+          0.0004
+        ],
+        "shuffleTail": [
+          0.9661803,
+          0.9108072,
+          1,
+          1
+        ],
+        "insufficient": 372,
+        "split": 182,
+        "zeroGivenPools": 0.9168089
+      }
+    },
+    "transitionFirst": 267,
+    "commonMiss": 362,
+    "commonSaved": 0,
+    "added": 466,
+    "dropped": 485
+  },
+  "history": "064db74b77ae545ce77abe584ba69282ce71061e7a5bb5c35e04334e4fa7b9c0",
+  "window": [
+    701,
+    1254
+  ],
+  "fairFivePerDraw": 0.0001442592196988113,
+  "fairExpectedFive": 0.07991960771314145,
+  "fairZero": 0.9231852385105809,
+  "fairSixPool": 40.38660857010262,
+  "vs_quota": {
+    "six": [
+      0.0012033694,
+      -0.023465704,
+      0.0240673887
+    ],
+    "four": [
+      0.0006016847,
+      -0.0078219013,
+      0.0090252708
+    ],
+    "covered": [
+      -0.0336943442,
+      -0.1131167268,
+      0.0421179302
+    ]
+  },
+  "vs_uniform": {
+    "six": [
+      0.0006016847,
+      -0.0180505415,
+      0.0186522262
+    ],
+    "four": [
+      0.0024067389,
+      -0.0060168472,
+      0.0126353791
+    ],
+    "covered": [
+      0.0018050542,
+      -0.0836341757,
+      0.0836341757
+    ]
+  },
+  "rescueVsFusion": [
+    0.0012033694,
+    -0.0469314079,
+    0.0481347774
+  ]
+}
