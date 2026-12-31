@@ -69,6 +69,26 @@ def audit(rows,path,out):
         for t in range(1,len(a)):
             v=a[t];wr.writerow([t+1,encode(picks[t]['games']),encode(picks[t]['control']),
                  v['scores'][0][0],v['scores'][1][0],v['scores'][0][2],v['fit'],v['steps']])
+    root=Path(__file__).parent
+    if (root/'v13').is_dir():
+        reference=[]
+        for f in sorted((root/'v13').glob('ledger_*.csv'),key=lambda f:int(f.stem.split('_')[1])):
+            reference.extend(f.read_text().splitlines()[1:])
+        actual=(out/'ledger130.csv').read_text().splitlines()[1:]
+        check(len(actual)==1255 and actual==reference)
+        frozen=json.loads((root/'state130.json').read_text())['state']
+        def compare(x,y):
+            if isinstance(x,dict):
+                check(x.keys()==y.keys())
+                return max(compare(x[k],y[k]) for k in x)
+            if isinstance(x,list):
+                check(len(x)==len(y))
+                return max((compare(a,b) for a,b in zip(x,y)),default=0)
+            if isinstance(x,int):check(x==y)
+            return abs(x-y)
+        delta=compare(frozen,state)
+        print('All 1255 ledger rows identical. Max state difference:',delta)
+        check(delta<1e-10)
     print(dump(summary))
 if __name__=='__main__':
     ap=argparse.ArgumentParser()
