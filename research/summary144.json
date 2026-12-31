@@ -1,0 +1,199 @@
+{
+  "history": "064db74b77ae545ce77abe584ba69282ce71061e7a5bb5c35e04334e4fa7b9c0",
+  "ledger": "541e45b2def22da1123eb13a78c554aa433084ce27e8e391aa60b95030a89dfe",
+  "training": [
+    103,
+    700
+  ],
+  "test": [
+    701,
+    1254
+  ],
+  "trainingFour": 1,
+  "events": [
+    {
+      "draw": 787,
+      "match": 4,
+      "ranks": {
+        "prior": 4,
+        "pairs": 5,
+        "direct": 5
+      }
+    },
+    {
+      "draw": 881,
+      "match": 4,
+      "ranks": {
+        "prior": 4,
+        "pairs": 5,
+        "direct": 3
+      }
+    },
+    {
+      "draw": 1019,
+      "match": 4,
+      "ranks": {
+        "prior": 1,
+        "pairs": 5,
+        "direct": 4
+      }
+    },
+    {
+      "draw": 1037,
+      "match": 4,
+      "ranks": {
+        "prior": 5,
+        "pairs": 3,
+        "direct": 1
+      }
+    },
+    {
+      "draw": 1113,
+      "match": 5,
+      "ranks": {
+        "prior": 4,
+        "pairs": 2,
+        "direct": 3
+      }
+    },
+    {
+      "draw": 1201,
+      "match": 4,
+      "ranks": {
+        "prior": 4,
+        "pairs": 3,
+        "direct": 5
+      }
+    },
+    {
+      "draw": 1248,
+      "match": 4,
+      "ranks": {
+        "prior": 3,
+        "pairs": 1,
+        "direct": 3
+      }
+    }
+  ],
+  "models": {
+    "prior": {
+      "n": 554,
+      "mean": 0.84296,
+      "hits": [
+        20,
+        1,
+        0,
+        0
+      ],
+      "halves": [
+        {
+          "n": 277,
+          "mean": 0.805054,
+          "hits": [
+            10,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "n": 277,
+          "mean": 0.880866,
+          "hits": [
+            10,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "fourTail": 0.5381558,
+      "conditionalTail": 0.7902848,
+      "deltaVsPrior": [
+        0,
+        0,
+        0
+      ]
+    },
+    "pairs": {
+      "n": 554,
+      "mean": 0.826715,
+      "hits": [
+        18,
+        1,
+        0,
+        0
+      ],
+      "halves": [
+        {
+          "n": 277,
+          "mean": 0.815884,
+          "hits": [
+            10,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "n": 277,
+          "mean": 0.837545,
+          "hits": [
+            8,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "fourTail": 0.5381558,
+      "conditionalTail": 0.7902848,
+      "deltaVsPrior": [
+        0,
+        -0.0054151625,
+        0.0054151625
+      ]
+    },
+    "direct": {
+      "n": 554,
+      "mean": 0.830325,
+      "hits": [
+        19,
+        1,
+        0,
+        0
+      ],
+      "halves": [
+        {
+          "n": 277,
+          "mean": 0.819495,
+          "hits": [
+            10,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "n": 277,
+          "mean": 0.841155,
+          "hits": [
+            9,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "fourTail": 0.5381558,
+      "conditionalTail": 0.7902848,
+      "deltaVsPrior": [
+        0,
+        -0.0036101083,
+        0.0036101083
+      ]
+    }
+  },
+  "fairExpected4": 0.7719894021652387,
+  "fairExpected5": 0.01598392154262829
+}
