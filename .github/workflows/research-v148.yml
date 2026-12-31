@@ -1,0 +1,31 @@
+name: Lotto V14.8 four-hit audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - 'research/search148.cjs'
+      - '.github/workflows/research-v148.yml'
+      - 'research/tail148.py'
+      - 'research/summary148.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v148-tail
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify four-hit search audit
+        run: python research/tail148.py data/draws.csv research/prospective --verify
