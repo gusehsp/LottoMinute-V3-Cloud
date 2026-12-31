@@ -1,0 +1,27 @@
+name: Lotto V13.8 scan audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v138.yml'
+      - 'research/scan138.cjs'
+      - 'research/summary138.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v138-scan
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify rolling scan and pair forecasts
+        run: node research/scan138.cjs data/draws.csv --verify
