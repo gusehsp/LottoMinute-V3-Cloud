@@ -1,0 +1,27 @@
+name: Lotto V14.5 selection audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v145.yml'
+      - 'research/choose145.py'
+      - 'research/summary145.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v145-selection
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify single ticket rank audit
+        run: python research/choose145.py data/draws.csv research/prospective --verify
