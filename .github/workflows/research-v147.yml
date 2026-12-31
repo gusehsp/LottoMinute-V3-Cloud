@@ -1,0 +1,27 @@
+name: Lotto V14.7 online audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v147.yml'
+      - 'research/online147.py'
+      - 'research/summary147.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v147-online
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify sequential probability audit
+        run: python research/online147.py data/draws.csv research/prospective --verify
