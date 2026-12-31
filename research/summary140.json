@@ -1,0 +1,522 @@
+{
+  "history": "064db74b77ae545ce77abe584ba69282ce71061e7a5bb5c35e04334e4fa7b9c0",
+  "early": {
+    "events": [],
+    "window": [
+      103,
+      700
+    ],
+    "blocks": 23,
+    "changed": {
+      "pair": 0,
+      "triple": 23,
+      "quad": 7,
+      "five": 22
+    },
+    "repeatTotals": [
+      515,
+      17
+    ],
+    "zeroRepeat": [
+      0,
+      12
+    ],
+    "ledger": "eb537695aa3a0b6113ac2ea3d60c2dad35bdd9321d2a2fca2c3ba9a62486b311",
+    "models": {
+      "13001": {
+        "hits": [
+          73,
+          7,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2356,
+        "allSix": 35
+      },
+      "13002": {
+        "hits": [
+          53,
+          4,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2356,
+        "allSix": 35
+      },
+      "13003": {
+        "hits": [
+          66,
+          4,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2356,
+        "allSix": 35
+      },
+      "pair": {
+        "hits": [
+          62,
+          3,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2356,
+        "allSix": 35
+      },
+      "triple": {
+        "hits": [
+          64,
+          2,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2356,
+        "allSix": 35
+      },
+      "quad": {
+        "hits": [
+          63,
+          2,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2356,
+        "allSix": 35
+      },
+      "five": {
+        "hits": [
+          58,
+          2,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2356,
+        "allSix": 35
+      }
+    },
+    "shuffleExpected": [
+      66.126689,
+      3.701318,
+      0.072839,
+      0.000295
+    ],
+    "eligibleFive": 178
+  },
+  "late": {
+    "events": [
+      {
+        "model": "five",
+        "trainedThrough": 1090,
+        "draw": 1113,
+        "ticket": [
+          11,
+          13,
+          20,
+          21,
+          30,
+          32
+        ],
+        "actual": [
+          11,
+          13,
+          20,
+          21,
+          32,
+          44
+        ],
+        "bonus": 8,
+        "bonusHit": false
+      }
+    ],
+    "window": [
+      701,
+      1254
+    ],
+    "blocks": 22,
+    "changed": {
+      "pair": 0,
+      "triple": 21,
+      "quad": 6,
+      "five": 22
+    },
+    "repeatTotals": [
+      543,
+      28
+    ],
+    "zeroRepeat": [
+      0,
+      7
+    ],
+    "ledger": "1ef1a3129c6961adf3653cf2d24d97cfa9a830ee34faf4867a2233bc5b7ee528",
+    "models": {
+      "13001": {
+        "hits": [
+          59,
+          2,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2283,
+        "allSix": 46
+      },
+      "13002": {
+        "hits": [
+          76,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2283,
+        "allSix": 46
+      },
+      "13003": {
+        "hits": [
+          68,
+          4,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2283,
+        "allSix": 46
+      },
+      "pair": {
+        "hits": [
+          59,
+          7,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2283,
+        "allSix": 46
+      },
+      "triple": {
+        "hits": [
+          66,
+          6,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2283,
+        "allSix": 46
+      },
+      "quad": {
+        "hits": [
+          62,
+          8,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 2283,
+        "allSix": 46
+      },
+      "five": {
+        "hits": [
+          66,
+          8,
+          1,
+          0
+        ],
+        "top2": 0,
+        "covered": 2283,
+        "allSix": 46
+      }
+    },
+    "shuffleExpected": [
+      71.201339,
+      4.289377,
+      0.09048,
+      0.000387
+    ],
+    "eligibleFive": 209
+  },
+  "pooled": {
+    "13001": {
+      "hits": [
+        132,
+        9,
+        0,
+        0
+      ],
+      "top2": 0,
+      "covered": 4639,
+      "allSix": 81
+    },
+    "13002": {
+      "hits": [
+        129,
+        9,
+        0,
+        0
+      ],
+      "top2": 0,
+      "covered": 4639,
+      "allSix": 81
+    },
+    "13003": {
+      "hits": [
+        134,
+        8,
+        0,
+        0
+      ],
+      "top2": 0,
+      "covered": 4639,
+      "allSix": 81
+    },
+    "pair": {
+      "hits": [
+        121,
+        10,
+        0,
+        0
+      ],
+      "top2": 0,
+      "covered": 4639,
+      "allSix": 81
+    },
+    "triple": {
+      "hits": [
+        130,
+        8,
+        0,
+        0
+      ],
+      "top2": 0,
+      "covered": 4639,
+      "allSix": 81
+    },
+    "quad": {
+      "hits": [
+        125,
+        10,
+        0,
+        0
+      ],
+      "top2": 0,
+      "covered": 4639,
+      "allSix": 81
+    },
+    "five": {
+      "hits": [
+        124,
+        10,
+        1,
+        0
+      ],
+      "top2": 0,
+      "covered": 4639,
+      "allSix": 81
+    }
+  },
+  "fourDelta": {
+    "triple": [
+      -0.0017361111,
+      -0.0060763889,
+      0.0026041667
+    ],
+    "quad": [
+      0,
+      -0.0026041667,
+      0.0026041667
+    ],
+    "five": [
+      0,
+      -0.0043402778,
+      0.0043402778
+    ]
+  },
+  "shuffleZeroFive": 0.8492628,
+  "fairFive": 0.1661866,
+  "shifted": {
+    "events": [
+      {
+        "model": "pair",
+        "trainedThrough": 271,
+        "draw": 273,
+        "ticket": [
+          1,
+          8,
+          24,
+          27,
+          31,
+          44
+        ],
+        "actual": [
+          1,
+          8,
+          24,
+          31,
+          34,
+          44
+        ],
+        "bonus": 6,
+        "bonusHit": false
+      },
+      {
+        "model": "quad",
+        "trainedThrough": 271,
+        "draw": 273,
+        "ticket": [
+          1,
+          8,
+          24,
+          27,
+          31,
+          44
+        ],
+        "actual": [
+          1,
+          8,
+          24,
+          31,
+          34,
+          44
+        ],
+        "bonus": 6,
+        "bonusHit": false
+      },
+      {
+        "model": "five",
+        "trainedThrough": 271,
+        "draw": 273,
+        "ticket": [
+          1,
+          8,
+          24,
+          27,
+          31,
+          44
+        ],
+        "actual": [
+          1,
+          8,
+          24,
+          31,
+          34,
+          44
+        ],
+        "bonus": 6,
+        "bonusHit": false
+      }
+    ],
+    "window": [
+      116,
+      1254
+    ],
+    "blocks": 44,
+    "changed": {
+      "pair": 0,
+      "triple": 41,
+      "quad": 13,
+      "five": 43
+    },
+    "repeatTotals": [
+      1039,
+      38
+    ],
+    "zeroRepeat": [
+      0,
+      16
+    ],
+    "ledger": "0310b01abbe30d6eb26e5e69fa7a3c0d5f73519cbe015b81ae6860e875db4d0e",
+    "models": {
+      "13001": {
+        "hits": [
+          134,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 4547,
+        "allSix": 81
+      },
+      "13002": {
+        "hits": [
+          144,
+          11,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 4547,
+        "allSix": 81
+      },
+      "13003": {
+        "hits": [
+          134,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 4547,
+        "allSix": 81
+      },
+      "pair": {
+        "hits": [
+          135,
+          10,
+          1,
+          0
+        ],
+        "top2": 0,
+        "covered": 4547,
+        "allSix": 81
+      },
+      "triple": {
+        "hits": [
+          134,
+          11,
+          0,
+          0
+        ],
+        "top2": 0,
+        "covered": 4547,
+        "allSix": 81
+      },
+      "quad": {
+        "hits": [
+          134,
+          10,
+          1,
+          0
+        ],
+        "top2": 0,
+        "covered": 4547,
+        "allSix": 81
+      },
+      "five": {
+        "hits": [
+          141,
+          8,
+          1,
+          0
+        ],
+        "top2": 0,
+        "covered": 4547,
+        "allSix": 81
+      }
+    },
+    "shuffleExpected": [
+      133.356196,
+      7.754074,
+      0.15953,
+      0.000682
+    ],
+    "eligibleFive": 369
+  }
+}
