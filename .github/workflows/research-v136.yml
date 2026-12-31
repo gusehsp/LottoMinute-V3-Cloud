@@ -1,0 +1,27 @@
+name: Lotto V13.6 bias audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v136.yml'
+      - 'research/bias136.py'
+      - 'research/summary136.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v136-bias
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify hidden bias and prediction audit
+        run: python research/bias136.py data/draws.csv research/prospective --verify
