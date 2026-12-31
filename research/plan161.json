@@ -1,0 +1,21 @@
+{
+  "version": "16.1",
+  "dateKST": "2026-12-31",
+  "virtualOnly": true,
+  "spendKRW": 0,
+  "history": [
+    103,
+    1254
+  ],
+  "comparison": [
+    701,
+    1254
+  ],
+  "primary": "One ticket, main matches >=4. Reuse V16.0 gate vs V14.3 single as reconstructed in summary144. No auto promotion.",
+  "model": "For each of the last up to 104 observed adjacent draw transitions, count all 36 directed numerical offsets modulo 45. For each candidate sum the six lookup counts from the latest main numbers. Use top six; break ties by shuffle with seed 16101*10000+round. No tuning.",
+  "power": "Exact binomial fair-test component and full gate under independent constant candidate hit probability, conditional on prior hit at 1019. Evaluate 1,1.5,2,3,5,10 times fair probability and solve for 80% power.",
+  "frozen": [
+    "round_1257.json",
+    "summary143.json"
+  ]
+}
