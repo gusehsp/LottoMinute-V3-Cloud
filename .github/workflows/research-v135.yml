@@ -1,8 +1,9 @@
 name: Lotto V13.5 core audit
 on:
   push:
-    branches: [v5-research-core]
+    branches: [v5-research-fusion]
     paths:
+      - '.github/workflows/research-v135.yml'
       - 'research/core135.py'
       - 'research/summary135.json'
 permissions:
