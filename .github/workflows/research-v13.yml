@@ -1,0 +1,38 @@
+name: Lotto V13 research replay
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - 'research/engine130.py'
+      - 'research/audit130.py'
+      - 'research/replay130.txt'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v13-research
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Run historical checks only
+        run: python research/audit130.py
+      - name: Compare first predictions
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          actual=json.loads(Path('out130/summary130.json').read_text())
+          frozen=json.loads(Path('research/summary130.json').read_text())
+          for key in ['history_sha256','through']:
+              assert actual[key]==frozen[key],key
+          assert actual['compare']['model']['hits']==frozen['compare']['model']['hits']
+          PY
