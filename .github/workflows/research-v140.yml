@@ -1,0 +1,27 @@
+name: Lotto V14.0 tuples audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v140.yml'
+      - 'research/tuples140.py'
+      - 'research/summary140.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v140-tuples
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify fixed pool and tuple audit
+        run: python research/tuples140.py data/draws.csv research/prospective --verify
