@@ -1,0 +1,27 @@
+name: Lotto V13.7 drift audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v137.yml'
+      - 'research/drift137.py'
+      - 'research/summary137.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v137-drift
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify drift, pair dependence and prediction audit
+        run: python research/drift137.py data/draws.csv research/prospective --verify
