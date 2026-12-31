@@ -1,0 +1,31 @@
+name: Lotto V16.1 offset audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - 'research/plan161.json'
+      - 'research/check161.py'
+      - '.github/workflows/research-v161.yml'
+      - 'research/offset161.py'
+      - 'research/summary161.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v161-offset
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify power by conditional counting
+        run: python research/check161.py
+      - name: Replay offset model and compare results
+        run: python research/offset161.py data/draws.csv research/prospective --verify
