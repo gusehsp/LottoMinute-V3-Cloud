@@ -1,0 +1,27 @@
+name: Lotto V14.1 refresh audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v141.yml'
+      - 'research/refresh141.py'
+      - 'research/summary141.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v141-refresh
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify refresh period and forecast audit
+        run: python research/refresh141.py data/draws.csv research/prospective --verify
