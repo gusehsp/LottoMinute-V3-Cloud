@@ -1,0 +1,35 @@
+name: Lotto V16.0 decision audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - 'research/plan160.json'
+      - 'research/test160.py'
+      - 'research/prospective/round_1257.json'
+      - 'research/prospective/verified_draw_1257.csv'
+      - 'research/prospective/settlement_1257.json'
+      - 'research/summary143.json'
+      - '.github/workflows/research-v160.yml'
+      - 'research/gate160.py'
+      - 'research/summary160.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v160-decision
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Test time and integrity guards
+        run: python research/test160.py research/prospective -v
+      - name: Verify screening and read approved records
+        run: python research/gate160.py data/draws.csv research/prospective --verify
