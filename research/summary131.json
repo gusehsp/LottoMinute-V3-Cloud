@@ -1,0 +1,330 @@
+{
+  "13001": {
+    "all": {
+      "full": {
+        "hits": [
+          56,
+          6,
+          1,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.790975,
+        "brier": 0.1155804848
+      },
+      "off": {
+        "hits": [
+          61,
+          5,
+          1,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.791697,
+        "brier": 0.1155799625
+      },
+      "skipLast": {
+        "hits": [
+          60,
+          3,
+          1,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.792058,
+        "brier": 0.1155804486
+      },
+      "selector": {
+        "hits": [
+          57,
+          4,
+          1,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.790253,
+        "brier": 0.1155798426
+      },
+      "random": {
+        "hits": [
+          64,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.795307,
+        "brier": 0.1155555556
+      }
+    },
+    "selectedFull": 251,
+    "commonMiss": 1126,
+    "changedLast": 292,
+    "early": {
+      "full": {
+        "hits": [
+          30,
+          3,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.799278,
+        "brier": 0.1155769551
+      },
+      "off": {
+        "hits": [
+          27,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.799278,
+        "brier": 0.1155765672
+      },
+      "skipLast": {
+        "hits": [
+          29,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.8,
+        "brier": 0.1155769178
+      },
+      "selector": {
+        "hits": [
+          25,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.797834,
+        "brier": 0.1155765593
+      },
+      "random": {
+        "hits": [
+          27,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.807942,
+        "brier": 0.1155555556
+      }
+    },
+    "late": {
+      "full": {
+        "hits": [
+          26,
+          3,
+          1,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.782671,
+        "brier": 0.1155840145
+      },
+      "off": {
+        "hits": [
+          34,
+          4,
+          1,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.784116,
+        "brier": 0.1155833577
+      },
+      "skipLast": {
+        "hits": [
+          31,
+          2,
+          1,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.784116,
+        "brier": 0.1155839795
+      },
+      "selector": {
+        "hits": [
+          32,
+          3,
+          1,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.782671,
+        "brier": 0.1155831259
+      },
+      "random": {
+        "hits": [
+          37,
+          0,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.782671,
+        "brier": 0.1155555556
+      }
+    },
+    "deltaBrier": {
+      "fullMinusSkipLast": [
+        3.62e-8,
+        -2.321e-7,
+        3.107e-7
+      ],
+      "fullMinusOff": [
+        5.223e-7,
+        -3.418e-7,
+        0.000001402
+      ],
+      "selectorMinusOff": [
+        -1.198e-7,
+        -6.467e-7,
+        3.984e-7
+      ],
+      "selectorMinusUniform": [
+        0.0000242871,
+        -0.0000061571,
+        0.000053865
+      ]
+    }
+  },
+  "13002": {
+    "all": {
+      "full": {
+        "hits": [
+          69,
+          3,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.790975,
+        "brier": 0.1155805037
+      },
+      "off": {
+        "hits": [
+          68,
+          5,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.791697,
+        "brier": 0.1155799625
+      },
+      "skipLast": {
+        "hits": [
+          73,
+          4,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.792058,
+        "brier": 0.1155804642
+      },
+      "selector": {
+        "hits": [
+          67,
+          3,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.790253,
+        "brier": 0.1155798426
+      },
+      "random": {
+        "hits": [
+          55,
+          2,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.795668,
+        "brier": 0.1155555556
+      }
+    },
+    "selectedFull": 251,
+    "commonMiss": 1126,
+    "changedLast": 282
+  },
+  "13003": {
+    "all": {
+      "full": {
+        "hits": [
+          61,
+          2,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.790975,
+        "brier": 0.1155805037
+      },
+      "off": {
+        "hits": [
+          63,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.791697,
+        "brier": 0.1155799625
+      },
+      "skipLast": {
+        "hits": [
+          58,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.792058,
+        "brier": 0.1155804642
+      },
+      "selector": {
+        "hits": [
+          67,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.790253,
+        "brier": 0.1155798426
+      },
+      "random": {
+        "hits": [
+          52,
+          1,
+          0,
+          0
+        ],
+        "top2": 0,
+        "meanHits": 0.789531,
+        "brier": 0.1155555556
+      }
+    },
+    "selectedFull": 251,
+    "commonMiss": 1126,
+    "changedLast": 292
+  },
+  "history": "064db74b77ae545ce77abe584ba69282ce71061e7a5bb5c35e04334e4fa7b9c0",
+  "window": [
+    701,
+    1254
+  ],
+  "checked": 1253
+}
