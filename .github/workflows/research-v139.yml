@@ -1,0 +1,27 @@
+name: Lotto V13.9 tickets audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v139.yml'
+      - 'research/tickets139.py'
+      - 'research/summary139.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v139-tickets
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify pair rankings and five-game audit
+        run: python research/tickets139.py data/draws.csv research/prospective --verify
