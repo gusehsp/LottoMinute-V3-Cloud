@@ -1,0 +1,95 @@
+{
+  "history": "064db74b77ae545ce77abe584ba69282ce71061e7a5bb5c35e04334e4fa7b9c0",
+  "ledger": "28620f9d73772daba49ade01ed651bfdc25f831cb0cc4a0d46cbf0420ac468d3",
+  "full": {
+    "n": 1152,
+    "baseline": {
+      "mean": 0.807292,
+      "hits": [
+        25,
+        0,
+        0,
+        0
+      ],
+      "estimatedFour": 2.01289553
+    },
+    "optimized": {
+      "mean": 0.840278,
+      "hits": [
+        29,
+        0,
+        0,
+        0
+      ],
+      "estimatedFour": 2.01747014
+    },
+    "changed": 482,
+    "improved": 96,
+    "worse": 63
+  },
+  "early": {
+    "n": 598,
+    "baseline": {
+      "mean": 0.809365,
+      "hits": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "estimatedFour": 1.0238685
+    },
+    "optimized": {
+      "mean": 0.847826,
+      "hits": [
+        15,
+        0,
+        0,
+        0
+      ],
+      "estimatedFour": 1.02650522
+    },
+    "changed": 285,
+    "improved": 57,
+    "worse": 36
+  },
+  "late": {
+    "n": 554,
+    "baseline": {
+      "mean": 0.805054,
+      "hits": [
+        14,
+        0,
+        0,
+        0
+      ],
+      "estimatedFour": 0.98902703
+    },
+    "optimized": {
+      "mean": 0.83213,
+      "hits": [
+        14,
+        0,
+        0,
+        0
+      ],
+      "estimatedFour": 0.99096493
+    },
+    "changed": 197,
+    "improved": 39,
+    "worse": 27
+  },
+  "events": [],
+  "fairMeanTail": 0.04286941,
+  "fairExpected": 1.60529204,
+  "delta4": [
+    0,
+    0,
+    0
+  ],
+  "deltaMean": [
+    0.0329861111,
+    0.0112847222,
+    0.0564236111
+  ]
+}
