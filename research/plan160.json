@@ -1,0 +1,34 @@
+{
+  "version": "16.0",
+  "dateKST": "2026-12-31",
+  "virtualOnly": true,
+  "spendKRW": 0,
+  "history": [
+    103,
+    1254
+  ],
+  "comparison": [
+    701,
+    1254
+  ],
+  "prior": "V14.3 first-ranked single, V14.4 prior ledger",
+  "model": "Pooled discrete hazard. Current gap and preceding completed gap each use bins 0,1,2-3,4-7,8-15,16+ and unknown. Estimate each cell using earlier outcomes plus 60 uniform pseudo-observations. Pick six largest estimates. Seed 16001*10000+round to break ties.",
+  "primary": "One ticket per round. Number of rounds with at least four main hits.",
+  "secondary": "At least five main hits and mean main hits. No bonus in main hit counts.",
+  "gate": "Screen only. More 4+ hits than prior in both 277-round halves, one-sided exact fair and paired win tests both <=0.025, no loss of 5+ hits. Never automatically replace registrations. Retire failed variants.",
+  "prospective": {
+    "round": 1257,
+    "candidate": [
+      9,
+      13,
+      18,
+      27,
+      36,
+      38
+    ],
+    "control": "first original control ticket only",
+    "registeredPortfolio": "keep original research and control results separate",
+    "requires": "existing verified_draw_1257.csv and matching operator-confirmed settlement_1257.json after settlement_not_before_utc",
+    "decision": "Descriptive only. Do not use 1257 to choose a winner retrospectively."
+  }
+}
