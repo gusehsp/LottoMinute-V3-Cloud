@@ -1,0 +1,27 @@
+name: Lotto V14.2 mix audit
+on:
+  push:
+    branches: [v5-research-fusion]
+    paths:
+      - '.github/workflows/research-v142.yml'
+      - 'research/mix142.py'
+      - 'research/summary142.json'
+permissions:
+  contents: read
+concurrency:
+  group: lotto-v142-mix
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify mixed timing and recovery audit
+        run: python research/mix142.py data/draws.csv research/prospective --verify
